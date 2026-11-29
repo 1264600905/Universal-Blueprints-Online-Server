@@ -1,0 +1,600 @@
+<PrefabDef>
+  <defName>Prefab_20261118_145413</defName>
+  <size>(13,15)</size>
+  <extraInfo>
+    <version>1.7.9786.4087</version>
+    <name>研究室</name>
+    <description></description>
+    <tags>
+      <li>Research</li>
+    </tags>
+    <author>zhou</author>
+    <category>Research</category>
+    <BuildingID>a02720ce-4679-47fd-9d90-c8b86b3e6d30</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>vanillaexpanded.vfecore</packageId>
+        <name>Vanilla Furniture Expanded</name>
+        <version></version>
+        <modorder>60</modorder>
+        <steamWorkshopId>1718190143</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Seat_ModernChair</li>
+          <li>Misc_FileCabinet</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>vanillaexpanded.vfemedical</packageId>
+        <name>Vanilla Furniture Expanded - Medical Module</name>
+        <version></version>
+        <modorder>65</modorder>
+        <steamWorkshopId>1718191613</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Facility_ResearchCounter</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>vanillaexpanded.vfeproduction</packageId>
+        <name>Vanilla Furniture Expanded - Production</name>
+        <version></version>
+        <modorder>67</modorder>
+        <steamWorkshopId>1880253632</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFE_DrugCabinet</li>
+          <li>VFE_TableDrugLabElectric</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>vanillaexpanded.vfearchitect</packageId>
+        <name>Vanilla Furniture Expanded - Architect</name>
+        <version></version>
+        <modorder>61</modorder>
+        <steamWorkshopId>2608762624</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFEArch_BridgeGranite</li>
+          <li>VFEArch_ConcreteFoundation</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>研究室</default>
+        <zh-CN>研究室</zh-CN>
+      </name>
+      <tags>
+        <default>Research</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Autodoor</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Autodoor</li>
+        <li>CommsConsole</li>
+        <li>Facility_ResearchCounter</li>
+        <li>HiTechResearchBench</li>
+        <li>HiddenConduit</li>
+        <li>Misc_FileCabinet</li>
+        <li>MultiAnalyzer</li>
+        <li>Seat_ModernChair</li>
+        <li>ToolCabinet</li>
+        <li>VFE_DrugCabinet</li>
+        <li>VFE_TableDrugLabElectric</li>
+        <li>Wall</li>
+        <li>WallLamp</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>MarshyTerrain</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>MetalTile</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>metal</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>SoilRich</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>VFEArch_BridgeGranite</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>BlocksGranite</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>granite</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>2</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>VFEArch_ConcreteFoundation</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>concrete</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>2</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Autodoor</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>自动门</label>
+          <passability>Standable</passability>
+          <marketValue>193.96</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Seat_ModernChair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources>
+          <li>DiningChair</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>人体工学椅</label>
+          <passability>Standable</passability>
+          <marketValue>320</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFE_TableDrugLabElectric</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>药物实验台（电力）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>775</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>WallLamp</defName>
+        <tags>
+          <li>Attachment</li>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>壁灯</label>
+          <passability>Standable</passability>
+          <marketValue>29.688</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(0,0,5,0)</li>
+        <li>(7,0,12,0)</li>
+        <li>(0,1,0,6)</li>
+        <li>(12,1,12,14)</li>
+        <li>(0,8,0,14)</li>
+        <li>(1,14,11,14)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Wall>
+    <Autodoor>
+      <rects>
+        <li>(6,0,6,0)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Autodoor>
+    <CommsConsole>
+      <position>(1, 0, 2)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+    </CommsConsole>
+    <WallLamp>
+      <rects>
+        <li>(7,1,7,1)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </WallLamp>
+    <Seat_ModernChair>
+      <rects>
+        <li>(6,2,6,2)</li>
+      </rects>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Seat_ModernChair>
+    <HiTechResearchBench>
+      <position>(6, 0, 3)</position>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </HiTechResearchBench>
+    <Misc_FileCabinet>
+      <rects>
+        <li>(9,3,10,3)</li>
+        <li>(2,10,3,10)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Misc_FileCabinet>
+    <HiTechResearchBench>
+      <position>(10, 0, 6)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </HiTechResearchBench>
+    <HiTechResearchBench>
+      <position>(2, 0, 7)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </HiTechResearchBench>
+    <Facility_ResearchCounter>
+      <rects>
+        <li>(4,5,8,8)</li>
+      </rects>
+    </Facility_ResearchCounter>
+    <WallLamp>
+      <rects>
+        <li>(1,6,1,6)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </WallLamp>
+    <HiddenConduit>
+      <rects>
+        <li>(6,6,6,8)</li>
+        <li>(0,7,5,7)</li>
+        <li>(7,7,12,7)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <Seat_ModernChair>
+      <rects>
+        <li>(11,6,11,6)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Seat_ModernChair>
+    <Autodoor>
+      <rects>
+        <li>(0,7,0,7)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Autodoor>
+    <Seat_ModernChair>
+      <rects>
+        <li>(1,7,1,7)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Seat_ModernChair>
+    <WallLamp>
+      <rects>
+        <li>(11,7,11,7)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+    </WallLamp>
+    <HiTechResearchBench>
+      <position>(6, 0, 10)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </HiTechResearchBench>
+    <MultiAnalyzer>
+      <position>(9, 0, 9)</position>
+    </MultiAnalyzer>
+    <Seat_ModernChair>
+      <rects>
+        <li>(6,11,6,11)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Seat_ModernChair>
+    <ToolCabinet>
+      <positions>
+        <li>(1, 0, 13)</li>
+        <li>(10, 0, 13)</li>
+      </positions>
+      <color>RGBA(0.376, 0.447, 0.373, 1.000)</color>
+    </ToolCabinet>
+    <VFE_DrugCabinet>
+      <positions>
+        <li>(3, 0, 13)</li>
+        <li>(8, 0, 13)</li>
+      </positions>
+    </VFE_DrugCabinet>
+    <VFE_TableDrugLabElectric>
+      <position>(6, 0, 13)</position>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </VFE_TableDrugLabElectric>
+    <WallLamp>
+      <rects>
+        <li>(6,13,6,13)</li>
+      </rects>
+    </WallLamp>
+  </things>
+  <terrain>
+    <MetalTile>
+      <rects>
+        <li>(0,0,12,14)</li>
+      </rects>
+    </MetalTile>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <MetalTile>
+        <rects>
+          <li>(0,0,12,14)</li>
+        </rects>
+      </MetalTile>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(0,0,12,3)</li>
+          <li>(9,4,12,8)</li>
+          <li>(8,5,8,14)</li>
+          <li>(7,6,7,14)</li>
+          <li>(6,7,6,14)</li>
+          <li>(0,9,1,14)</li>
+          <li>(4,9,5,9)</li>
+          <li>(9,9,10,9)</li>
+          <li>(2,10,4,10)</li>
+          <li>(9,10,9,10)</li>
+          <li>(2,11,3,14)</li>
+          <li>(4,12,5,13)</li>
+          <li>(9,12,12,14)</li>
+          <li>(5,14,5,14)</li>
+        </rects>
+      </Soil>
+      <MarshyTerrain>
+        <rects>
+          <li>(0,4,3,5)</li>
+          <li>(4,5,4,6)</li>
+          <li>(1,6,1,6)</li>
+          <li>(5,10,5,11)</li>
+          <li>(4,11,4,11)</li>
+          <li>(4,14,4,14)</li>
+        </rects>
+      </MarshyTerrain>
+      <SoilRich>
+        <rects>
+          <li>(4,4,8,4)</li>
+          <li>(5,5,7,5)</li>
+          <li>(0,6,0,8)</li>
+          <li>(2,6,3,9)</li>
+          <li>(5,6,6,6)</li>
+          <li>(1,7,1,8)</li>
+          <li>(4,7,5,8)</li>
+          <li>(11,9,12,11)</li>
+          <li>(10,10,10,11)</li>
+          <li>(9,11,9,11)</li>
+        </rects>
+      </SoilRich>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="foundationGrid">
+      <VFEArch_BridgeGranite>
+        <rects>
+          <li>(0,4,1,4)</li>
+          <li>(3,4,3,4)</li>
+        </rects>
+      </VFEArch_BridgeGranite>
+      <VFEArch_ConcreteFoundation>
+        <rects>
+          <li>(2,4,2,5)</li>
+          <li>(0,5,1,5)</li>
+          <li>(3,5,4,5)</li>
+          <li>(1,6,1,6)</li>
+          <li>(4,6,4,6)</li>
+          <li>(5,10,5,11)</li>
+          <li>(4,11,4,11)</li>
+          <li>(4,14,4,14)</li>
+        </rects>
+      </VFEArch_ConcreteFoundation>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,12,14)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,12,14)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
