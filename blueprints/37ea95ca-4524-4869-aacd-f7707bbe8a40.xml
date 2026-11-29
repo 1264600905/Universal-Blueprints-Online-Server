@@ -1,0 +1,725 @@
+<PrefabDef>
+  <defName>Prefab_20261129_183538</defName>
+  <size>(13,13)</size>
+  <extraInfo>
+    <version>1.7.9826.40963</version>
+    <name>小宿舍</name>
+    <description></description>
+    <tags>
+      <li>Dormitory</li>
+    </tags>
+    <author></author>
+    <category>Dormitory</category>
+    <BuildingID>37ea95ca-4524-4869-aacd-f7707bbe8a40</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>mlmlmlm.bluearchivefurniture2</packageId>
+        <name>Blue Archive Furniture 2</name>
+        <version></version>
+        <modorder>113</modorder>
+        <steamWorkshopId>3541617529</steamWorkshopId>
+        <things>
+          <li>White_Stone_Flowerpot</li>
+          <li>Violet_Garden_Vase</li>
+          <li>Gehenna_Flag</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>mlmlmlm.bluearchivefurniture5</packageId>
+        <name>Blue Archive Furniture 5</name>
+        <version></version>
+        <modorder>116</modorder>
+        <steamWorkshopId>3802627735</steamWorkshopId>
+        <things>
+          <li>Cherry_Blossom_Vase</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>kindseal.ufli</packageId>
+        <name>联合轻工家具拓展-UF Light Industries Furniture</name>
+        <version></version>
+        <modorder>402</modorder>
+        <steamWorkshopId>3651799915</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>UFLI_Bed</li>
+          <li>UFLI_PendantLIGHT</li>
+          <li>UFLI_Column</li>
+          <li>UFLI_TempControler</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>mlmlmlm.bluearchivefurniture4</packageId>
+        <name>Blue Archive Furniture 4</name>
+        <version></version>
+        <modorder>115</modorder>
+        <steamWorkshopId>3685138265</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>adaptive.storage.framework</packageId>
+            <steamWorkshopId>3033901359</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Millennium_Chair</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.ideology</packageId>
+        <name>Ideology</name>
+        <version></version>
+        <modorder>5</modorder>
+        <things>
+          <li>SleepAccelerator</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>mlmlmlm.bluearchivefurniture</packageId>
+        <name>Blue Archive Furniture</name>
+        <version></version>
+        <modorder>112</modorder>
+        <steamWorkshopId>3491176484</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>adaptive.storage.framework</packageId>
+            <steamWorkshopId>3033901359</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>BA_Floor_Trinity</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>小宿舍</default>
+        <zh-CN>小宿舍</zh-CN>
+      </name>
+      <tags>
+        <default>Dormitory</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Autodoor</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Autodoor</li>
+        <li>Cherry_Blossom_Vase</li>
+        <li>Gehenna_Flag</li>
+        <li>HiddenConduit</li>
+        <li>Millennium_Chair</li>
+        <li>SleepAccelerator</li>
+        <li>Table1x2c</li>
+        <li>UFLI_Bed</li>
+        <li>UFLI_Column</li>
+        <li>UFLI_PendantLIGHT</li>
+        <li>UFLI_TempControler</li>
+        <li>Violet_Garden_Vase</li>
+        <li>Wall</li>
+        <li>White_Stone_Flowerpot</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>BA_Floor_Trinity</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Granite_Rough</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>granite</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Gravel</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>sand</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>SoilRich</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Autodoor</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>自动门</label>
+          <passability>Standable</passability>
+          <marketValue>193.96</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Gehenna_Flag</defName>
+        <tags />
+        <builtinSources>
+          <li>SacrificialFlag</li>
+        </builtinSources>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Millennium_Chair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>千年椅子</label>
+          <passability>Standable</passability>
+          <marketValue>103.5</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Table1x2c</defName>
+        <tags>
+          <li>Table</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 2)</size>
+          <label>桌子（1x2）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>58.7</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_Bed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources>
+          <li>Bed</li>
+        </builtinSources>
+        <match>
+          <size>(1, 2)</size>
+          <label>联合智能单人床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>194.88</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_Column</defName>
+        <tags />
+        <builtinSources>
+          <li>Column</li>
+        </builtinSources>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_PendantLIGHT</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>联合吊灯</label>
+          <passability>Standable</passability>
+          <marketValue>38.72</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_TempControler</defName>
+        <tags>
+          <li>Attachment</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>联合温控终端</label>
+          <passability>Standable</passability>
+          <marketValue>385</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>White_Stone_Flowerpot</defName>
+        <tags />
+        <builtinSources>
+          <li>PlantPot</li>
+        </builtinSources>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(0,0,5,0)</li>
+        <li>(7,0,12,0)</li>
+        <li>(0,1,0,5)</li>
+        <li>(12,1,12,5)</li>
+        <li>(0,7,0,12)</li>
+        <li>(12,7,12,12)</li>
+        <li>(1,12,5,12)</li>
+        <li>(7,12,11,12)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Wall>
+    <Autodoor>
+      <rects>
+        <li>(6,0,6,0)</li>
+        <li>(6,12,6,12)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Autodoor>
+    <White_Stone_Flowerpot>
+      <rects>
+        <li>(1,1,1,1)</li>
+      </rects>
+      <quality>Excellent</quality>
+    </White_Stone_Flowerpot>
+    <Cherry_Blossom_Vase>
+      <rects>
+        <li>(11,1,11,1)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <quality>Excellent</quality>
+    </Cherry_Blossom_Vase>
+    <UFLI_Bed>
+      <positions>
+        <li>(2, 0, 2)</li>
+        <li>(3, 0, 8)</li>
+        <li>(9, 0, 8)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <UFLI_Bed>
+      <positions>
+        <li>(4, 0, 3)</li>
+        <li>(10, 0, 10)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <Millennium_Chair>
+      <rects>
+        <li>(6,2,6,2)</li>
+        <li>(6,7,6,7)</li>
+      </rects>
+      <quality>Excellent</quality>
+    </Millennium_Chair>
+    <UFLI_Bed>
+      <position>(8, 0, 2)</position>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <UFLI_Bed>
+      <position>(9, 0, 2)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <UFLI_Bed>
+      <positions>
+        <li>(2, 0, 3)</li>
+        <li>(8, 0, 8)</li>
+      </positions>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <SleepAccelerator>
+      <rects>
+        <li>(3,3,3,3)</li>
+        <li>(9,3,9,3)</li>
+        <li>(3,9,3,9)</li>
+        <li>(9,9,9,9)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </SleepAccelerator>
+    <Table1x2c>
+      <position>(6, 0, 3)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Table1x2c>
+    <UFLI_Bed>
+      <position>(10, 0, 4)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <UFLI_Bed>
+      <positions>
+        <li>(4, 0, 4)</li>
+        <li>(3, 0, 10)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <UFLI_Bed>
+      <position>(9, 0, 4)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <Millennium_Chair>
+      <rects>
+        <li>(6,5,6,5)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <quality>Masterwork</quality>
+    </Millennium_Chair>
+    <Autodoor>
+      <rects>
+        <li>(0,6,0,6)</li>
+        <li>(12,6,12,6)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Autodoor>
+    <HiddenConduit>
+      <rects>
+        <li>(0,6,12,6)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <Millennium_Chair>
+      <rects>
+        <li>(2,6,2,6)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <quality>Excellent</quality>
+    </Millennium_Chair>
+    <Table1x2c>
+      <position>(3, 0, 6)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Table1x2c>
+    <Millennium_Chair>
+      <rects>
+        <li>(5,6,5,6)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <quality>Masterwork</quality>
+    </Millennium_Chair>
+    <UFLI_PendantLIGHT>
+      <rects>
+        <li>(6,6,6,6)</li>
+      </rects>
+    </UFLI_PendantLIGHT>
+    <UFLI_Column>
+      <rects>
+        <li>(6,6,6,6)</li>
+      </rects>
+    </UFLI_Column>
+    <Millennium_Chair>
+      <rects>
+        <li>(7,6,7,6)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <quality>Good</quality>
+    </Millennium_Chair>
+    <Table1x2c>
+      <position>(8, 0, 6)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Table1x2c>
+    <Millennium_Chair>
+      <rects>
+        <li>(10,6,10,6)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <quality>Good</quality>
+    </Millennium_Chair>
+    <UFLI_Bed>
+      <position>(2, 0, 8)</position>
+      <stuff>Steel</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <Table1x2c>
+      <position>(6, 0, 8)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Table1x2c>
+    <UFLI_Bed>
+      <position>(4, 0, 10)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <Millennium_Chair>
+      <rects>
+        <li>(6,10,6,10)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <quality>Normal</quality>
+    </Millennium_Chair>
+    <UFLI_Bed>
+      <position>(9, 0, 10)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <Violet_Garden_Vase>
+      <rects>
+        <li>(1,11,1,11)</li>
+      </rects>
+      <quality>Masterwork</quality>
+    </Violet_Garden_Vase>
+    <UFLI_TempControler>
+      <rects>
+        <li>(7,11,7,11)</li>
+      </rects>
+    </UFLI_TempControler>
+    <Gehenna_Flag>
+      <rects>
+        <li>(11,11,11,11)</li>
+      </rects>
+    </Gehenna_Flag>
+  </things>
+  <terrain>
+    <BA_Floor_Trinity>
+      <rects>
+        <li>(6,0,6,12)</li>
+        <li>(1,1,5,11)</li>
+        <li>(7,1,11,11)</li>
+        <li>(0,6,0,6)</li>
+        <li>(12,6,12,6)</li>
+      </rects>
+    </BA_Floor_Trinity>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <BA_Floor_Trinity>
+        <rects>
+          <li>(6,0,6,12)</li>
+          <li>(1,1,5,11)</li>
+          <li>(7,1,11,11)</li>
+          <li>(0,6,0,6)</li>
+          <li>(12,6,12,6)</li>
+        </rects>
+      </BA_Floor_Trinity>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <SoilRich>
+        <rects>
+          <li>(6,0,6,0)</li>
+          <li>(1,1,5,1)</li>
+          <li>(8,1,11,1)</li>
+          <li>(1,2,1,9)</li>
+          <li>(9,2,11,4)</li>
+          <li>(8,4,8,8)</li>
+          <li>(2,5,2,10)</li>
+          <li>(9,5,10,7)</li>
+          <li>(0,6,0,6)</li>
+          <li>(3,6,3,10)</li>
+          <li>(7,6,7,8)</li>
+          <li>(6,7,6,9)</li>
+          <li>(5,8,5,9)</li>
+          <li>(4,9,4,10)</li>
+        </rects>
+      </SoilRich>
+      <Soil>
+        <rects>
+          <li>(6,1,7,5)</li>
+          <li>(2,2,5,4)</li>
+          <li>(8,2,8,3)</li>
+          <li>(3,5,5,5)</li>
+          <li>(4,6,6,6)</li>
+          <li>(4,7,5,7)</li>
+          <li>(4,8,4,8)</li>
+        </rects>
+      </Soil>
+      <Gravel>
+        <rects>
+          <li>(11,5,11,8)</li>
+          <li>(12,6,12,6)</li>
+          <li>(9,8,10,9)</li>
+          <li>(7,9,8,10)</li>
+          <li>(1,10,1,11)</li>
+          <li>(5,10,6,10)</li>
+          <li>(2,11,5,11)</li>
+        </rects>
+      </Gravel>
+      <Granite_Rough>
+        <rects>
+          <li>(11,9,11,11)</li>
+          <li>(9,10,10,11)</li>
+          <li>(6,11,8,11)</li>
+          <li>(6,12,6,12)</li>
+        </rects>
+      </Granite_Rough>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,12,12)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,12,12)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
