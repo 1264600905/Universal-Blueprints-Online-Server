@@ -1,0 +1,350 @@
+<PrefabDef>
+  <defName>Prefab_20261129_222101</defName>
+  <size>(17,17)</size>
+  <extraInfo>
+    <version>1.7.9826.40963</version>
+    <name>集市</name>
+    <description></description>
+    <tags>
+      <li>OdysseyDLC</li>
+    </tags>
+    <author></author>
+    <category>OdysseyDLC</category>
+    <BuildingID>32cc1ea2-6c7c-4f12-a32f-e66d557d22ab</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>forti.rimmarket</packageId>
+        <name>RimMarket</name>
+        <version>1.0.20</version>
+        <modorder>193</modorder>
+        <steamWorkshopId>3817820660</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>RimMarket_Stall</li>
+          <li>RimMarket_MarketMarker</li>
+          <li>RimMarket_AuctionBlock</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>tradingcontrol.tad.rimworld.core</packageId>
+        <name>Trading Control</name>
+        <version></version>
+        <modorder>184</modorder>
+        <steamWorkshopId>2007107588</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Marketplace</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>forti.rimcourt</packageId>
+        <name>RimCourt</name>
+        <version>1.0.0</version>
+        <modorder>159</modorder>
+        <steamWorkshopId>3790057068</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>RimCourt_Stocks</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>dankpyon.medieval.overhaul</packageId>
+        <name>Medieval Overhaul</name>
+        <version>1.6.2.2</version>
+        <modorder>218</modorder>
+        <steamWorkshopId>3219596926</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>syrchalis.processor.framework</packageId>
+            <steamWorkshopId>3818640415</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>DankPyon_RawWood</li>
+          <li>DankPyon_Floor_Windmill_Granite</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>集市</default>
+        <zh-CN>集市</zh-CN>
+      </name>
+      <tags>
+        <default>OdysseyDLC</default>
+      </tags>
+    </multiLanguage>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Campfire</li>
+        <li>Marketplace</li>
+        <li>RimCourt_Stocks</li>
+        <li>RimMarket_AuctionBlock</li>
+        <li>RimMarket_Stall</li>
+        <li>Stool</li>
+      </Buildings>
+      <ArtificialTerrain>
+        <li>RimMarket_MarketMarker</li>
+      </ArtificialTerrain>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>DankPyon_Floor_Windmill_Granite</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>BlocksGranite</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>granite</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>MossyTerrain</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Campfire</defName>
+        <tags>
+          <li>Lamp</li>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>篝火</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>40.72</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>DankPyon_RawWood</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>RimMarket_MarketMarker</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>市场标记</label>
+          <passability>Standable</passability>
+          <marketValue>0</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Stool</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>凳子</label>
+          <passability>Standable</passability>
+          <marketValue>51.62</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <RimMarket_Stall>
+      <positions>
+        <li>(4, 0, 0)</li>
+        <li>(12, 0, 0)</li>
+        <li>(4, 0, 15)</li>
+        <li>(8, 0, 15)</li>
+        <li>(12, 0, 15)</li>
+      </positions>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </RimMarket_Stall>
+    <Marketplace>
+      <position>(8, 0, 0)</position>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Marketplace>
+    <RimMarket_Stall>
+      <positions>
+        <li>(0, 0, 4)</li>
+        <li>(0, 0, 8)</li>
+        <li>(0, 0, 12)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </RimMarket_Stall>
+    <RimMarket_Stall>
+      <positions>
+        <li>(16, 0, 4)</li>
+        <li>(16, 0, 8)</li>
+        <li>(16, 0, 12)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </RimMarket_Stall>
+    <RimCourt_Stocks>
+      <rects>
+        <li>(6,6,6,6)</li>
+        <li>(8,6,8,6)</li>
+        <li>(10,6,10,6)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </RimCourt_Stocks>
+    <RimMarket_MarketMarker>
+      <rects>
+        <li>(8,7,8,7)</li>
+      </rects>
+    </RimMarket_MarketMarker>
+    <Campfire>
+      <rects>
+        <li>(8,8,8,8)</li>
+      </rects>
+      <stuff>DankPyon_RawWood</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Campfire>
+    <Stool>
+      <rects>
+        <li>(4,10,4,10)</li>
+        <li>(8,10,8,10)</li>
+        <li>(10,10,10,10)</li>
+        <li>(12,10,12,10)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Stool>
+    <Stool>
+      <rects>
+        <li>(6,10,6,10)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Stool>
+    <RimMarket_AuctionBlock>
+      <rects>
+        <li>(4,11,4,11)</li>
+        <li>(6,11,6,11)</li>
+        <li>(8,11,8,11)</li>
+        <li>(10,11,10,11)</li>
+        <li>(12,11,12,11)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </RimMarket_AuctionBlock>
+  </things>
+  <terrain>
+    <DankPyon_Floor_Windmill_Granite>
+      <rects>
+        <li>(0,0,16,16)</li>
+      </rects>
+    </DankPyon_Floor_Windmill_Granite>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <DankPyon_Floor_Windmill_Granite>
+        <rects>
+          <li>(0,0,16,16)</li>
+        </rects>
+      </DankPyon_Floor_Windmill_Granite>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(0,0,16,12)</li>
+          <li>(0,13,15,13)</li>
+          <li>(0,14,14,14)</li>
+          <li>(0,15,13,15)</li>
+          <li>(0,16,12,16)</li>
+        </rects>
+      </Soil>
+      <MossyTerrain>
+        <rects>
+          <li>(16,13,16,16)</li>
+          <li>(15,14,15,16)</li>
+          <li>(14,15,14,16)</li>
+          <li>(13,16,13,16)</li>
+        </rects>
+      </MossyTerrain>
+    </terrainLayerDetail>
+  </terrainLayers>
+</PrefabDef>
