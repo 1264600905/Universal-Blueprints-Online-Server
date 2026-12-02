@@ -1,0 +1,276 @@
+<PrefabDef>
+  <defName>Prefab_20261113_205652</defName>
+  <size>(17,17)</size>
+  <extraInfo>
+    <version>1.7.9810.32479</version>
+    <name>异象收容</name>
+    <description></description>
+    <tags>
+      <li>ContainmentRoom</li>
+    </tags>
+    <author></author>
+    <category>ContainmentRoom</category>
+    <BuildingID>c4cc1dd3-81dc-49a5-a01f-a3c70837be46</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>ludeon.rimworld.anomaly</packageId>
+        <name>Anomaly</name>
+        <version></version>
+        <modorder>6</modorder>
+        <things>
+          <li>SecurityDoor</li>
+          <li>BioferriteHarvester</li>
+          <li>ElectricInhibitor</li>
+          <li>HoldingPlatform</li>
+          <li>ShardInhibitor</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.biotech</packageId>
+        <name>Biotech</name>
+        <version></version>
+        <modorder>5</modorder>
+        <things>
+          <li>TrapIED_ToxGas</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>异象收容</default>
+        <zh-CN>异象收容</zh-CN>
+      </name>
+      <tags>
+        <default>ContainmentRoom</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>SecurityDoor</defName>
+        <kind>Door</kind>
+        <size>(2,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>BioferriteHarvester</li>
+        <li>ElectricInhibitor</li>
+        <li>HiddenConduit</li>
+        <li>HoldingPlatform</li>
+        <li>SecurityDoor</li>
+        <li>ShardInhibitor</li>
+        <li>TrapIED_ToxGas</li>
+        <li>Wall</li>
+        <li>WallLamp</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>ThingDef</defType>
+        <defName>SecurityDoor</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>安全大门</label>
+          <passability>Standable</passability>
+          <marketValue>535</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>WallLamp</defName>
+        <tags>
+          <li>Attachment</li>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>壁灯</label>
+          <passability>Standable</passability>
+          <marketValue>29.688</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(1,1,15,1)</li>
+        <li>(8,2,8,7)</li>
+        <li>(1,4,1,12)</li>
+        <li>(15,4,15,12)</li>
+        <li>(2,8,7,8)</li>
+        <li>(9,8,14,8)</li>
+        <li>(8,9,8,15)</li>
+        <li>(1,15,7,15)</li>
+        <li>(9,15,15,15)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Wall>
+    <HiddenConduit>
+      <rects>
+        <li>(8,1,8,15)</li>
+        <li>(0,7,7,7)</li>
+        <li>(9,7,16,7)</li>
+        <li>(15,8,15,10)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <SecurityDoor>
+      <positions>
+        <li>(1, 0, 3)</li>
+        <li>(15, 0, 3)</li>
+        <li>(15, 0, 14)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </SecurityDoor>
+    <BioferriteHarvester>
+      <positions>
+        <li>(2, 0, 2)</li>
+        <li>(13, 0, 2)</li>
+        <li>(13, 0, 14)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </BioferriteHarvester>
+    <ElectricInhibitor>
+      <positions>
+        <li>(4, 0, 3)</li>
+        <li>(12, 0, 3)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+    </ElectricInhibitor>
+    <HoldingPlatform>
+      <positions>
+        <li>(6, 0, 3)</li>
+        <li>(10, 0, 3)</li>
+        <li>(3, 0, 6)</li>
+        <li>(6, 0, 6)</li>
+        <li>(10, 0, 6)</li>
+        <li>(13, 0, 6)</li>
+        <li>(3, 0, 10)</li>
+        <li>(6, 0, 10)</li>
+        <li>(10, 0, 10)</li>
+        <li>(13, 0, 10)</li>
+        <li>(6, 0, 13)</li>
+        <li>(10, 0, 13)</li>
+      </positions>
+    </HoldingPlatform>
+    <TrapIED_ToxGas>
+      <rects>
+        <li>(2,3,2,3)</li>
+        <li>(14,3,14,3)</li>
+        <li>(2,13,2,13)</li>
+        <li>(14,13,14,13)</li>
+      </rects>
+    </TrapIED_ToxGas>
+    <ElectricInhibitor>
+      <positions>
+        <li>(3, 0, 4)</li>
+        <li>(3, 0, 12)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </ElectricInhibitor>
+    <ElectricInhibitor>
+      <positions>
+        <li>(13, 0, 4)</li>
+        <li>(13, 0, 12)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </ElectricInhibitor>
+    <WallLamp>
+      <rects>
+        <li>(7,7,7,7)</li>
+      </rects>
+    </WallLamp>
+    <WallLamp>
+      <rects>
+        <li>(9,7,9,7)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </WallLamp>
+    <ShardInhibitor>
+      <rects>
+        <li>(8,8,8,8)</li>
+      </rects>
+    </ShardInhibitor>
+    <WallLamp>
+      <rects>
+        <li>(7,9,7,9)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+    </WallLamp>
+    <WallLamp>
+      <rects>
+        <li>(9,9,9,9)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </WallLamp>
+    <SecurityDoor>
+      <position>(1, 0, 13)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </SecurityDoor>
+    <ElectricInhibitor>
+      <positions>
+        <li>(4, 0, 13)</li>
+        <li>(12, 0, 13)</li>
+      </positions>
+    </ElectricInhibitor>
+    <BioferriteHarvester>
+      <position>(3, 0, 14)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </BioferriteHarvester>
+  </things>
+  <terrainLayers></terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(1,1,16,15)</li>
+        <li>(0,2,0,2)</li>
+        <li>(0,5,0,5)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(1,1,16,15)</li>
+        <li>(0,2,0,2)</li>
+        <li>(0,5,0,5)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
