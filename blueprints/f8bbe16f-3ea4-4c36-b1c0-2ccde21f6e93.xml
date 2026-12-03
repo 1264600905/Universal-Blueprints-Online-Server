@@ -1,0 +1,230 @@
+<PrefabDef>
+  <defName>Prefab_20261008_080138</defName>
+  <size>(15,15)</size>
+  <extraInfo>
+    <version>1.6.9676.17735</version>
+    <name>種植房 15X15</name>
+    <description></description>
+    <tags></tags>
+    <author></author>
+    <category>其他</category>
+    <BuildingID>f8bbe16f-3ea4-4c36-b1c0-2ccde21f6e93</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>kindseal.ufli</packageId>
+        <name>联合轻工家具拓展-UF Light Industries Furniture</name>
+        <version></version>
+        <modorder>23</modorder>
+        <steamWorkshopId>3651799915</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>UFLI_Wall_Cable</li>
+          <li>UFLI_1_Autodoor</li>
+          <li>UFLI_TempControler</li>
+          <li>UFLI_groundlight</li>
+          <li>UFLI_FLOORGII</li>
+          <li>UFLI_FLOORP</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ancot.milirarace</packageId>
+        <name>Milira Race</name>
+        <version></version>
+        <modorder>65</modorder>
+        <steamWorkshopId>3256974620</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>erdelf.humanoidalienraces</packageId>
+            <steamWorkshopId>839005762</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ancot.ancotlibrary</packageId>
+            <steamWorkshopId>2988801276</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.royalty</packageId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.biotech</packageId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Milira_SunPlateSteel</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>種植房 15X15</default>
+        <zh-CN>種植房 15X15</zh-CN>
+      </name>
+    </multiLanguage>
+  </extraInfo>
+  <things>
+    <UFLI_Wall_Cable>
+      <rects>
+        <li>(0,0,6,0)</li>
+        <li>(8,0,14,0)</li>
+        <li>(0,1,0,14)</li>
+        <li>(14,1,14,6)</li>
+        <li>(14,8,14,14)</li>
+        <li>(1,14,6,14)</li>
+        <li>(8,14,13,14)</li>
+      </rects>
+      <stuff>Milira_SunPlateSteel</stuff>
+      <color>RGBA(0.965, 0.957, 0.820, 1.000)</color>
+    </UFLI_Wall_Cable>
+    <HiddenConduit>
+      <rects>
+        <li>(7,0,7,14)</li>
+        <li>(1,7,6,7)</li>
+        <li>(8,7,14,7)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <UFLI_1_Autodoor>
+      <rects>
+        <li>(7,0,7,0)</li>
+        <li>(7,14,7,14)</li>
+      </rects>
+      <stuff>Milira_SunPlateSteel</stuff>
+      <color>RGBA(0.965, 0.957, 0.820, 1.000)</color>
+    </UFLI_1_Autodoor>
+    <HydroponicsBasin>
+      <positions>
+        <li>(2, 0, 1)</li>
+        <li>(11, 0, 1)</li>
+        <li>(2, 0, 6)</li>
+        <li>(11, 0, 6)</li>
+        <li>(11, 0, 8)</li>
+        <li>(2, 0, 13)</li>
+        <li>(11, 0, 13)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <positions>
+        <li>(5, 0, 2)</li>
+        <li>(6, 0, 2)</li>
+        <li>(8, 0, 2)</li>
+        <li>(9, 0, 2)</li>
+        <li>(1, 0, 3)</li>
+        <li>(2, 0, 3)</li>
+        <li>(3, 0, 3)</li>
+        <li>(4, 0, 3)</li>
+        <li>(10, 0, 3)</li>
+        <li>(11, 0, 3)</li>
+        <li>(12, 0, 3)</li>
+        <li>(13, 0, 3)</li>
+        <li>(1, 0, 10)</li>
+        <li>(2, 0, 10)</li>
+        <li>(3, 0, 10)</li>
+        <li>(4, 0, 10)</li>
+        <li>(10, 0, 10)</li>
+        <li>(11, 0, 10)</li>
+        <li>(12, 0, 10)</li>
+        <li>(13, 0, 10)</li>
+        <li>(5, 0, 11)</li>
+        <li>(6, 0, 11)</li>
+        <li>(8, 0, 11)</li>
+        <li>(9, 0, 11)</li>
+      </positions>
+    </HydroponicsBasin>
+    <UFLI_TempControler>
+      <rects>
+        <li>(8,1,8,1)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </UFLI_TempControler>
+    <SunLamp>
+      <rects>
+        <li>(5,5,5,5)</li>
+        <li>(9,5,9,5)</li>
+        <li>(5,9,5,9)</li>
+        <li>(9,9,9,9)</li>
+      </rects>
+    </SunLamp>
+    <UFLI_groundlight>
+      <rects>
+        <li>(5,5,5,5)</li>
+        <li>(9,5,9,5)</li>
+        <li>(5,9,5,9)</li>
+        <li>(9,9,9,9)</li>
+      </rects>
+    </UFLI_groundlight>
+    <Column>
+      <rects>
+        <li>(7,7,7,7)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Column>
+    <UFLI_1_Autodoor>
+      <rects>
+        <li>(14,7,14,7)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Milira_SunPlateSteel</stuff>
+      <color>RGBA(0.965, 0.957, 0.820, 1.000)</color>
+    </UFLI_1_Autodoor>
+    <HydroponicsBasin>
+      <position>(3, 0, 8)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </HydroponicsBasin>
+  </things>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <UFLI_FLOORGII>
+        <rects>
+          <li>(0,0,6,0)</li>
+          <li>(8,0,14,0)</li>
+          <li>(0,1,0,6)</li>
+          <li>(14,1,14,6)</li>
+          <li>(0,8,0,14)</li>
+          <li>(14,8,14,14)</li>
+          <li>(1,14,6,14)</li>
+          <li>(8,14,13,14)</li>
+        </rects>
+      </UFLI_FLOORGII>
+      <UFLI_FLOORP>
+        <rects>
+          <li>(1,1,13,13)</li>
+        </rects>
+      </UFLI_FLOORP>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(0,0,6,6)</li>
+          <li>(8,0,14,6)</li>
+          <li>(7,1,7,13)</li>
+          <li>(1,7,6,14)</li>
+          <li>(8,7,13,14)</li>
+          <li>(0,8,0,14)</li>
+          <li>(14,8,14,14)</li>
+        </rects>
+      </Soil>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,14,14)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,14,14)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
