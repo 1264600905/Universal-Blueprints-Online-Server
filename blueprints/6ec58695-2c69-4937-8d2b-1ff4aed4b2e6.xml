@@ -1,0 +1,334 @@
+<PrefabDef>
+  <defName>Prefab_Church_MountainGate_20261203</defName>
+  <size>(27,23)</size>
+  <extraInfo>
+    <version>1.7.5021</version>
+    <name>山门圣堂</name>
+    <description>依山而建的山门圣堂：半圆后殿嵌山、扇形中殿、西翼神父居所、东翼教室与医务室、西南钟塔。放置前先把后殿位置的岩壁挖成图上的阶梯龛。</description>
+    <tags><li>Church</li><li>Ideology</li><li>Mountain</li></tags>
+    <author>DeepSeek</author>
+    <category>BaseBlueprint</category>
+    <BuildingID>6ec58695-2c69-4937-8d2b-1ff4aed4b2e6</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>ludeon.rimworld</packageId>
+        <name>Core</name>
+        <version></version>
+        <modorder>0</modorder>
+        <things>
+          <li>Wall</li><li>Door</li><li>Column</li><li>DoubleBed</li><li>EndTable</li><li>Dresser</li><li>Table2x2c</li><li>DiningChair</li><li>SculptureSmall</li><li>HospitalBed</li><li>VitalsMonitor</li><li>TorchLamp</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.ideology</packageId>
+        <name>Ideology</name>
+        <version></version>
+        <modorder>6</modorder>
+        <things>
+          <li>Altar_Medium</li><li>Pew</li><li>Lectern</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.biotech</packageId>
+        <name>Biotech</name>
+        <version></version>
+        <modorder>7</modorder>
+        <things>
+          <li>SchoolDesk</li><li>Blackboard</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>山门圣堂</default>
+        <zh-CN>山门圣堂</zh-CN>
+        <en>Mountain Gate Chapel</en>
+      </name>
+      <description>
+        <default>依山而建的山门圣堂：半圆后殿嵌山、扇形中殿、西翼神父居所、东翼教室与医务室、西南钟塔。放置前先把后殿位置的岩壁挖成图上的阶梯龛。</default>
+        <zh-CN>依山而建的山门圣堂：半圆后殿嵌山、扇形中殿、西翼神父居所、东翼教室与医务室、西南钟塔。放置前先把后殿位置的岩壁挖成图上的阶梯龛。</zh-CN>
+        <en>A mountain-gate chapel built into the cliff: semicircular apse, fan-shaped nave, priest's west wing, school and infirmary in the east wing, and a bell tower at the south-west corner. Mine the stepped niche for the apse before placing.</en>
+      </description>
+      <tags><default>Church,Mountain</default></tags>
+    </multiLanguage>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(0,6,0,22)</li>
+        <li>(8,6,8,10)</li>
+        <li>(18,6,18,10)</li>
+        <li>(26,6,26,16)</li>
+        <li>(1,11,3,11)</li>
+        <li>(5,11,7,11)</li>
+        <li>(19,11,19,14)</li>
+        <li>(7,12,7,14)</li>
+        <li>(20,12,23,12)</li>
+        <li>(25,12,25,12)</li>
+        <li>(6,15,6,15)</li>
+        <li>(20,15,20,15)</li>
+        <li>(6,17,6,18)</li>
+        <li>(20,17,20,18)</li>
+        <li>(26,18,26,18)</li>
+        <li>(1,19,5,19)</li>
+        <li>(21,19,21,22)</li>
+        <li>(5,21,5,22)</li>
+        <li>(1,22,4,22)</li>
+        <li>(6,22,11,22)</li>
+        <li>(15,22,20,22)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <hp>400</hp>
+    </Wall>
+    <Door>
+      <positions>
+        <li>(4, 0, 11)</li>
+        <li>(24, 0, 12)</li>
+        <li>(6, 0, 16)</li>
+        <li>(20, 0, 16)</li>
+        <li>(26, 0, 17)</li>
+        <li>(5, 0, 20)</li>
+        <li>(12, 0, 22)</li>
+        <li>(13, 0, 22)</li>
+        <li>(14, 0, 22)</li>
+      </positions>
+      <stuff>WoodLog</stuff>
+      <hp>104</hp>
+    </Door>
+    <Column>
+      <positions>
+        <li>(9, 0, 12)</li>
+        <li>(17, 0, 12)</li>
+        <li>(9, 0, 16)</li>
+        <li>(17, 0, 16)</li>
+        <li>(11, 0, 20)</li>
+        <li>(15, 0, 20)</li>
+      </positions>
+      <stuff>BlocksGranite</stuff>
+      <hp>300</hp>
+    </Column>
+    <Altar_Medium>
+      <position>(12, 0, 5)</position>
+      <stuff>BlocksMarble</stuff>
+    </Altar_Medium>
+    <Lectern>
+      <position>(11, 0, 7)</position>
+      <stuff>WoodLog</stuff>
+    </Lectern>
+    <SculptureSmall>
+      <positions>
+        <li>(9, 0, 5)</li>
+        <li>(17, 0, 5)</li>
+      </positions>
+      <stuff>BlocksMarble</stuff>
+    </SculptureSmall>
+    <Pew>
+      <positions>
+        <li>(9, 0, 8)</li>
+        <li>(15, 0, 8)</li>
+        <li>(9, 0, 9)</li>
+        <li>(15, 0, 9)</li>
+        <li>(9, 0, 10)</li>
+        <li>(15, 0, 10)</li>
+        <li>(8, 0, 13)</li>
+        <li>(15, 0, 13)</li>
+        <li>(8, 0, 14)</li>
+        <li>(15, 0, 14)</li>
+      </positions>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+      <hp>65</hp>
+    </Pew>
+    <DoubleBed>
+      <position>(2, 0, 7)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+    </DoubleBed>
+    <EndTable>
+      <position>(4, 0, 7)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+    </EndTable>
+    <Dresser>
+      <position>(1, 0, 10)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+    </Dresser>
+    <Table2x2c>
+      <position>(2, 0, 13)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+    </Table2x2c>
+    <DiningChair>
+      <position>(2, 0, 15)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+    </DiningChair>
+    <Blackboard>
+      <position>(23, 0, 6)</position>
+      <stuff>WoodLog</stuff>
+    </Blackboard>
+    <SchoolDesk>
+      <positions>
+        <li>(21, 0, 8)</li>
+        <li>(23, 0, 8)</li>
+        <li>(25, 0, 8)</li>
+        <li>(21, 0, 10)</li>
+        <li>(23, 0, 10)</li>
+        <li>(25, 0, 10)</li>
+      </positions>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+    </SchoolDesk>
+    <HospitalBed>
+      <positions>
+        <li>(22, 0, 14)</li>
+        <li>(24, 0, 14)</li>
+        <li>(22, 0, 17)</li>
+        <li>(24, 0, 17)</li>
+      </positions>
+      <stuff>Steel</stuff>
+      <quality>Good</quality>
+    </HospitalBed>
+    <VitalsMonitor>
+      <positions>
+        <li>(23, 0, 14)</li>
+        <li>(25, 0, 14)</li>
+      </positions>
+    </VitalsMonitor>
+    <TorchLamp>
+      <positions>
+        <li>(9, 0, 6)</li>
+        <li>(17, 0, 6)</li>
+        <li>(10, 0, 21)</li>
+        <li>(18, 0, 21)</li>
+      </positions>
+    </TorchLamp>
+  </things>
+  <terrain>
+    <TileMarble>
+      <rects>
+        <li>(12,1,14,5)</li>
+        <li>(11,2,11,5)</li>
+        <li>(15,2,15,5)</li>
+        <li>(10,3,10,5)</li>
+        <li>(16,3,16,5)</li>
+        <li>(9,4,9,5)</li>
+        <li>(17,4,17,5)</li>
+      </rects>
+    </TileMarble>
+    <TileGranite>
+      <rects>
+        <li>(1,6,7,10)</li>
+        <li>(9,6,11,21)</li>
+        <li>(15,6,17,21)</li>
+        <li>(19,6,19,10)</li>
+        <li>(4,11,4,18)</li>
+        <li>(8,11,8,21)</li>
+        <li>(18,11,18,21)</li>
+        <li>(1,12,3,18)</li>
+        <li>(5,12,6,14)</li>
+        <li>(24,12,24,12)</li>
+        <li>(20,13,20,14)</li>
+        <li>(5,15,5,18)</li>
+        <li>(7,15,7,21)</li>
+        <li>(19,15,19,21)</li>
+        <li>(6,16,6,16)</li>
+        <li>(20,16,20,16)</li>
+        <li>(6,19,6,21)</li>
+        <li>(20,19,20,21)</li>
+        <li>(1,20,5,20)</li>
+        <li>(1,21,4,21)</li>
+      </rects>
+    </TileGranite>
+    <Carpet>
+      <rects>
+        <li>(12,6,14,22)</li>
+      </rects>
+    </Carpet>
+    <WoodFloor>
+      <rects>
+        <li>(20,6,25,11)</li>
+      </rects>
+    </WoodFloor>
+    <SterileTile>
+      <rects>
+        <li>(21,13,25,18)</li>
+        <li>(26,17,26,17)</li>
+      </rects>
+    </SterileTile>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <TileMarble>
+      <rects>
+        <li>(12,1,14,5)</li>
+        <li>(11,2,11,5)</li>
+        <li>(15,2,15,5)</li>
+        <li>(10,3,10,5)</li>
+        <li>(16,3,16,5)</li>
+        <li>(9,4,9,5)</li>
+        <li>(17,4,17,5)</li>
+      </rects>
+      </TileMarble>
+      <TileGranite>
+      <rects>
+        <li>(1,6,7,10)</li>
+        <li>(9,6,11,21)</li>
+        <li>(15,6,17,21)</li>
+        <li>(19,6,19,10)</li>
+        <li>(4,11,4,18)</li>
+        <li>(8,11,8,21)</li>
+        <li>(18,11,18,21)</li>
+        <li>(1,12,3,18)</li>
+        <li>(5,12,6,14)</li>
+        <li>(24,12,24,12)</li>
+        <li>(20,13,20,14)</li>
+        <li>(5,15,5,18)</li>
+        <li>(7,15,7,21)</li>
+        <li>(19,15,19,21)</li>
+        <li>(6,16,6,16)</li>
+        <li>(20,16,20,16)</li>
+        <li>(6,19,6,21)</li>
+        <li>(20,19,20,21)</li>
+        <li>(1,20,5,20)</li>
+        <li>(1,21,4,21)</li>
+      </rects>
+      </TileGranite>
+      <Carpet>
+      <rects>
+        <li>(12,6,14,22)</li>
+      </rects>
+      </Carpet>
+      <WoodFloor>
+      <rects>
+        <li>(20,6,25,11)</li>
+      </rects>
+      </WoodFloor>
+      <SterileTile>
+      <rects>
+        <li>(21,13,25,18)</li>
+        <li>(26,17,26,17)</li>
+      </rects>
+      </SterileTile>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(9,5,17,22)</li>
+        <li>(0,6,8,22)</li>
+        <li>(18,6,26,18)</li>
+        <li>(18,19,21,22)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(9,5,17,22)</li>
+        <li>(0,6,8,22)</li>
+        <li>(18,6,26,18)</li>
+        <li>(18,19,21,22)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
