@@ -1,0 +1,468 @@
+<PrefabDef>
+  <defName>Prefab_20261204_162129</defName>
+  <size>(19,35)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>工厂</name>
+    <description>w</description>
+    <tags>
+      <li>Other</li>
+    </tags>
+    <author>我的</author>
+    <category>Other</category>
+    <BuildingID>d60215db-bee2-4058-a213-579b80033c55</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>vanillaexpanded.vfefactory</packageId>
+        <name>Vanilla Furniture Expanded - Factory</name>
+        <version></version>
+        <modorder>215</modorder>
+        <steamWorkshopId>3686924415</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFEFactory_FactoryHopper</li>
+          <li>VFEFactory_AutomatedAssembler</li>
+          <li>VFEFactory_Heatsink</li>
+          <li>VFEFactory_Conveyor</li>
+          <li>VFEFactory_Booster</li>
+          <li>VFEFactory_AutomatedDrillPlatform</li>
+          <li>VFEF_FactoryFloor</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>adaptive.simplestorage</packageId>
+        <name>Adaptive Simple Storage</name>
+        <version></version>
+        <modorder>41</modorder>
+        <steamWorkshopId>3297307747</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>adaptive.storage.framework</packageId>
+            <steamWorkshopId>3033901359</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>MetalCrateD</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>工厂</default>
+        <zh-CN>工厂</zh-CN>
+      </name>
+      <description>
+        <default>w</default>
+        <zh-CN>w</zh-CN>
+      </description>
+      <tags>
+        <default>Other</default>
+      </tags>
+    </multiLanguage>
+    <thingKinds version="1">
+      <Buildings>
+        <li>HiddenConduit</li>
+        <li>MetalCrateD</li>
+        <li>VFEFactory_AutomatedAssembler</li>
+        <li>VFEFactory_AutomatedDrillPlatform</li>
+        <li>VFEFactory_Booster</li>
+        <li>VFEFactory_Conveyor</li>
+        <li>VFEFactory_FactoryHopper</li>
+        <li>VFEFactory_Heatsink</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Sandstone_RoughHewn</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>sandstone</li>
+            <li>sand</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>VFEF_FactoryFloor</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>MetalCrateD</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 2)</size>
+          <label>金属货箱D</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>625</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFEFactory_Conveyor</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>传送带</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>21.34</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFEFactory_FactoryHopper</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>工厂进料口</label>
+          <passability>Standable</passability>
+          <marketValue>39.44</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(5,0,5,0)</li>
+        <li>(13,0,13,0)</li>
+        <li>(10,3,10,3)</li>
+      </rects>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_AutomatedAssembler>
+      <positions>
+        <li>(5, 0, 3)</li>
+        <li>(14, 0, 9)</li>
+        <li>(14, 0, 16)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </VFEFactory_AutomatedAssembler>
+    <MetalCrateD>
+      <positions>
+        <li>(9, 0, 2)</li>
+        <li>(4, 0, 21)</li>
+        <li>(14, 0, 21)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </MetalCrateD>
+    <VFEFactory_AutomatedAssembler>
+      <position>(13, 0, 3)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <hp>782</hp>
+    </VFEFactory_AutomatedAssembler>
+    <VFEFactory_Heatsink>
+      <positions>
+        <li>(0, 0, 2)</li>
+        <li>(17, 0, 2)</li>
+      </positions>
+    </VFEFactory_Heatsink>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(2,2,2,2)</li>
+        <li>(2,4,2,4)</li>
+        <li>(11,8,11,8)</li>
+        <li>(11,10,11,10)</li>
+        <li>(11,15,11,15)</li>
+        <li>(11,17,11,17)</li>
+        <li>(5,22,5,22)</li>
+        <li>(15,22,15,22)</li>
+        <li>(5,26,5,26)</li>
+        <li>(15,26,15,26)</li>
+        <li>(5,29,5,29)</li>
+        <li>(15,29,15,29)</li>
+        <li>(5,33,5,33)</li>
+        <li>(15,33,15,33)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(16,2,16,2)</li>
+        <li>(8,3,8,3)</li>
+        <li>(16,4,16,4)</li>
+        <li>(7,8,7,8)</li>
+        <li>(17,9,17,9)</li>
+        <li>(7,10,7,10)</li>
+        <li>(7,15,7,15)</li>
+        <li>(17,16,17,16)</li>
+        <li>(7,17,7,17)</li>
+        <li>(3,22,3,22)</li>
+        <li>(13,22,13,22)</li>
+        <li>(3,26,3,26)</li>
+        <li>(13,26,13,26)</li>
+        <li>(3,29,3,29)</li>
+        <li>(13,29,13,29)</li>
+        <li>(3,33,3,33)</li>
+        <li>(13,33,13,33)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_Conveyor>
+      <rects>
+        <li>(9,3,9,3)</li>
+        <li>(0,5,0,6)</li>
+        <li>(18,5,18,16)</li>
+        <li>(7,7,7,7)</li>
+        <li>(9,7,9,18)</li>
+        <li>(11,7,11,7)</li>
+        <li>(0,10,0,16)</li>
+        <li>(4,22,4,33)</li>
+        <li>(14,22,14,33)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </VFEFactory_Conveyor>
+    <VFEFactory_Conveyor>
+      <rects>
+        <li>(0,4,1,4)</li>
+        <li>(11,6,12,6)</li>
+        <li>(10,7,10,8)</li>
+        <li>(10,10,10,10)</li>
+        <li>(10,15,10,15)</li>
+        <li>(10,17,10,17)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+    </VFEFactory_Conveyor>
+    <VFEFactory_Booster>
+      <positions>
+        <li>(9, 0, 4)</li>
+        <li>(9, 0, 5)</li>
+        <li>(3, 0, 6)</li>
+        <li>(15, 0, 6)</li>
+        <li>(15, 0, 12)</li>
+        <li>(15, 0, 13)</li>
+      </positions>
+    </VFEFactory_Booster>
+    <VFEFactory_Conveyor>
+      <rects>
+        <li>(17,4,18,4)</li>
+        <li>(6,6,7,6)</li>
+        <li>(8,7,8,8)</li>
+        <li>(8,10,8,10)</li>
+        <li>(8,15,8,15)</li>
+        <li>(8,17,8,17)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </VFEFactory_Conveyor>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(5,6,5,6)</li>
+        <li>(13,6,13,6)</li>
+        <li>(9,19,9,19)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_Conveyor>
+      <rects>
+        <li>(0,7,0,7)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>90</hp>
+    </VFEFactory_Conveyor>
+    <VFEFactory_AutomatedAssembler>
+      <position>(4, 0, 9)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <hp>768</hp>
+    </VFEFactory_AutomatedAssembler>
+    <HiddenConduit>
+      <rects>
+        <li>(4,7,14,7)</li>
+        <li>(4,8,4,34)</li>
+        <li>(14,8,14,34)</li>
+        <li>(5,22,13,22)</li>
+        <li>(5,33,13,33)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <VFEFactory_Conveyor>
+      <rects>
+        <li>(0,8,0,8)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>91</hp>
+    </VFEFactory_Conveyor>
+    <VFEFactory_Conveyor>
+      <rects>
+        <li>(0,9,0,9)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>95</hp>
+    </VFEFactory_Conveyor>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(1,9,1,9)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>142</hp>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_Booster>
+      <positions>
+        <li>(1, 0, 11)</li>
+        <li>(3, 0, 24)</li>
+        <li>(5, 0, 24)</li>
+        <li>(13, 0, 24)</li>
+        <li>(15, 0, 24)</li>
+        <li>(3, 0, 31)</li>
+        <li>(5, 0, 31)</li>
+        <li>(13, 0, 31)</li>
+        <li>(15, 0, 31)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </VFEFactory_Booster>
+    <VFEFactory_Booster>
+      <positions>
+        <li>(17, 0, 11)</li>
+        <li>(17, 0, 14)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </VFEFactory_Booster>
+    <VFEFactory_Booster>
+      <positions>
+        <li>(3, 0, 12)</li>
+        <li>(3, 0, 13)</li>
+        <li>(1, 0, 24)</li>
+        <li>(7, 0, 24)</li>
+        <li>(11, 0, 24)</li>
+        <li>(17, 0, 24)</li>
+        <li>(1, 0, 31)</li>
+        <li>(7, 0, 31)</li>
+        <li>(11, 0, 31)</li>
+        <li>(17, 0, 31)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+    </VFEFactory_Booster>
+    <VFEFactory_Heatsink>
+      <position>(5, 0, 13)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+    </VFEFactory_Heatsink>
+    <VFEFactory_Heatsink>
+      <position>(13, 0, 12)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </VFEFactory_Heatsink>
+    <VFEFactory_Booster>
+      <position>(1, 0, 14)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>128</hp>
+    </VFEFactory_Booster>
+    <VFEFactory_AutomatedAssembler>
+      <position>(4, 0, 16)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <hp>764</hp>
+    </VFEFactory_AutomatedAssembler>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(1,16,1,16)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>138</hp>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_AutomatedDrillPlatform>
+      <position>(1, 0, 22)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>225</hp>
+    </VFEFactory_AutomatedDrillPlatform>
+    <VFEFactory_AutomatedDrillPlatform>
+      <positions>
+        <li>(7, 0, 22)</li>
+        <li>(17, 0, 22)</li>
+        <li>(7, 0, 26)</li>
+        <li>(17, 0, 26)</li>
+        <li>(7, 0, 29)</li>
+        <li>(17, 0, 29)</li>
+        <li>(7, 0, 33)</li>
+        <li>(17, 0, 33)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </VFEFactory_AutomatedDrillPlatform>
+    <VFEFactory_AutomatedDrillPlatform>
+      <positions>
+        <li>(11, 0, 22)</li>
+        <li>(1, 0, 26)</li>
+        <li>(11, 0, 26)</li>
+        <li>(1, 0, 29)</li>
+        <li>(11, 0, 29)</li>
+        <li>(1, 0, 33)</li>
+        <li>(11, 0, 33)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </VFEFactory_AutomatedDrillPlatform>
+  </things>
+  <terrain>
+    <VFEF_FactoryFloor>
+      <rects>
+        <li>(0,0,18,34)</li>
+      </rects>
+    </VFEF_FactoryFloor>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <VFEF_FactoryFloor>
+        <rects>
+          <li>(0,0,18,34)</li>
+        </rects>
+      </VFEF_FactoryFloor>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Sandstone_RoughHewn>
+        <rects>
+          <li>(0,31,0,34)</li>
+          <li>(1,33,1,34)</li>
+        </rects>
+      </Sandstone_RoughHewn>
+    </terrainLayerDetail>
+  </terrainLayers>
+</PrefabDef>
