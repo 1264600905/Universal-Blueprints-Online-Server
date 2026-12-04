@@ -1,0 +1,480 @@
+<PrefabDef>
+  <defName>Prefab_20261204_233623</defName>
+  <size>(13,13)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>13X13四套联合双人小卧室（应急）</name>
+    <description>适用于突然接受人员，应急建造的胶囊房，整体尺寸13x13</description>
+    <tags>
+      <li>Dormitory</li>
+    </tags>
+    <author>至一</author>
+    <category>Dormitory</category>
+    <BuildingID>f1255fe4-71d3-4453-902c-644380a81f03</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>kindseal.ufli</packageId>
+        <name>联合轻工家具拓展-UF Light Industries Furniture</name>
+        <version></version>
+        <modorder>266</modorder>
+        <steamWorkshopId>3651799915</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>UFLI_Wall</li>
+          <li>UFLI_1X1_Table</li>
+          <li>UFLI_Walllamp</li>
+          <li>UFLI_CabinetD</li>
+          <li>UFLI_Chair</li>
+          <li>UFLI_1_Autodoor</li>
+          <li>UFLI_Bed</li>
+          <li>UFLI_Endtable</li>
+          <li>UFLI_Vent</li>
+          <li>UFLI_groundlight</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ks.flooringfloors</packageId>
+        <name>Flooring Floors</name>
+        <version>11</version>
+        <modorder>243</modorder>
+        <steamWorkshopId>3531114826</steamWorkshopId>
+        <things>
+          <li>KS_MetalPolishedSteel</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>13X13四套联合双人小卧室（应急）</default>
+        <zh-CN>13X13四套联合双人小卧室（应急）</zh-CN>
+      </name>
+      <description>
+        <default>适用于突然接受人员，应急建造的胶囊房，整体尺寸13x13</default>
+        <zh-CN>适用于突然接受人员，应急建造的胶囊房，整体尺寸13x13</zh-CN>
+      </description>
+      <tags>
+        <default>Dormitory</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>UFLI_Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>UFLI_1_Autodoor</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>HiddenConduit</li>
+        <li>UFLI_1X1_Table</li>
+        <li>UFLI_1_Autodoor</li>
+        <li>UFLI_Bed</li>
+        <li>UFLI_CabinetD</li>
+        <li>UFLI_Chair</li>
+        <li>UFLI_Endtable</li>
+        <li>UFLI_Vent</li>
+        <li>UFLI_Wall</li>
+        <li>UFLI_Walllamp</li>
+        <li>UFLI_groundlight</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>KS_MetalPolishedSteel</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>metal</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_1X1_Table</defName>
+        <tags>
+          <li>Table</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>联合桌 1X1</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>31.44</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_1_Autodoor</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources>
+          <li>Autodoor</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>联合自动门 1X1</label>
+          <passability>Standable</passability>
+          <marketValue>146.88</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_Bed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources>
+          <li>Bed</li>
+        </builtinSources>
+        <match>
+          <size>(1, 2)</size>
+          <label>联合智能单人床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>194.88</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_CabinetD</defName>
+        <tags>
+          <li>Bedside</li>
+        </tags>
+        <builtinSources>
+          <li>Dresser</li>
+        </builtinSources>
+        <match>
+          <size>(2, 1)</size>
+          <label>联合矮柜</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>71.8</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_Chair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources>
+          <li>DiningChair</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>联合人体工程学椅</label>
+          <passability>Standable</passability>
+          <marketValue>63.6</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_Endtable</defName>
+        <tags>
+          <li>Bedside</li>
+        </tags>
+        <builtinSources>
+          <li>EndTable</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>联合床头柜</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>21.26</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources>
+          <li>Wall</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>联合墙体</label>
+          <passability>Impassable</passability>
+          <marketValue>2</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_Walllamp</defName>
+        <tags>
+          <li>Attachment</li>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources>
+          <li>WallLamp</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>联合壁灯</label>
+          <passability>Standable</passability>
+          <marketValue>29.58</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>UFLI_groundlight</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>联合地灯</label>
+          <passability>Standable</passability>
+          <marketValue>29.58</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <HiddenConduit>
+      <rects>
+        <li>(0,0,12,0)</li>
+        <li>(0,12,12,12)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <UFLI_Wall>
+      <rects>
+        <li>(0,0,4,0)</li>
+        <li>(8,0,12,0)</li>
+        <li>(0,1,0,12)</li>
+        <li>(4,1,4,1)</li>
+        <li>(8,1,8,1)</li>
+        <li>(12,1,12,12)</li>
+        <li>(4,3,4,7)</li>
+        <li>(8,3,8,7)</li>
+        <li>(1,6,3,6)</li>
+        <li>(9,6,11,6)</li>
+        <li>(4,9,4,12)</li>
+        <li>(8,9,8,12)</li>
+        <li>(1,12,3,12)</li>
+        <li>(9,12,11,12)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Wall>
+    <UFLI_1X1_Table>
+      <rects>
+        <li>(1,1,1,1)</li>
+        <li>(11,1,11,1)</li>
+        <li>(1,7,1,7)</li>
+        <li>(11,7,11,7)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_1X1_Table>
+    <UFLI_Walllamp>
+      <rects>
+        <li>(2,1,2,1)</li>
+        <li>(10,1,10,1)</li>
+        <li>(2,7,2,7)</li>
+        <li>(10,7,10,7)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </UFLI_Walllamp>
+    <UFLI_CabinetD>
+      <positions>
+        <li>(2, 0, 1)</li>
+        <li>(9, 0, 1)</li>
+        <li>(2, 0, 7)</li>
+        <li>(9, 0, 7)</li>
+      </positions>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_CabinetD>
+    <UFLI_Chair>
+      <rects>
+        <li>(1,2,1,2)</li>
+        <li>(11,2,11,2)</li>
+        <li>(1,8,1,8)</li>
+        <li>(11,8,11,8)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Chair>
+    <UFLI_1_Autodoor>
+      <rects>
+        <li>(4,2,4,2)</li>
+        <li>(8,2,8,2)</li>
+        <li>(4,8,4,8)</li>
+        <li>(8,8,8,8)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_1_Autodoor>
+    <UFLI_Bed>
+      <positions>
+        <li>(1, 0, 3)</li>
+        <li>(1, 0, 5)</li>
+        <li>(1, 0, 9)</li>
+        <li>(1, 0, 11)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <UFLI_Bed>
+      <positions>
+        <li>(11, 0, 3)</li>
+        <li>(11, 0, 5)</li>
+        <li>(11, 0, 11)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+    <UFLI_Endtable>
+      <rects>
+        <li>(1,4,1,4)</li>
+        <li>(1,10,1,10)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Endtable>
+    <UFLI_Endtable>
+      <rects>
+        <li>(11,4,11,4)</li>
+        <li>(11,10,11,10)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Endtable>
+    <UFLI_Vent>
+      <rects>
+        <li>(4,5,4,5)</li>
+        <li>(8,5,8,5)</li>
+        <li>(4,11,4,11)</li>
+        <li>(8,11,8,11)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+    </UFLI_Vent>
+    <UFLI_groundlight>
+      <rects>
+        <li>(6,6,6,6)</li>
+      </rects>
+    </UFLI_groundlight>
+    <UFLI_Bed>
+      <position>(11, 0, 9)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </UFLI_Bed>
+  </things>
+  <terrain>
+    <KS_MetalPolishedSteel>
+      <rects>
+        <li>(5,0,7,12)</li>
+        <li>(1,1,3,5)</li>
+        <li>(9,1,11,5)</li>
+        <li>(4,2,4,2)</li>
+        <li>(8,2,8,2)</li>
+        <li>(1,7,3,11)</li>
+        <li>(9,7,11,11)</li>
+        <li>(4,8,4,8)</li>
+        <li>(8,8,8,8)</li>
+      </rects>
+    </KS_MetalPolishedSteel>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <KS_MetalPolishedSteel>
+        <rects>
+          <li>(5,0,7,12)</li>
+          <li>(1,1,3,5)</li>
+          <li>(9,1,11,5)</li>
+          <li>(4,2,4,2)</li>
+          <li>(8,2,8,2)</li>
+          <li>(1,7,3,11)</li>
+          <li>(9,7,11,11)</li>
+          <li>(4,8,4,8)</li>
+          <li>(8,8,8,8)</li>
+        </rects>
+      </KS_MetalPolishedSteel>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,12,12)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,12,12)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
