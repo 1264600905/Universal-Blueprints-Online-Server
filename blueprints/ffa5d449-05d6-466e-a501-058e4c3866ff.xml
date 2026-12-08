@@ -1,0 +1,833 @@
+<PrefabDef>
+  <defName>Prefab_20261208_140157</defName>
+  <size>(25,25)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>1</name>
+    <description>1111</description>
+    <tags>
+      <li>Other</li>
+    </tags>
+    <author>Heretic</author>
+    <category>Other</category>
+    <BuildingID>ffa5d449-05d6-466e-a501-058e4c3866ff</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>yukishiro.venariumrace</packageId>
+        <name>Venarium Race</name>
+        <version></version>
+        <modorder>161</modorder>
+        <steamWorkshopId>3556288602</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>ludeon.rimworld</packageId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.biotech</packageId>
+          </li>
+          <li>
+            <packageId>erdelf.humanoidalienraces</packageId>
+            <steamWorkshopId>839005762</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Venarium_StreetLampPower</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ancot.milirarace</packageId>
+        <name>Milira Race</name>
+        <version></version>
+        <modorder>153</modorder>
+        <steamWorkshopId>3256974620</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>erdelf.humanoidalienraces</packageId>
+            <steamWorkshopId>839005762</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ancot.ancotlibrary</packageId>
+            <steamWorkshopId>2988801276</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.royalty</packageId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.biotech</packageId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Milian_Recharger</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>sbz.neatstorage</packageId>
+        <name>[sbz] Neat Storage</name>
+        <version></version>
+        <modorder>207</modorder>
+        <steamWorkshopId>3416243474</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>adaptive.storage.framework</packageId>
+            <steamWorkshopId>3033901359</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>sbz_Crate</li>
+          <li>sbz_MidCrate</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>sbz.neatstoragefridge</packageId>
+        <name>[sbz] Fridge</name>
+        <version></version>
+        <modorder>205</modorder>
+        <steamWorkshopId>3486264784</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>adaptive.storage.framework</packageId>
+            <steamWorkshopId>3033901359</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>sbz_DoubleChestFridge</li>
+          <li>sbz_CorpseFridge</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.royalty</packageId>
+        <name>Royalty</name>
+        <version></version>
+        <modorder>6</modorder>
+        <things>
+          <li>FineTileGranite</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>1</default>
+        <zh-CN>1</zh-CN>
+        <zh-TW>大型綠色能源發電站</zh-TW>
+        <en>clean energy plant</en>
+        <ru>завод чистой энергии</ru>
+        <fr><![CDATA[centrale d'énergie propre]]></fr>
+        <ja>大型グリーンエネルギー発電所</ja>
+      </name>
+      <description>
+        <default>1111</default>
+        <zh-CN>1111</zh-CN>
+        <zh-TW>帶有24個太陽能板和8個風力發電機的大型綠色能源發電站。</zh-TW>
+        <en>A big clean energy plant containing 24 solar panels and 8 wind turbines.</en>
+        <ru>Большой завод чистой энергии, содержащий 24 солнечные панели и 8 ветряных турбин.</ru>
+        <fr><![CDATA[Une grande centrale d'énergie propre contenant 24 panneaux solaires et 8 éoliennes.]]></fr>
+        <ja>24台のソーラーパネルと8台の風力発電機を備えた大型グリーンエネルギー発電所。</ja>
+      </description>
+      <tags>
+        <default>Other</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Autodoor</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Armchair</li>
+        <li>Autodoor</li>
+        <li>DiningChair</li>
+        <li>ElectricStove</li>
+        <li>HiTechResearchBench</li>
+        <li>HiddenConduit</li>
+        <li>Milian_Recharger</li>
+        <li>MultiAnalyzer</li>
+        <li>Table1x2c</li>
+        <li>TableButcher</li>
+        <li>VanometricPowerCell</li>
+        <li>Venarium_StreetLampPower</li>
+        <li>Wall</li>
+        <li>sbz_CorpseFridge</li>
+        <li>sbz_Crate</li>
+        <li>sbz_DoubleChestFridge</li>
+        <li>sbz_MidCrate</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>FineTileGranite</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>BlocksGranite</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>granite</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>scar_Compost</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>SoilRich</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>SterileTile</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+            <li>Silver</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Armchair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>扶手椅</label>
+          <passability>Standable</passability>
+          <marketValue>270</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Autodoor</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>自动门</label>
+          <passability>Standable</passability>
+          <marketValue>193.96</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>DiningChair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>餐椅</label>
+          <passability>Standable</passability>
+          <marketValue>118.8</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ElectricStove</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>炉灶（电力）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>225</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Table1x2c</defName>
+        <tags>
+          <li>Table</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 2)</size>
+          <label>桌子（1x2）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>58.7</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>TableButcher</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>屠宰台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>157.2</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Venarium_StreetLampPower</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>电力悬浮灯</label>
+          <passability>Standable</passability>
+          <marketValue>66.4</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_CorpseFridge</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 2)</size>
+          <label>尸体冰箱</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>230</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_Crate</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 2)</size>
+          <label>大陈列箱</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>167.2</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_DoubleChestFridge</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>冰箱（1x2）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>113.76</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_MidCrate</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>陈列箱</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>83.6</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(0,0,5,0)</li>
+        <li>(7,0,17,0)</li>
+        <li>(19,0,24,0)</li>
+        <li>(0,1,0,24)</li>
+        <li>(12,1,12,5)</li>
+        <li>(24,1,24,5)</li>
+        <li>(12,7,12,17)</li>
+        <li>(24,7,24,17)</li>
+        <li>(1,12,5,12)</li>
+        <li>(7,12,11,12)</li>
+        <li>(13,12,17,12)</li>
+        <li>(19,12,23,12)</li>
+        <li>(12,19,15,19)</li>
+        <li>(17,19,17,24)</li>
+        <li>(19,19,19,24)</li>
+        <li>(21,19,24,19)</li>
+        <li>(12,20,12,24)</li>
+        <li>(24,20,24,24)</li>
+        <li>(1,24,11,24)</li>
+        <li>(13,24,16,24)</li>
+        <li>(20,24,23,24)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+    </Wall>
+    <HiddenConduit>
+      <rects>
+        <li>(6,0,6,24)</li>
+        <li>(18,0,18,24)</li>
+        <li>(0,6,5,6)</li>
+        <li>(7,6,17,6)</li>
+        <li>(19,6,24,6)</li>
+        <li>(0,18,5,18)</li>
+        <li>(7,18,17,18)</li>
+        <li>(19,18,24,18)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <Autodoor>
+      <rects>
+        <li>(6,0,6,0)</li>
+        <li>(18,0,18,0)</li>
+        <li>(6,12,6,12)</li>
+        <li>(18,12,18,12)</li>
+        <li>(16,19,16,19)</li>
+        <li>(20,19,20,19)</li>
+        <li>(18,24,18,24)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+    </Autodoor>
+    <HiTechResearchBench>
+      <position>(15, 0, 2)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+    </HiTechResearchBench>
+    <MultiAnalyzer>
+      <position>(13, 0, 3)</position>
+    </MultiAnalyzer>
+    <Armchair>
+      <rects>
+        <li>(15,3,15,3)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Leather_Human</stuff>
+      <quality>Masterwork</quality>
+    </Armchair>
+    <Venarium_StreetLampPower>
+      <rects>
+        <li>(1,5,1,5)</li>
+        <li>(11,5,11,5)</li>
+        <li>(13,5,13,5)</li>
+        <li>(23,5,23,5)</li>
+        <li>(11,7,11,7)</li>
+        <li>(13,7,13,7)</li>
+        <li>(23,7,23,7)</li>
+        <li>(1,17,1,17)</li>
+        <li>(11,17,11,17)</li>
+        <li>(13,17,13,17)</li>
+        <li>(23,17,23,17)</li>
+        <li>(1,19,1,19)</li>
+        <li>(11,19,11,19)</li>
+        <li>(13,20,13,20)</li>
+        <li>(23,20,23,20)</li>
+      </rects>
+    </Venarium_StreetLampPower>
+    <Autodoor>
+      <rects>
+        <li>(12,6,12,6)</li>
+        <li>(24,6,24,6)</li>
+        <li>(12,18,12,18)</li>
+        <li>(24,18,24,18)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>BlocksGranite</stuff>
+    </Autodoor>
+    <VanometricPowerCell>
+      <positions>
+        <li>(2, 0, 7)</li>
+        <li>(4, 0, 7)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </VanometricPowerCell>
+    <VanometricPowerCell>
+      <positions>
+        <li>(1, 0, 8)</li>
+        <li>(2, 0, 8)</li>
+        <li>(3, 0, 8)</li>
+        <li>(4, 0, 8)</li>
+        <li>(5, 0, 8)</li>
+        <li>(1, 0, 10)</li>
+        <li>(2, 0, 10)</li>
+        <li>(3, 0, 10)</li>
+        <li>(4, 0, 10)</li>
+        <li>(5, 0, 10)</li>
+      </positions>
+    </VanometricPowerCell>
+    <Milian_Recharger>
+      <rects>
+        <li>(13,11,13,11)</li>
+      </rects>
+    </Milian_Recharger>
+    <sbz_Crate>
+      <positions>
+        <li>(2, 0, 14)</li>
+        <li>(4, 0, 14)</li>
+        <li>(9, 0, 14)</li>
+        <li>(11, 0, 14)</li>
+        <li>(2, 0, 16)</li>
+        <li>(4, 0, 16)</li>
+        <li>(9, 0, 16)</li>
+        <li>(11, 0, 16)</li>
+        <li>(2, 0, 21)</li>
+        <li>(4, 0, 21)</li>
+        <li>(6, 0, 21)</li>
+        <li>(8, 0, 21)</li>
+        <li>(10, 0, 21)</li>
+        <li>(2, 0, 23)</li>
+        <li>(4, 0, 23)</li>
+        <li>(6, 0, 23)</li>
+        <li>(8, 0, 23)</li>
+        <li>(10, 0, 23)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+    </sbz_Crate>
+    <sbz_MidCrate>
+      <positions>
+        <li>(5, 0, 14)</li>
+        <li>(7, 0, 14)</li>
+        <li>(5, 0, 16)</li>
+        <li>(7, 0, 16)</li>
+        <li>(11, 0, 21)</li>
+        <li>(11, 0, 23)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+    </sbz_MidCrate>
+    <sbz_DoubleChestFridge>
+      <positions>
+        <li>(14, 0, 13)</li>
+        <li>(16, 0, 13)</li>
+        <li>(23, 0, 13)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+    </sbz_DoubleChestFridge>
+    <sbz_DoubleChestFridge>
+      <positions>
+        <li>(20, 0, 13)</li>
+        <li>(13, 0, 20)</li>
+        <li>(13, 0, 21)</li>
+      </positions>
+    </sbz_DoubleChestFridge>
+    <DiningChair>
+      <rects>
+        <li>(13,14,13,14)</li>
+        <li>(15,15,15,15)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Excellent</quality>
+    </DiningChair>
+    <Table1x2c>
+      <position>(14, 0, 14)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Excellent</quality>
+    </Table1x2c>
+    <DiningChair>
+      <rects>
+        <li>(15,14,15,14)</li>
+        <li>(13,15,13,15)</li>
+        <li>(13,17,13,17)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Masterwork</quality>
+    </DiningChair>
+    <Table1x2c>
+      <positions>
+        <li>(16, 0, 14)</li>
+        <li>(16, 0, 16)</li>
+      </positions>
+      <stuff>WoodLog</stuff>
+      <quality>Masterwork</quality>
+    </Table1x2c>
+    <DiningChair>
+      <rects>
+        <li>(13,16,13,16)</li>
+        <li>(15,16,15,17)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+    </DiningChair>
+    <Table1x2c>
+      <position>(14, 0, 16)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Poor</quality>
+    </Table1x2c>
+    <sbz_MidCrate>
+      <positions>
+        <li>(2, 0, 17)</li>
+        <li>(4, 0, 17)</li>
+        <li>(9, 0, 17)</li>
+        <li>(11, 0, 17)</li>
+        <li>(2, 0, 19)</li>
+        <li>(4, 0, 19)</li>
+        <li>(6, 0, 19)</li>
+        <li>(8, 0, 19)</li>
+        <li>(10, 0, 19)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+    </sbz_MidCrate>
+    <sbz_CorpseFridge>
+      <position>(22, 0, 20)</position>
+    </sbz_CorpseFridge>
+    <Armchair>
+      <rects>
+        <li>(14,22,14,22)</li>
+        <li>(22,22,22,22)</li>
+      </rects>
+      <stuff>Leather_Human</stuff>
+      <quality>Excellent</quality>
+    </Armchair>
+    <sbz_DoubleChestFridge>
+      <position>(16, 0, 22)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </sbz_DoubleChestFridge>
+    <ElectricStove>
+      <position>(14, 0, 23)</position>
+    </ElectricStove>
+    <TableButcher>
+      <position>(22, 0, 23)</position>
+      <stuff>WoodLog</stuff>
+    </TableButcher>
+  </things>
+  <terrain>
+    <Soil>
+      <rects>
+        <li>(0,0,5,0)</li>
+        <li>(7,0,11,0)</li>
+        <li>(0,1,0,24)</li>
+        <li>(1,12,5,12)</li>
+        <li>(7,12,12,12)</li>
+        <li>(12,13,12,17)</li>
+        <li>(12,19,12,24)</li>
+        <li>(1,24,11,24)</li>
+      </rects>
+    </Soil>
+    <FineTileGranite>
+      <rects>
+        <li>(6,0,6,23)</li>
+        <li>(1,1,5,11)</li>
+        <li>(7,1,11,11)</li>
+        <li>(12,6,12,6)</li>
+        <li>(1,13,5,23)</li>
+        <li>(7,13,11,23)</li>
+        <li>(12,18,12,18)</li>
+      </rects>
+    </FineTileGranite>
+    <SterileTile>
+      <rects>
+        <li>(12,0,24,5)</li>
+        <li>(13,6,24,24)</li>
+        <li>(12,7,12,11)</li>
+      </rects>
+    </SterileTile>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <Soil>
+        <rects>
+          <li>(0,0,5,0)</li>
+          <li>(7,0,11,0)</li>
+          <li>(0,1,0,24)</li>
+          <li>(1,12,5,12)</li>
+          <li>(7,12,12,12)</li>
+          <li>(12,13,12,17)</li>
+          <li>(12,19,12,24)</li>
+          <li>(1,24,11,24)</li>
+        </rects>
+      </Soil>
+      <FineTileGranite>
+        <rects>
+          <li>(6,0,6,23)</li>
+          <li>(1,1,5,11)</li>
+          <li>(7,1,11,11)</li>
+          <li>(12,6,12,6)</li>
+          <li>(1,13,5,23)</li>
+          <li>(7,13,11,23)</li>
+          <li>(12,18,12,18)</li>
+        </rects>
+      </FineTileGranite>
+      <SterileTile>
+        <rects>
+          <li>(12,0,24,5)</li>
+          <li>(13,6,24,24)</li>
+          <li>(12,7,12,11)</li>
+        </rects>
+      </SterileTile>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(6,0,6,23)</li>
+          <li>(12,0,24,11)</li>
+          <li>(1,1,5,11)</li>
+          <li>(7,1,11,11)</li>
+          <li>(13,12,24,23)</li>
+          <li>(1,13,5,23)</li>
+          <li>(7,13,11,23)</li>
+          <li>(12,18,12,18)</li>
+          <li>(13,24,13,24)</li>
+          <li>(16,24,24,24)</li>
+        </rects>
+      </Soil>
+      <SoilRich>
+        <rects>
+          <li>(14,24,15,24)</li>
+        </rects>
+      </SoilRich>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,24,24)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,24,24)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
