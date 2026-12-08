@@ -1,0 +1,621 @@
+<PrefabDef>
+  <defName>Prefab_20261208_140207</defName>
+  <size>(25,12)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>2</name>
+    <description>1111</description>
+    <tags>
+      <li>Other</li>
+    </tags>
+    <author>Heretic</author>
+    <category>Other</category>
+    <BuildingID>0070411e-68c8-4816-88d4-3e6b73a0837e</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>yukishiro.venariumrace</packageId>
+        <name>Venarium Race</name>
+        <version></version>
+        <modorder>161</modorder>
+        <steamWorkshopId>3556288602</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>ludeon.rimworld</packageId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.biotech</packageId>
+          </li>
+          <li>
+            <packageId>erdelf.humanoidalienraces</packageId>
+            <steamWorkshopId>839005762</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Venarium_StreetLampPower</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ancot.milirarace</packageId>
+        <name>Milira Race</name>
+        <version></version>
+        <modorder>153</modorder>
+        <steamWorkshopId>3256974620</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>erdelf.humanoidalienraces</packageId>
+            <steamWorkshopId>839005762</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ancot.ancotlibrary</packageId>
+            <steamWorkshopId>2988801276</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.royalty</packageId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.biotech</packageId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Milira_SunBlasterBoosterJar</li>
+          <li>Milira_SunBlastFurnace</li>
+          <li>Milira_TailoringBench</li>
+          <li>Milira_UniversalBench</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>valeries.miliraexpansion</packageId>
+        <name>瓦莱丽的米莉拉扩展包</name>
+        <version></version>
+        <modorder>154</modorder>
+        <steamWorkshopId>3422615030</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>ancot.milirarace</packageId>
+            <steamWorkshopId>3256974620</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>erdelf.humanoidalienraces</packageId>
+            <steamWorkshopId>839005762</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ancot.ancotlibrary</packageId>
+            <steamWorkshopId>2988801276</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.royalty</packageId>
+          </li>
+          <li>
+            <packageId>ludeon.rimworld.biotech</packageId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Milira_CVDFurnace</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.royalty</packageId>
+        <name>Royalty</name>
+        <version></version>
+        <modorder>6</modorder>
+        <things>
+          <li>FineTileGranite</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>2</default>
+        <zh-CN>2</zh-CN>
+        <zh-TW>大型綠色能源發電站</zh-TW>
+        <en>clean energy plant</en>
+        <ru>завод чистой энергии</ru>
+        <fr><![CDATA[centrale d'énergie propre]]></fr>
+        <ja>大型グリーンエネルギー発電所</ja>
+      </name>
+      <description>
+        <default>1111</default>
+        <zh-CN>1111</zh-CN>
+        <zh-TW>帶有24個太陽能板和8個風力發電機的大型綠色能源發電站。</zh-TW>
+        <en>A big clean energy plant containing 24 solar panels and 8 wind turbines.</en>
+        <ru>Большой завод чистой энергии, содержащий 24 солнечные панели и 8 ветряных турбин.</ru>
+        <fr><![CDATA[Une grande centrale d'énergie propre contenant 24 panneaux solaires et 8 éoliennes.]]></fr>
+        <ja>24台のソーラーパネルと8台の風力発電機を備えた大型グリーンエネルギー発電所。</ja>
+      </description>
+      <tags>
+        <default>Other</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Door</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Autodoor</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Armchair</li>
+        <li>Autodoor</li>
+        <li>BiofuelRefinery</li>
+        <li>Door</li>
+        <li>ElectricSmelter</li>
+        <li>HiddenConduit</li>
+        <li>Milira_CVDFurnace</li>
+        <li>Milira_SunBlastFurnace</li>
+        <li>Milira_SunBlasterBoosterJar</li>
+        <li>Milira_TailoringBench</li>
+        <li>Milira_UniversalBench</li>
+        <li>TableMachining</li>
+        <li>TableStonecutter</li>
+        <li>Venarium_StreetLampPower</li>
+        <li>Wall</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>FineTileGranite</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>BlocksGranite</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>granite</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>scar_Compost</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Armchair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>扶手椅</label>
+          <passability>Standable</passability>
+          <marketValue>270</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Autodoor</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>自动门</label>
+          <passability>Standable</passability>
+          <marketValue>193.96</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>BiofuelRefinery</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 2)</size>
+          <label>精炼设备</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>390</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Door</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>门</label>
+          <passability>Standable</passability>
+          <marketValue>53.06</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ElectricSmelter</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>熔炼器（电力）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>400</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Milira_CVDFurnace</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>CVD气相沉积炉</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>695</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Milira_SunBlastFurnace</defName>
+        <tags>
+          <li>Lamp</li>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 2)</size>
+          <label>太阳熔炉</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>6305</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Milira_TailoringBench</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>米莉拉缝纫台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>1105</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Milira_UniversalBench</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>米莉拉通用工作台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>1690</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>TableMachining</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>机械加工台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>455</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>TableStonecutter</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>切石桌</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>215</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Venarium_StreetLampPower</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>电力悬浮灯</label>
+          <passability>Standable</passability>
+          <marketValue>66.4</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(0,0,17,0)</li>
+        <li>(19,0,24,0)</li>
+        <li>(0,1,0,11)</li>
+        <li>(12,1,12,5)</li>
+        <li>(24,1,24,5)</li>
+        <li>(12,7,12,11)</li>
+        <li>(24,7,24,11)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+    </Wall>
+    <HiddenConduit>
+      <rects>
+        <li>(6,0,6,11)</li>
+        <li>(18,0,18,11)</li>
+        <li>(0,6,5,6)</li>
+        <li>(7,6,17,6)</li>
+        <li>(19,6,24,6)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <Door>
+      <rects>
+        <li>(18,0,18,0)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+    </Door>
+    <TableMachining>
+      <position>(1, 0, 5)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </TableMachining>
+    <Venarium_StreetLampPower>
+      <rects>
+        <li>(1,5,1,5)</li>
+        <li>(11,5,11,5)</li>
+        <li>(13,5,13,5)</li>
+        <li>(23,5,23,5)</li>
+        <li>(1,7,1,7)</li>
+        <li>(11,7,11,7)</li>
+        <li>(13,7,13,7)</li>
+        <li>(23,7,23,7)</li>
+      </rects>
+    </Venarium_StreetLampPower>
+    <Armchair>
+      <rects>
+        <li>(2,5,2,5)</li>
+        <li>(3,8,3,8)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Leather_Human</stuff>
+      <quality>Excellent</quality>
+    </Armchair>
+    <Armchair>
+      <rects>
+        <li>(6,5,6,5)</li>
+      </rects>
+      <stuff>Leather_Human</stuff>
+      <quality>Masterwork</quality>
+    </Armchair>
+    <Milira_SunBlasterBoosterJar>
+      <rects>
+        <li>(4,6,4,7)</li>
+        <li>(8,6,8,7)</li>
+      </rects>
+    </Milira_SunBlasterBoosterJar>
+    <Milira_SunBlastFurnace>
+      <position>(6, 0, 6)</position>
+    </Milira_SunBlastFurnace>
+    <Autodoor>
+      <rects>
+        <li>(12,6,12,6)</li>
+        <li>(24,6,24,6)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>BlocksGranite</stuff>
+    </Autodoor>
+    <BiofuelRefinery>
+      <position>(2, 0, 8)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </BiofuelRefinery>
+    <Armchair>
+      <rects>
+        <li>(10,7,10,7)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Leather_Human</stuff>
+      <quality>Masterwork</quality>
+    </Armchair>
+    <ElectricSmelter>
+      <position>(11, 0, 9)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+    </ElectricSmelter>
+    <Armchair>
+      <rects>
+        <li>(10,9,10,9)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Leather_Human</stuff>
+      <quality>Normal</quality>
+    </Armchair>
+    <Armchair>
+      <rects>
+        <li>(2,10,2,10)</li>
+        <li>(5,10,5,10)</li>
+        <li>(8,10,8,10)</li>
+        <li>(10,10,10,10)</li>
+      </rects>
+      <stuff>Leather_Human</stuff>
+      <quality>Normal</quality>
+    </Armchair>
+    <Milira_CVDFurnace>
+      <position>(2, 0, 11)</position>
+    </Milira_CVDFurnace>
+    <Milira_TailoringBench>
+      <position>(4, 0, 11)</position>
+    </Milira_TailoringBench>
+    <Milira_UniversalBench>
+      <position>(7, 0, 11)</position>
+    </Milira_UniversalBench>
+    <TableStonecutter>
+      <position>(10, 0, 11)</position>
+      <stuff>WoodLog</stuff>
+    </TableStonecutter>
+  </things>
+  <terrain>
+    <Soil>
+      <rects>
+        <li>(0,0,24,0)</li>
+        <li>(0,1,0,11)</li>
+        <li>(12,1,24,5)</li>
+        <li>(13,6,24,11)</li>
+        <li>(12,7,12,11)</li>
+      </rects>
+    </Soil>
+    <FineTileGranite>
+      <rects>
+        <li>(1,1,11,11)</li>
+        <li>(12,6,12,6)</li>
+      </rects>
+    </FineTileGranite>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <Soil>
+        <rects>
+          <li>(0,0,24,0)</li>
+          <li>(0,1,0,11)</li>
+          <li>(12,1,24,5)</li>
+          <li>(13,6,24,11)</li>
+          <li>(12,7,12,11)</li>
+        </rects>
+      </Soil>
+      <FineTileGranite>
+        <rects>
+          <li>(1,1,11,11)</li>
+          <li>(12,6,12,6)</li>
+        </rects>
+      </FineTileGranite>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(1,1,11,11)</li>
+          <li>(12,6,12,6)</li>
+        </rects>
+      </Soil>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,24,11)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,24,11)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
