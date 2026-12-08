@@ -1,0 +1,151 @@
+<PrefabDef>
+  <defName>Prefab_20261209_010705</defName>
+  <size>(11,11)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>гидропоника</name>
+    <description></description>
+    <tags>
+      <li>PlantingArea</li>
+    </tags>
+    <author></author>
+    <category>PlantingArea</category>
+    <BuildingID>38601604-ac3e-4d6f-b9a9-3e0d96f75b31</BuildingID>
+    <modPackages></modPackages>
+    <multiLanguage>
+      <name>
+        <default>гидропоника</default>
+        <ru>гидропоника</ru>
+      </name>
+      <tags>
+        <default>PlantingArea</default>
+      </tags>
+    </multiLanguage>
+    <thingKinds version="1">
+      <Buildings>
+        <li>FirefoamPopper</li>
+        <li>HiddenConduit</li>
+        <li>HydroponicsBasin</li>
+        <li>SunLamp</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>ThingDef</defType>
+        <defName>SunLamp</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>солнечная лампа</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>77.188</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <HydroponicsBasin>
+      <positions>
+        <li>(3, 0, 2)</li>
+        <li>(1, 0, 3)</li>
+        <li>(2, 0, 3)</li>
+        <li>(5, 0, 8)</li>
+        <li>(6, 0, 8)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <positions>
+        <li>(6, 0, 0)</li>
+        <li>(8, 0, 1)</li>
+        <li>(8, 0, 2)</li>
+        <li>(9, 0, 3)</li>
+        <li>(8, 0, 4)</li>
+        <li>(8, 0, 5)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <positions>
+        <li>(4, 0, 2)</li>
+        <li>(5, 0, 2)</li>
+        <li>(0, 0, 4)</li>
+        <li>(10, 0, 5)</li>
+        <li>(8, 0, 7)</li>
+        <li>(9, 0, 7)</li>
+        <li>(7, 0, 8)</li>
+      </positions>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <positions>
+        <li>(2, 0, 5)</li>
+        <li>(2, 0, 6)</li>
+        <li>(1, 0, 7)</li>
+        <li>(2, 0, 8)</li>
+        <li>(2, 0, 9)</li>
+        <li>(4, 0, 10)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </HydroponicsBasin>
+    <HiddenConduit>
+      <rects>
+        <li>(5,5,10,5)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <SunLamp>
+      <rects>
+        <li>(5,5,5,5)</li>
+      </rects>
+    </SunLamp>
+    <FirefoamPopper>
+      <rects>
+        <li>(7,6,7,6)</li>
+      </rects>
+    </FirefoamPopper>
+  </things>
+  <terrainLayers></terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,10,0)</li>
+        <li>(1,1,10,1)</li>
+        <li>(2,2,10,4)</li>
+        <li>(3,5,10,6)</li>
+        <li>(4,7,10,9)</li>
+        <li>(3,9,3,10)</li>
+        <li>(4,10,6,10)</li>
+      </rects>
+    </RoofConstructed>
+    <RoofRockThin>
+      <rects>
+        <li>(0,1,0,7)</li>
+        <li>(1,2,1,10)</li>
+        <li>(2,5,2,10)</li>
+        <li>(3,7,3,8)</li>
+        <li>(7,10,10,10)</li>
+      </rects>
+    </RoofRockThin>
+    <RoofRockThick>
+      <rects>
+        <li>(0,8,0,10)</li>
+      </rects>
+    </RoofRockThick>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,10,0)</li>
+        <li>(1,1,10,1)</li>
+        <li>(2,2,10,4)</li>
+        <li>(3,5,10,6)</li>
+        <li>(4,7,10,9)</li>
+        <li>(3,9,3,10)</li>
+        <li>(4,10,6,10)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
