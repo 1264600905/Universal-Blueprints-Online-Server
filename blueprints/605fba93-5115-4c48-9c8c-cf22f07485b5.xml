@@ -1,0 +1,277 @@
+<PrefabDef>
+  <defName>Prefab_20261209_155556</defName>
+  <size>(13,13)</size>
+  <extraInfo>
+    <version>1.7.9838.34616</version>
+    <name>四人间</name>
+    <description></description>
+    <tags>
+      <li>Dormitory</li>
+    </tags>
+    <author>LCSakura</author>
+    <category>Dormitory</category>
+    <BuildingID>605fba93-5115-4c48-9c8c-cf22f07485b5</BuildingID>
+    <modPackages></modPackages>
+    <foldGroup>
+      <groupKey></groupKey>
+      <displayOrder>0</displayOrder>
+      <isCover>false</isCover>
+    </foldGroup>
+    <multiLanguage>
+      <name>
+        <default>四人间</default>
+        <zh-CN>四人间</zh-CN>
+      </name>
+      <tags>
+        <default>Dormitory</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Door</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Bed</li>
+        <li>Door</li>
+        <li>Wall</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>WoodPlankFloor</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>WoodLog</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>wood</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Bed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 2)</size>
+          <label>单人床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>92.88</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Door</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>门</label>
+          <passability>Standable</passability>
+          <marketValue>53.06</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(0,0,5,0)</li>
+        <li>(7,0,12,0)</li>
+        <li>(0,1,0,5)</li>
+        <li>(5,1,5,5)</li>
+        <li>(7,1,7,5)</li>
+        <li>(12,1,12,5)</li>
+        <li>(1,5,3,5)</li>
+        <li>(9,5,11,5)</li>
+        <li>(0,7,3,7)</li>
+        <li>(5,7,5,12)</li>
+        <li>(7,7,7,12)</li>
+        <li>(9,7,12,7)</li>
+        <li>(0,8,0,12)</li>
+        <li>(12,8,12,12)</li>
+        <li>(1,12,4,12)</li>
+        <li>(8,12,11,12)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Wall>
+    <Door>
+      <rects>
+        <li>(6,0,6,0)</li>
+        <li>(4,5,4,5)</li>
+        <li>(8,5,8,5)</li>
+        <li>(4,7,4,7)</li>
+        <li>(8,7,8,7)</li>
+        <li>(6,12,6,12)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Door>
+    <Bed>
+      <positions>
+        <li>(2, 0, 2)</li>
+        <li>(11, 0, 2)</li>
+        <li>(4, 0, 11)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Good</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Bed>
+    <Door>
+      <rects>
+        <li>(0,6,0,6)</li>
+        <li>(12,6,12,6)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Door>
+    <Bed>
+      <position>(11, 0, 11)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Bed>
+  </things>
+  <terrain>
+    <WoodPlankFloor>
+      <rects>
+        <li>(6,0,6,12)</li>
+        <li>(1,1,4,4)</li>
+        <li>(8,1,11,4)</li>
+        <li>(4,5,4,11)</li>
+        <li>(8,5,8,11)</li>
+        <li>(0,6,3,6)</li>
+        <li>(5,6,5,6)</li>
+        <li>(7,6,7,6)</li>
+        <li>(9,6,12,6)</li>
+        <li>(1,8,3,11)</li>
+        <li>(9,8,11,11)</li>
+      </rects>
+    </WoodPlankFloor>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <WoodPlankFloor>
+        <rects>
+          <li>(6,0,6,12)</li>
+          <li>(1,1,4,4)</li>
+          <li>(8,1,11,4)</li>
+          <li>(4,5,4,11)</li>
+          <li>(8,5,8,11)</li>
+          <li>(0,6,3,6)</li>
+          <li>(5,6,5,6)</li>
+          <li>(7,6,7,6)</li>
+          <li>(9,6,12,6)</li>
+          <li>(1,8,3,11)</li>
+          <li>(9,8,11,11)</li>
+        </rects>
+      </WoodPlankFloor>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(6,0,6,12)</li>
+          <li>(1,1,4,4)</li>
+          <li>(8,1,11,4)</li>
+          <li>(4,5,4,11)</li>
+          <li>(8,5,8,11)</li>
+          <li>(0,6,3,6)</li>
+          <li>(5,6,5,6)</li>
+          <li>(7,6,7,6)</li>
+          <li>(9,6,12,6)</li>
+          <li>(1,8,3,11)</li>
+          <li>(9,8,11,11)</li>
+        </rects>
+      </Soil>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,12,12)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,12,12)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
