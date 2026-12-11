@@ -1,0 +1,149 @@
+<PrefabDef>
+  <defName>Prefab_20261211_101053</defName>
+  <size>(13,10)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>Steel farm</name>
+    <description></description>
+    <tags>
+      <li>Workshop</li>
+      <li>AnimalFarm</li>
+    </tags>
+    <author></author>
+    <category>Workshop</category>
+    <BuildingID>48195f63-0e82-4bcf-9c31-f2592bc730dc</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>vanillaexpanded.vfefactory</packageId>
+        <name>Vanilla Furniture Expanded - Factory</name>
+        <version></version>
+        <modorder>148</modorder>
+        <steamWorkshopId>3686924415</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFEFactory_AutomatedDrillPlatform</li>
+          <li>VFEFactory_FactoryHopper</li>
+          <li>VFEFactory_Conveyor</li>
+          <li>VFEFactory_Booster</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>Steel farm</default>
+        <ru>Steel farm</ru>
+      </name>
+      <tags>
+        <default>Workshop,AnimalFarm</default>
+      </tags>
+    </multiLanguage>
+    <thingKinds version="1">
+      <Buildings>
+        <li>HiddenConduit</li>
+        <li>VFEFactory_AutomatedDrillPlatform</li>
+        <li>VFEFactory_Booster</li>
+        <li>VFEFactory_Conveyor</li>
+        <li>VFEFactory_FactoryHopper</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFEFactory_Conveyor</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>conveyor</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>21.34</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFEFactory_FactoryHopper</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>Factory hopper</label>
+          <passability>Standable</passability>
+          <marketValue>39.44</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <HiddenConduit>
+      <rects>
+        <li>(0,0,0,9)</li>
+        <li>(1,9,12,9)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <VFEFactory_AutomatedDrillPlatform>
+      <positions>
+        <li>(2, 0, 1)</li>
+        <li>(5, 0, 1)</li>
+        <li>(8, 0, 1)</li>
+        <li>(11, 0, 1)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+    </VFEFactory_AutomatedDrillPlatform>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(2,3,2,3)</li>
+        <li>(5,3,5,3)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_FactoryHopper>
+      <rects>
+        <li>(8,3,8,3)</li>
+        <li>(11,3,11,3)</li>
+        <li>(2,5,2,5)</li>
+        <li>(5,5,5,5)</li>
+        <li>(8,5,8,5)</li>
+        <li>(11,5,11,5)</li>
+      </rects>
+    </VFEFactory_FactoryHopper>
+    <VFEFactory_Conveyor>
+      <rects>
+        <li>(2,4,12,4)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+    </VFEFactory_Conveyor>
+    <VFEFactory_AutomatedDrillPlatform>
+      <positions>
+        <li>(2, 0, 7)</li>
+        <li>(5, 0, 7)</li>
+        <li>(8, 0, 7)</li>
+        <li>(11, 0, 7)</li>
+      </positions>
+    </VFEFactory_AutomatedDrillPlatform>
+    <VFEFactory_Booster>
+      <positions>
+        <li>(4, 0, 9)</li>
+        <li>(11, 0, 9)</li>
+      </positions>
+    </VFEFactory_Booster>
+  </things>
+  <terrainLayers></terrainLayers>
+</PrefabDef>
