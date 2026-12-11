@@ -1,0 +1,266 @@
+<PrefabDef>
+  <defName>Prefab_20261211_165251</defName>
+  <size>(11,18)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>新魔王阵</name>
+    <description></description>
+    <tags>
+      <li>DefenseWorks</li>
+    </tags>
+    <author></author>
+    <category>DefenseWorks</category>
+    <BuildingID>7c63ead9-bf1b-41f6-ae09-a61e6a7a6cc4</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>ludeon.rimworld.odyssey</packageId>
+        <name>Odyssey</name>
+        <version></version>
+        <modorder>9</modorder>
+        <things>
+          <li>AncientFortifiedWall</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>新魔王阵</default>
+        <zh-CN>新魔王阵</zh-CN>
+      </name>
+      <tags>
+        <default>DefenseWorks</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Door</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>AncientFortifiedWall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>AncientFortifiedWall</li>
+        <li>Barricade</li>
+        <li>Door</li>
+        <li>Fence</li>
+        <li>HiddenConduit</li>
+        <li>Turret_MiniTurret</li>
+        <li>Wall</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>ThingDef</defType>
+        <defName>AncientFortifiedWall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>加固墙</label>
+          <passability>Impassable</passability>
+          <marketValue>0.486</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Door</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>门</label>
+          <passability>Standable</passability>
+          <marketValue>53.06</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Turret_MiniTurret</defName>
+        <tags>
+          <li>Turret</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>小型自动机枪塔</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>295</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(0,0,10,0)</li>
+        <li>(0,2,1,2)</li>
+        <li>(8,2,8,5)</li>
+        <li>(10,2,10,2)</li>
+        <li>(7,4,7,4)</li>
+        <li>(9,4,10,4)</li>
+        <li>(10,5,10,16)</li>
+        <li>(8,7,8,7)</li>
+        <li>(0,9,0,16)</li>
+        <li>(6,9,6,14)</li>
+        <li>(1,11,1,12)</li>
+        <li>(5,11,5,12)</li>
+        <li>(1,14,1,14)</li>
+        <li>(3,14,3,14)</li>
+        <li>(5,14,5,14)</li>
+        <li>(6,16,6,16)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Wall>
+    <Door>
+      <rects>
+        <li>(0,1,0,1)</li>
+        <li>(10,3,10,3)</li>
+        <li>(2,16,2,16)</li>
+        <li>(4,16,4,16)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Door>
+    <Wall>
+      <rects>
+        <li>(3,1,3,2)</li>
+        <li>(5,2,6,2)</li>
+        <li>(3,11,3,12)</li>
+      </rects>
+      <stuff>Plasteel</stuff>
+      <color>RGBA(0.627, 0.698, 0.710, 1.000)</color>
+    </Wall>
+    <Barricade>
+      <rects>
+        <li>(4,1,6,1)</li>
+        <li>(2,2,2,3)</li>
+        <li>(4,2,4,3)</li>
+        <li>(6,6,6,6)</li>
+      </rects>
+      <stuff>Plasteel</stuff>
+      <color>RGBA(0.627, 0.698, 0.710, 1.000)</color>
+    </Barricade>
+    <Fence>
+      <rects>
+        <li>(8,1,8,1)</li>
+        <li>(10,1,10,1)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Fence>
+    <Door>
+      <rects>
+        <li>(7,2,7,2)</li>
+        <li>(9,2,9,2)</li>
+        <li>(5,17,5,17)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Door>
+    <AncientFortifiedWall>
+      <rects>
+        <li>(0,3,1,3)</li>
+        <li>(3,3,3,3)</li>
+        <li>(5,3,6,3)</li>
+        <li>(0,4,0,8)</li>
+        <li>(6,4,6,5)</li>
+        <li>(6,7,6,8)</li>
+      </rects>
+      <color>RGBA(0.498, 0.529, 0.498, 1.000)</color>
+    </AncientFortifiedWall>
+    <Turret_MiniTurret>
+      <rects>
+        <li>(7,3,7,3)</li>
+        <li>(9,3,9,3)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Turret_MiniTurret>
+    <HiddenConduit>
+      <rects>
+        <li>(7,3,7,3)</li>
+        <li>(9,3,9,3)</li>
+        <li>(0,17,10,17)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <Barricade>
+      <rects>
+        <li>(8,6,8,6)</li>
+        <li>(1,9,5,10)</li>
+        <li>(2,12,2,12)</li>
+        <li>(4,12,4,12)</li>
+        <li>(2,14,2,14)</li>
+        <li>(4,14,4,14)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Barricade>
+    <Door>
+      <rects>
+        <li>(6,15,6,15)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Door>
+    <Wall>
+      <rects>
+        <li>(0,17,4,17)</li>
+        <li>(6,17,10,17)</li>
+      </rects>
+      <stuff>BlocksMarble</stuff>
+      <color>RGBA(0.518, 0.529, 0.518, 1.000)</color>
+    </Wall>
+  </things>
+  <terrainLayers></terrainLayers>
+</PrefabDef>
