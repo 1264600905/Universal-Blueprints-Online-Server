@@ -1,0 +1,121 @@
+<PrefabDef>
+  <defName>Prefab_20261216_121901</defName>
+  <size>(11,11)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>种植(无墙）</name>
+    <description></description>
+    <tags>
+      <li>PlantingArea</li>
+    </tags>
+    <author></author>
+    <category>PlantingArea</category>
+    <BuildingID>73402d32-2a2a-4526-a25f-70fa6b470415</BuildingID>
+    <modPackages></modPackages>
+    <multiLanguage>
+      <name>
+        <default>种植(无墙）</default>
+        <zh-CN>种植(无墙）</zh-CN>
+      </name>
+      <tags>
+        <default>PlantingArea</default>
+      </tags>
+    </multiLanguage>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Heater</li>
+        <li>HydroponicsBasin</li>
+        <li>PowerConduit</li>
+        <li>SunLamp</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>ThingDef</defType>
+        <defName>SunLamp</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>太阳灯</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>77.188</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <HydroponicsBasin>
+      <positions>
+        <li>(5, 0, 0)</li>
+        <li>(3, 0, 1)</li>
+        <li>(3, 0, 4)</li>
+        <li>(3, 0, 5)</li>
+        <li>(8, 0, 8)</li>
+        <li>(8, 0, 9)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(5,0,5,10)</li>
+        <li>(0,5,4,5)</li>
+        <li>(6,5,10,5)</li>
+      </rects>
+    </PowerConduit>
+    <HydroponicsBasin>
+      <positions>
+        <li>(7, 0, 2)</li>
+        <li>(5, 0, 3)</li>
+        <li>(8, 0, 3)</li>
+        <li>(9, 0, 3)</li>
+        <li>(10, 0, 5)</li>
+        <li>(0, 0, 6)</li>
+        <li>(4, 0, 8)</li>
+        <li>(5, 0, 8)</li>
+        <li>(3, 0, 9)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <positions>
+        <li>(6, 0, 2)</li>
+        <li>(1, 0, 7)</li>
+        <li>(2, 0, 7)</li>
+      </positions>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <positions>
+        <li>(2, 0, 2)</li>
+        <li>(1, 0, 3)</li>
+        <li>(7, 0, 5)</li>
+        <li>(7, 0, 6)</li>
+        <li>(8, 0, 7)</li>
+        <li>(5, 0, 10)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </HydroponicsBasin>
+    <SunLamp>
+      <rects>
+        <li>(5,5,5,5)</li>
+      </rects>
+    </SunLamp>
+    <Heater>
+      <rects>
+        <li>(6,7,6,7)</li>
+      </rects>
+    </Heater>
+  </things>
+  <terrainLayers></terrainLayers>
+  <roofs>
+    <RoofRockThick>
+      <rects>
+        <li>(0,0,10,10)</li>
+      </rects>
+    </RoofRockThick>
+  </roofs>
+</PrefabDef>
