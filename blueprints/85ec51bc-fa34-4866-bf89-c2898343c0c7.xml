@@ -1,0 +1,542 @@
+<PrefabDef>
+  <defName>Prefab_20261218_191723</defName>
+  <size>(13,13)</size>
+  <extraInfo>
+    <version>1.7.9846.31964</version>
+    <name>1</name>
+    <description>1</description>
+    <tags>
+      <li>Dormitory</li>
+    </tags>
+    <author>我</author>
+    <category>Dormitory</category>
+    <BuildingID>85ec51bc-fa34-4866-bf89-c2898343c0c7</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>vanillaexpanded.vfearchitect</packageId>
+        <name>Vanilla Furniture Expanded - Architect</name>
+        <version></version>
+        <modorder>88</modorder>
+        <steamWorkshopId>2608762624</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFEArch_ArmoredWall</li>
+          <li>VFEArch_ConcreteFoundation</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>zerowhite.dailyfurniture</packageId>
+        <name>Daily furniture 塔林家具</name>
+        <version></version>
+        <modorder>16</modorder>
+        <steamWorkshopId>3024562670</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>ludeon.rimworld</packageId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>ADH_C_DoorB</li>
+          <li>ADH_bed_Single_A_A_FURNITURE</li>
+          <li>ADH_light_E_A_FURNITURE</li>
+          <li>ADH_cabinet_A_A_FURNITURE</li>
+          <li>ADH_cabinet_A_D_FURNITURE</li>
+          <li>ADH_flower_A_A_FURNITURE</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>nephlite.orbitaltradecolumn</packageId>
+        <name>Utility Columns</name>
+        <version></version>
+        <modorder>274</modorder>
+        <steamWorkshopId>2013476665</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>IceColumnMod</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>jf.geometricfloors</packageId>
+        <name>[JF] Geometric Floors</name>
+        <version></version>
+        <modorder>101</modorder>
+        <steamWorkshopId>2863525144</steamWorkshopId>
+        <things>
+          <li>JFGeometricFloors_Carpet_FleurDeLisA</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>1</default>
+        <zh-CN>1</zh-CN>
+      </name>
+      <description>
+        <default>1</default>
+        <zh-CN>1</zh-CN>
+      </description>
+      <tags>
+        <default>Dormitory</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>VFEArch_ArmoredWall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>ADH_C_DoorB</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>ADH_C_DoorB</li>
+        <li>ADH_bed_Single_A_A_FURNITURE</li>
+        <li>ADH_cabinet_A_A_FURNITURE</li>
+        <li>ADH_cabinet_A_D_FURNITURE</li>
+        <li>ADH_flower_A_A_FURNITURE</li>
+        <li>ADH_light_E_A_FURNITURE</li>
+        <li>IceColumnMod</li>
+        <li>PowerConduit</li>
+        <li>VFEArch_ArmoredWall</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>JFGeometricFloors_Carpet_FleurDeLisA</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Cloth</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>fabric</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>MarshyTerrain</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>VFEArch_ConcreteFoundation</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>concrete</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>2</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ADH_C_DoorB</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources>
+          <li>Autodoor</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>自动门</label>
+          <passability>Standable</passability>
+          <marketValue>117.06</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ADH_bed_Single_A_A_FURNITURE</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources>
+          <li>Bed</li>
+        </builtinSources>
+        <match>
+          <size>(1, 2)</size>
+          <label>简约单人床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>83.6</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ADH_cabinet_A_A_FURNITURE</defName>
+        <tags>
+          <li>Bedside</li>
+        </tags>
+        <builtinSources>
+          <li>BookcaseSmall</li>
+        </builtinSources>
+        <match>
+          <size>(1, 1)</size>
+          <label>小柜子</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>41.8</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Stony</li>
+            <li>Woody</li>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ADH_cabinet_A_D_FURNITURE</defName>
+        <tags>
+          <li>Bedside</li>
+        </tags>
+        <builtinSources>
+          <li>Dresser</li>
+        </builtinSources>
+        <match>
+          <size>(2, 1)</size>
+          <label>柜子</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>63.6</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Stony</li>
+            <li>Woody</li>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ADH_flower_A_A_FURNITURE</defName>
+        <tags />
+        <builtinSources>
+          <li>PlantPot</li>
+        </builtinSources>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ADH_light_E_A_FURNITURE</defName>
+        <tags>
+          <li>Bedside</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>床头灯</label>
+          <passability>Standable</passability>
+          <marketValue>22.6</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>IceColumnMod</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>制冷柱</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>510</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFEArch_ArmoredWall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>装甲墙</label>
+          <passability>Impassable</passability>
+          <marketValue>21.818</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <VFEArch_ArmoredWall>
+      <rects>
+        <li>(0,0,5,0)</li>
+        <li>(7,0,12,0)</li>
+        <li>(0,1,0,12)</li>
+        <li>(12,1,12,12)</li>
+        <li>(1,12,11,12)</li>
+      </rects>
+      <stuff>Steel</stuff>
+    </VFEArch_ArmoredWall>
+    <PowerConduit>
+      <rects>
+        <li>(0,0,12,0)</li>
+        <li>(0,1,0,12)</li>
+        <li>(12,1,12,12)</li>
+        <li>(1,12,11,12)</li>
+      </rects>
+    </PowerConduit>
+    <ADH_C_DoorB>
+      <rects>
+        <li>(6,0,6,0)</li>
+      </rects>
+      <stuff>Steel</stuff>
+    </ADH_C_DoorB>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <positions>
+        <li>(3, 0, 2)</li>
+        <li>(9, 0, 4)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <positions>
+        <li>(4, 0, 3)</li>
+        <li>(8, 0, 3)</li>
+        <li>(8, 0, 9)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <positions>
+        <li>(9, 0, 2)</li>
+        <li>(3, 0, 4)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+    <ADH_light_E_A_FURNITURE>
+      <rects>
+        <li>(9,2,9,2)</li>
+        <li>(3,3,3,3)</li>
+        <li>(3,8,3,8)</li>
+        <li>(9,8,9,8)</li>
+      </rects>
+    </ADH_light_E_A_FURNITURE>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <positions>
+        <li>(2, 0, 3)</li>
+        <li>(10, 0, 3)</li>
+      </positions>
+      <stuff>Steel</stuff>
+      <quality>Masterwork</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+    <ADH_cabinet_A_A_FURNITURE>
+      <rects>
+        <li>(3,3,3,3)</li>
+        <li>(9,3,9,3)</li>
+        <li>(3,9,3,9)</li>
+        <li>(9,9,9,9)</li>
+      </rects>
+      <stuff>Steel</stuff>
+    </ADH_cabinet_A_A_FURNITURE>
+    <ADH_cabinet_A_D_FURNITURE>
+      <positions>
+        <li>(2, 0, 6)</li>
+        <li>(9, 0, 6)</li>
+      </positions>
+      <stuff>Steel</stuff>
+    </ADH_cabinet_A_D_FURNITURE>
+    <ADH_flower_A_A_FURNITURE>
+      <rects>
+        <li>(2,6,2,6)</li>
+        <li>(10,6,10,6)</li>
+      </rects>
+    </ADH_flower_A_A_FURNITURE>
+    <IceColumnMod>
+      <rects>
+        <li>(6,6,6,6)</li>
+      </rects>
+    </IceColumnMod>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <positions>
+        <li>(3, 0, 8)</li>
+        <li>(9, 0, 10)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Good</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <position>(4, 0, 9)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <positions>
+        <li>(9, 0, 8)</li>
+        <li>(3, 0, 10)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Good</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+    <ADH_bed_Single_A_A_FURNITURE>
+      <positions>
+        <li>(2, 0, 9)</li>
+        <li>(10, 0, 9)</li>
+      </positions>
+      <stuff>Steel</stuff>
+      <quality>Excellent</quality>
+    </ADH_bed_Single_A_A_FURNITURE>
+  </things>
+  <terrain>
+    <VFEArch_ConcreteFoundation>
+      <rects>
+        <li>(1,0,3,0)</li>
+      </rects>
+    </VFEArch_ConcreteFoundation>
+    <JFGeometricFloors_Carpet_FleurDeLisA>
+      <rects>
+        <li>(1,1,11,11)</li>
+      </rects>
+    </JFGeometricFloors_Carpet_FleurDeLisA>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <JFGeometricFloors_Carpet_FleurDeLisA>
+        <rects>
+          <li>(1,1,11,11)</li>
+        </rects>
+      </JFGeometricFloors_Carpet_FleurDeLisA>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(1,1,1,11)</li>
+          <li>(5,1,11,11)</li>
+          <li>(2,2,3,11)</li>
+          <li>(4,3,4,11)</li>
+        </rects>
+      </Soil>
+      <MarshyTerrain>
+        <rects>
+          <li>(2,1,4,1)</li>
+          <li>(4,2,4,2)</li>
+        </rects>
+      </MarshyTerrain>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="foundationGrid">
+      <VFEArch_ConcreteFoundation>
+        <rects>
+          <li>(1,0,3,0)</li>
+          <li>(2,1,4,1)</li>
+          <li>(4,2,4,2)</li>
+        </rects>
+      </VFEArch_ConcreteFoundation>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,6,4)</li>
+        <li>(0,5,0,12)</li>
+        <li>(2,5,4,10)</li>
+        <li>(1,6,1,11)</li>
+        <li>(5,6,6,10)</li>
+        <li>(7,8,7,8)</li>
+        <li>(7,10,7,10)</li>
+        <li>(2,11,3,11)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,12,12)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
