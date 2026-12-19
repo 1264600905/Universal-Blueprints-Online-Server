@@ -1,0 +1,321 @@
+<PrefabDef>
+  <defName>Prefab_20261219_145720</defName>
+  <size>(11,11)</size>
+  <extraInfo>
+    <version>1.7.9846.31964</version>
+    <name>金鼠水稻</name>
+    <description></description>
+    <tags>
+      <li>BaseBlueprint</li>
+    </tags>
+    <author></author>
+    <category>BaseBlueprint</category>
+    <BuildingID>50aab594-2d84-4828-b46b-4eba9d6a85a9</BuildingID>
+    <modPackages></modPackages>
+    <multiLanguage>
+      <name>
+        <default>金鼠水稻</default>
+        <zh-CN>金鼠水稻</zh-CN>
+      </name>
+      <tags>
+        <default>BaseBlueprint</default>
+      </tags>
+    </multiLanguage>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Heater</li>
+        <li>HydroponicsBasin</li>
+        <li>PowerConduit</li>
+        <li>SunLamp</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>WoodPlankFloor</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>WoodLog</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>wood</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>SunLamp</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>太阳灯</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>77.188</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <HydroponicsBasin>
+      <position>(5, 0, 0)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>82</hp>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(5,0,5,0)</li>
+        <li>(1,5,1,5)</li>
+        <li>(5,6,5,6)</li>
+      </rects>
+      <hp>63</hp>
+    </PowerConduit>
+    <HydroponicsBasin>
+      <position>(7, 0, 2)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>106</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(3, 0, 1)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>94</hp>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(5,1,5,1)</li>
+        <li>(5,3,5,3)</li>
+        <li>(5,9,5,9)</li>
+      </rects>
+      <hp>58</hp>
+    </PowerConduit>
+    <HydroponicsBasin>
+      <positions>
+        <li>(5, 0, 3)</li>
+        <li>(0, 0, 6)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>77</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(6, 0, 2)</position>
+      <hp>104</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(8, 0, 3)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>74</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(9, 0, 3)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>102</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <positions>
+        <li>(2, 0, 2)</li>
+        <li>(7, 0, 6)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <hp>103</hp>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(5,2,5,2)</li>
+      </rects>
+      <hp>62</hp>
+    </PowerConduit>
+    <HydroponicsBasin>
+      <position>(2, 0, 3)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>98</hp>
+    </HydroponicsBasin>
+    <Heater>
+      <rects>
+        <li>(4,3,4,3)</li>
+      </rects>
+      <hp>72</hp>
+    </Heater>
+    <HydroponicsBasin>
+      <position>(10, 0, 5)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>79</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(3, 0, 4)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>93</hp>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(5,4,5,4)</li>
+        <li>(3,5,3,5)</li>
+        <li>(5,8,5,8)</li>
+      </rects>
+      <hp>59</hp>
+    </PowerConduit>
+    <PowerConduit>
+      <rects>
+        <li>(0,5,0,5)</li>
+        <li>(10,5,10,5)</li>
+      </rects>
+      <hp>52</hp>
+    </PowerConduit>
+    <HydroponicsBasin>
+      <positions>
+        <li>(3, 0, 5)</li>
+        <li>(8, 0, 8)</li>
+        <li>(8, 0, 9)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <hp>88</hp>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(2,5,2,5)</li>
+        <li>(8,5,8,5)</li>
+      </rects>
+      <hp>60</hp>
+    </PowerConduit>
+    <PowerConduit>
+      <rects>
+        <li>(4,5,4,5)</li>
+        <li>(9,5,9,5)</li>
+      </rects>
+      <hp>53</hp>
+    </PowerConduit>
+    <PowerConduit>
+      <rects>
+        <li>(5,5,6,5)</li>
+      </rects>
+      <hp>61</hp>
+    </PowerConduit>
+    <SunLamp>
+      <rects>
+        <li>(5,5,5,5)</li>
+      </rects>
+      <hp>22</hp>
+    </SunLamp>
+    <HydroponicsBasin>
+      <position>(7, 0, 5)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <hp>105</hp>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(7,5,7,5)</li>
+        <li>(5,10,5,10)</li>
+      </rects>
+      <hp>64</hp>
+    </PowerConduit>
+    <HydroponicsBasin>
+      <position>(1, 0, 7)</position>
+      <hp>93</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(2, 0, 7)</position>
+      <hp>87</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(4, 0, 8)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>92</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(5, 0, 8)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>95</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(3, 0, 9)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <hp>100</hp>
+    </HydroponicsBasin>
+    <PowerConduit>
+      <rects>
+        <li>(5,7,5,7)</li>
+      </rects>
+      <hp>65</hp>
+    </PowerConduit>
+    <Heater>
+      <rects>
+        <li>(6,7,6,7)</li>
+      </rects>
+      <hp>80</hp>
+    </Heater>
+    <HydroponicsBasin>
+      <position>(8, 0, 7)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <hp>85</hp>
+    </HydroponicsBasin>
+    <HydroponicsBasin>
+      <position>(5, 0, 10)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <hp>78</hp>
+    </HydroponicsBasin>
+  </things>
+  <terrain>
+    <WoodPlankFloor>
+      <rects>
+        <li>(3,0,7,10)</li>
+        <li>(1,1,2,9)</li>
+        <li>(8,1,9,9)</li>
+        <li>(0,3,0,7)</li>
+        <li>(10,3,10,7)</li>
+      </rects>
+    </WoodPlankFloor>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <WoodPlankFloor>
+        <rects>
+          <li>(3,0,7,10)</li>
+          <li>(1,1,2,9)</li>
+          <li>(8,1,9,9)</li>
+          <li>(0,3,0,7)</li>
+          <li>(10,3,10,7)</li>
+        </rects>
+      </WoodPlankFloor>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(3,0,7,10)</li>
+          <li>(1,1,2,9)</li>
+          <li>(8,1,9,9)</li>
+          <li>(0,3,0,7)</li>
+          <li>(10,3,10,7)</li>
+        </rects>
+      </Soil>
+    </terrainLayerDetail>
+  </terrainLayers>
+</PrefabDef>
