@@ -1,0 +1,812 @@
+<PrefabDef>
+  <defName>Prefab_20261219_200526</defName>
+  <size>(17,18)</size>
+  <extraInfo>
+    <version>1.7.9846.31964</version>
+    <name>Ship</name>
+    <description>Fancy lab Setup</description>
+    <tags>
+      <li>Research</li>
+    </tags>
+    <author></author>
+    <category>Research</category>
+    <BuildingID>6cf76380-682a-4380-a678-fa7f19affc5f</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>vanillaexpanded.vfemedical</packageId>
+        <name>Vanilla Furniture Expanded - Medical Module</name>
+        <version></version>
+        <modorder>33</modorder>
+        <steamWorkshopId>1718191613</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFEM_Wall_Sterile</li>
+          <li>Facility_VitalsCentre</li>
+          <li>Facility_IVDrip</li>
+          <li>Facility_ResearchCounter</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>vanillaexpanded.vfespacer</packageId>
+        <name>Vanilla Furniture Expanded - Spacer Module</name>
+        <version></version>
+        <modorder>32</modorder>
+        <steamWorkshopId>2028381079</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFES_WallMountedTelevision</li>
+          <li>VFES_AirPurifier</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.odyssey</packageId>
+        <name>Odyssey</name>
+        <version></version>
+        <modorder>5</modorder>
+        <things>
+          <li>VacBarrier</li>
+          <li>Building_OutfitStand</li>
+          <li>PilotConsole</li>
+          <li>Substructure</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>vanillaexpanded.vfecore</packageId>
+        <name>Vanilla Furniture Expanded</name>
+        <version></version>
+        <modorder>27</modorder>
+        <steamWorkshopId>1718190143</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>Radio_Spacer</li>
+          <li>Shelf_WeaponRack</li>
+          <li>VFE_FloorLamp</li>
+          <li>Bin_Small</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>vanillaexpanded.vfeproduction</packageId>
+        <name>Vanilla Furniture Expanded - Production</name>
+        <version></version>
+        <modorder>31</modorder>
+        <steamWorkshopId>1880253632</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>oskarpotocki.vanillafactionsexpanded.core</packageId>
+            <steamWorkshopId>2023507013</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>VFE_TableDrugLabElectric</li>
+          <li>VFE_DrugCabinet</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>Ship</default>
+        <zh-CN>Research</zh-CN>
+        <en>Ship</en>
+      </name>
+      <description>
+        <default>Fancy lab Setup</default>
+        <zh-CN>Fancy lab Setup</zh-CN>
+        <en>Fancy lab Setup</en>
+      </description>
+      <tags>
+        <default>Research</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>VFEM_Wall_Sterile</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>VacBarrier</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Armchair</li>
+        <li>Bin_Small</li>
+        <li>Bookcase</li>
+        <li>Building_OutfitStand</li>
+        <li>Facility_IVDrip</li>
+        <li>Facility_ResearchCounter</li>
+        <li>Facility_VitalsCentre</li>
+        <li>HiTechResearchBench</li>
+        <li>HospitalBed</li>
+        <li>MultiAnalyzer</li>
+        <li>PilotConsole</li>
+        <li>Radio_Spacer</li>
+        <li>ShelfSmall</li>
+        <li>Shelf_WeaponRack</li>
+        <li>ToolCabinet</li>
+        <li>VFEM_Wall_Sterile</li>
+        <li>VFES_AirPurifier</li>
+        <li>VFES_WallMountedTelevision</li>
+        <li>VFE_DrugCabinet</li>
+        <li>VFE_TableDrugLabElectric</li>
+        <li>VacBarrier</li>
+      </Buildings>
+      <ArtificialTerrain>
+        <li>VFE_FloorLamp</li>
+      </ArtificialTerrain>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>PavedTile</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Soil</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>soil</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>SterileTile</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+            <li>Silver</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Substructure</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>GravlitePanel</li>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>2</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Armchair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>armchair</label>
+          <passability>Standable</passability>
+          <marketValue>270</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Bookcase</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>bookcase</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>41.8</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Building_OutfitStand</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>outfit stand</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>71.26</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>HospitalBed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 2)</size>
+          <label>hospital bed</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>400</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ShelfSmall</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>small shelf</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>20.9</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Shelf_WeaponRack</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>weapon rack</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>52.16</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFEM_Wall_Sterile</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>sterile wall</label>
+          <passability>Impassable</passability>
+          <marketValue>36.7</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFES_WallMountedTelevision</defName>
+        <tags>
+          <li>Attachment</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>wall-mounted television</label>
+          <passability>Standable</passability>
+          <marketValue>1120</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFE_FloorLamp</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>floor lamp</label>
+          <passability>Standable</passability>
+          <marketValue>39.44</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VFE_TableDrugLabElectric</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>electric drug lab</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>775</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>VacBarrier</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>vac barrier</label>
+          <passability>Standable</passability>
+          <marketValue>155.2</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <VFEM_Wall_Sterile>
+      <rects>
+        <li>(6,0,10,0)</li>
+        <li>(6,1,6,2)</li>
+        <li>(10,1,10,2)</li>
+        <li>(4,2,4,3)</li>
+        <li>(12,2,12,3)</li>
+        <li>(3,3,3,4)</li>
+        <li>(13,3,13,4)</li>
+        <li>(1,5,2,5)</li>
+        <li>(14,5,15,5)</li>
+        <li>(0,6,1,6)</li>
+        <li>(15,6,16,6)</li>
+        <li>(0,8,0,11)</li>
+        <li>(16,8,16,11)</li>
+        <li>(1,13,1,13)</li>
+        <li>(15,13,15,13)</li>
+        <li>(2,14,2,16)</li>
+        <li>(14,14,14,16)</li>
+        <li>(5,15,6,16)</li>
+        <li>(10,15,11,16)</li>
+        <li>(3,16,4,16)</li>
+        <li>(12,16,13,16)</li>
+        <li>(6,17,10,17)</li>
+      </rects>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </VFEM_Wall_Sterile>
+    <VFES_WallMountedTelevision>
+      <position>(8, 0, 1)</position>
+      <relativeRotation>Opposite</relativeRotation>
+    </VFES_WallMountedTelevision>
+    <Facility_VitalsCentre>
+      <position>(8, 0, 1)</position>
+    </Facility_VitalsCentre>
+    <VacBarrier>
+      <rects>
+        <li>(5,2,5,2)</li>
+        <li>(11,2,11,2)</li>
+      </rects>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </VacBarrier>
+    <HospitalBed>
+      <positions>
+        <li>(7, 0, 3)</li>
+        <li>(7, 0, 4)</li>
+        <li>(7, 0, 5)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Normal</quality>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </HospitalBed>
+    <HospitalBed>
+      <positions>
+        <li>(9, 0, 3)</li>
+        <li>(9, 0, 4)</li>
+        <li>(9, 0, 5)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Normal</quality>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </HospitalBed>
+    <Radio_Spacer>
+      <rects>
+        <li>(4,4,4,4)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </Radio_Spacer>
+    <Facility_IVDrip>
+      <rects>
+        <li>(8,4,8,4)</li>
+      </rects>
+    </Facility_IVDrip>
+    <ShelfSmall>
+      <rects>
+        <li>(12,4,12,4)</li>
+        <li>(1,11,1,11)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>BlocksMarble</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </ShelfSmall>
+    <Building_OutfitStand>
+      <rects>
+        <li>(3,5,3,5)</li>
+        <li>(13,5,13,5)</li>
+        <li>(2,6,2,6)</li>
+        <li>(14,6,14,6)</li>
+        <li>(2,13,2,13)</li>
+        <li>(14,13,14,13)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>BlocksMarble</stuff>
+      <color>RGBA(0.518, 0.529, 0.518, 1.000)</color>
+    </Building_OutfitStand>
+    <VacBarrier>
+      <rects>
+        <li>(0,7,0,7)</li>
+        <li>(16,7,16,7)</li>
+        <li>(0,12,0,12)</li>
+        <li>(16,12,16,12)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </VacBarrier>
+    <VFES_AirPurifier>
+      <rects>
+        <li>(5,7,5,7)</li>
+      </rects>
+    </VFES_AirPurifier>
+    <Facility_ResearchCounter>
+      <rects>
+        <li>(6,7,7,9)</li>
+        <li>(4,8,5,9)</li>
+        <li>(8,8,8,11)</li>
+        <li>(9,10,12,11)</li>
+        <li>(9,12,10,12)</li>
+      </rects>
+    </Facility_ResearchCounter>
+    <VFE_TableDrugLabElectric>
+      <position>(9, 0, 7)</position>
+      <stuff>WoodLog</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </VFE_TableDrugLabElectric>
+    <Armchair>
+      <rects>
+        <li>(11,7,11,7)</li>
+      </rects>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Armchair>
+    <ShelfSmall>
+      <rects>
+        <li>(1,8,1,8)</li>
+      </rects>
+      <stuff>BlocksMarble</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </ShelfSmall>
+    <VFE_DrugCabinet>
+      <positions>
+        <li>(3, 0, 9)</li>
+        <li>(13, 0, 11)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </VFE_DrugCabinet>
+    <HiTechResearchBench>
+      <position>(11, 0, 8)</position>
+      <stuff>Steel</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </HiTechResearchBench>
+    <Bookcase>
+      <positions>
+        <li>(15, 0, 8)</li>
+        <li>(15, 0, 10)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>BlocksMarble</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </Bookcase>
+    <Shelf_WeaponRack>
+      <position>(1, 0, 10)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </Shelf_WeaponRack>
+    <VFE_FloorLamp>
+      <rects>
+        <li>(8,9,8,9)</li>
+      </rects>
+    </VFE_FloorLamp>
+    <HiTechResearchBench>
+      <position>(5, 0, 11)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </HiTechResearchBench>
+    <Armchair>
+      <rects>
+        <li>(5,12,5,12)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Armchair>
+    <VFE_TableDrugLabElectric>
+      <position>(7, 0, 12)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </VFE_TableDrugLabElectric>
+    <Bin_Small>
+      <rects>
+        <li>(11,12,11,12)</li>
+      </rects>
+      <stuff>BlocksMarble</stuff>
+      <colorDef>Structure_White</colorDef>
+      <color>RGBA(0.722, 0.722, 0.722, 1.000)</color>
+    </Bin_Small>
+    <MultiAnalyzer>
+      <positions>
+        <li>(3, 0, 14)</li>
+        <li>(12, 0, 14)</li>
+      </positions>
+    </MultiAnalyzer>
+    <ToolCabinet>
+      <positions>
+        <li>(5, 0, 14)</li>
+        <li>(10, 0, 14)</li>
+      </positions>
+      <color>RGBA(0.376, 0.447, 0.373, 1.000)</color>
+    </ToolCabinet>
+    <PilotConsole>
+      <position>(8, 0, 15)</position>
+    </PilotConsole>
+  </things>
+  <terrain>
+    <Substructure>
+      <rects>
+        <li>(0,0,16,2)</li>
+        <li>(0,3,4,3)</li>
+        <li>(12,3,16,3)</li>
+        <li>(0,4,3,4)</li>
+        <li>(13,4,16,4)</li>
+        <li>(0,5,2,5)</li>
+        <li>(14,5,16,5)</li>
+        <li>(0,6,1,6)</li>
+        <li>(15,6,16,6)</li>
+        <li>(0,7,0,17)</li>
+        <li>(16,7,16,17)</li>
+        <li>(1,13,1,17)</li>
+        <li>(15,13,15,17)</li>
+        <li>(2,14,2,17)</li>
+        <li>(14,14,14,17)</li>
+        <li>(5,15,6,17)</li>
+        <li>(10,15,11,17)</li>
+        <li>(3,16,4,17)</li>
+        <li>(12,16,13,17)</li>
+        <li>(7,17,9,17)</li>
+      </rects>
+    </Substructure>
+    <SterileTile>
+      <rects>
+        <li>(5,3,11,5)</li>
+        <li>(6,6,10,6)</li>
+        <li>(6,13,10,14)</li>
+        <li>(5,14,5,14)</li>
+        <li>(11,14,11,14)</li>
+        <li>(7,15,9,16)</li>
+      </rects>
+    </SterileTile>
+    <CarpetFineGreyDark>
+      <rects>
+        <li>(4,4,4,15)</li>
+        <li>(12,4,12,15)</li>
+        <li>(3,5,3,15)</li>
+        <li>(13,5,13,15)</li>
+        <li>(2,6,2,6)</li>
+        <li>(5,6,5,13)</li>
+        <li>(11,6,11,13)</li>
+        <li>(14,6,14,6)</li>
+        <li>(6,7,10,12)</li>
+        <li>(2,13,2,13)</li>
+        <li>(14,13,14,13)</li>
+      </rects>
+    </CarpetFineGreyDark>
+    <PavedTile>
+      <rects>
+        <li>(1,7,2,12)</li>
+        <li>(14,7,15,12)</li>
+      </rects>
+    </PavedTile>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <SterileTile>
+        <rects>
+          <li>(5,3,11,5)</li>
+          <li>(6,6,10,6)</li>
+          <li>(6,13,10,14)</li>
+          <li>(5,14,5,14)</li>
+          <li>(11,14,11,14)</li>
+          <li>(7,15,9,16)</li>
+        </rects>
+      </SterileTile>
+      <CarpetFineGreyDark>
+        <rects>
+          <li>(4,4,4,15)</li>
+          <li>(12,4,12,15)</li>
+          <li>(3,5,3,15)</li>
+          <li>(13,5,13,15)</li>
+          <li>(2,6,2,6)</li>
+          <li>(5,6,5,13)</li>
+          <li>(11,6,11,13)</li>
+          <li>(14,6,14,6)</li>
+          <li>(6,7,10,12)</li>
+          <li>(2,13,2,13)</li>
+          <li>(14,13,14,13)</li>
+        </rects>
+      </CarpetFineGreyDark>
+      <PavedTile>
+        <rects>
+          <li>(1,7,2,12)</li>
+          <li>(14,7,15,12)</li>
+        </rects>
+      </PavedTile>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Soil>
+        <rects>
+          <li>(5,3,11,14)</li>
+          <li>(4,4,4,15)</li>
+          <li>(12,4,12,15)</li>
+          <li>(3,5,3,15)</li>
+          <li>(13,5,13,15)</li>
+          <li>(2,6,2,13)</li>
+          <li>(14,6,14,13)</li>
+          <li>(1,7,1,12)</li>
+          <li>(15,7,15,12)</li>
+          <li>(7,15,9,16)</li>
+        </rects>
+      </Soil>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="foundationGrid">
+      <Substructure>
+        <rects>
+          <li>(0,0,16,17)</li>
+        </rects>
+      </Substructure>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(6,0,10,4)</li>
+        <li>(4,1,5,5)</li>
+        <li>(6,5,8,5)</li>
+        <li>(4,6,4,6)</li>
+        <li>(6,6,6,6)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,16,12)</li>
+        <li>(1,13,15,13)</li>
+        <li>(2,14,14,16)</li>
+        <li>(6,17,10,17)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
