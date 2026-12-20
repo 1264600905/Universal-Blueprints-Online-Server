@@ -1,0 +1,82 @@
+<PrefabDef>
+  <defName>Prefab_20261209_130127</defName>
+  <size>(9,9)</size>
+  <extraInfo>
+    <version>1.7.9833.26819</version>
+    <name>1</name>
+    <description></description>
+    <tags>
+      <li>Dormitory</li>
+      <li>Other</li>
+    </tags>
+    <author></author>
+    <category>Dormitory</category>
+    <BuildingID>7baacd5d-ac24-4714-b009-c3066b98324f</BuildingID>
+    <modPackages></modPackages>
+    <multiLanguage>
+      <name>
+        <default>1</default>
+        <zh-CN>1</zh-CN>
+      </name>
+      <tags>
+        <default>Dormitory,Other</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>FenceGate</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Fence</li>
+        <li>FenceGate</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>ThingDef</defType>
+        <defName>FenceGate</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>栅栏门</label>
+          <passability>Standable</passability>
+          <marketValue>51.8</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Fence>
+      <rects>
+        <li>(0,0,8,0)</li>
+        <li>(0,1,0,8)</li>
+        <li>(8,1,8,8)</li>
+        <li>(1,8,3,8)</li>
+        <li>(5,8,7,8)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Fence>
+    <FenceGate>
+      <rects>
+        <li>(4,8,4,8)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </FenceGate>
+  </things>
+  <terrainLayers></terrainLayers>
+</PrefabDef>
