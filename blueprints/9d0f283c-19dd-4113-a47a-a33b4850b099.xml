@@ -1,0 +1,81 @@
+<PrefabDef>
+  <defName>Prefab_20261221_205008</defName>
+  <size>(7,7)</size>
+  <extraInfo>
+    <version>1.7.9846.31964</version>
+    <name>屋顶阵</name>
+    <description></description>
+    <tags>
+      <li>DefenseWorks</li>
+    </tags>
+    <author></author>
+    <category>DefenseWorks</category>
+    <BuildingID>9d0f283c-19dd-4113-a47a-a33b4850b099</BuildingID>
+    <modPackages></modPackages>
+    <multiLanguage>
+      <name>
+        <default>屋顶阵</default>
+        <zh-CN>屋顶阵</zh-CN>
+      </name>
+      <tags>
+        <default>DefenseWorks</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Wall</li>
+      </Buildings>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>10.486</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(3,3,3,3)</li>
+      </rects>
+      <stuff>BlocksSandstone</stuff>
+      <color>RGBA(0.494, 0.408, 0.369, 1.000)</color>
+    </Wall>
+  </things>
+  <terrainLayers></terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(0,0,6,6)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(0,0,6,6)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
