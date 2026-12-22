@@ -1,0 +1,2344 @@
+<PrefabDef>
+  <defName>Prefab_20261222_223941</defName>
+  <size>(54,77)</size>
+  <extraInfo>
+    <version>1.7.9846.31964</version>
+    <name>迪克基地</name>
+    <description>从b站视频上按截图复刻出来的基地，我不知道原作者把发电放哪了。I’m not sure where the original creator placed the generators.</description>
+    <tags>
+      <li>BaseBlueprint</li>
+    </tags>
+    <author>dxpqbo</author>
+    <category>BaseBlueprint</category>
+    <BuildingID>df9727f8-1918-4f76-a33b-c4165666edac</BuildingID>
+    <modPackages>
+      <mod>
+        <packageId>ludeon.rimworld.ideology</packageId>
+        <name>Ideology</name>
+        <version></version>
+        <modorder>4</modorder>
+        <things>
+          <li>BiosculpterPod</li>
+          <li>NeuralSupercharger</li>
+          <li>KneelPillow</li>
+          <li>Skullspike</li>
+          <li>LightBall</li>
+          <li>Drum</li>
+          <li>Lectern</li>
+          <li>Loudspeaker</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>sbz.neatstorage</packageId>
+        <name>[sbz] Neat Storage</name>
+        <version></version>
+        <modorder>73</modorder>
+        <steamWorkshopId>3416243474</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>adaptive.storage.framework</packageId>
+            <steamWorkshopId>3033901359</steamWorkshopId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>sbz_OpenShelf</li>
+          <li>sbz_MidCrate</li>
+          <li>sbz_Crate</li>
+          <li>sbz_SmallCrate</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>am.mechanoidhivestyle</packageId>
+        <name>Mechanoid Hive Style</name>
+        <version></version>
+        <modorder>193</modorder>
+        <steamWorkshopId>3844916996</steamWorkshopId>
+        <dependencies>
+          <li>
+            <packageId>ludeon.rimworld.ideology</packageId>
+          </li>
+          <li>
+            <packageId>brrainz.harmony</packageId>
+            <steamWorkshopId>2009463077</steamWorkshopId>
+          </li>
+        </dependencies>
+        <things>
+          <li>MR_Structure_MechanoidGreen</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.royalty</packageId>
+        <name>Royalty</name>
+        <version></version>
+        <modorder>3</modorder>
+        <things>
+          <li>GrandThrone</li>
+          <li>DarklightBrazier</li>
+          <li>UnstablePowerCell</li>
+          <li>Piano</li>
+          <li>Drape</li>
+          <li>FineTileMarble</li>
+        </things>
+      </mod>
+      <mod>
+        <packageId>ludeon.rimworld.odyssey</packageId>
+        <name>Odyssey</name>
+        <version></version>
+        <modorder>7</modorder>
+        <things>
+          <li>Vacstone_RoughHewn</li>
+        </things>
+      </mod>
+    </modPackages>
+    <multiLanguage>
+      <name>
+        <default>迪克基地</default>
+        <zh-CN>迪克基地</zh-CN>
+      </name>
+      <description>
+        <default>从b站视频上按截图复刻出来的基地，我不知道原作者把发电放哪了。I’m not sure where the original creator placed the generators.</default>
+        <zh-CN>从b站视频上按截图复刻出来的基地，我不知道原作者把发电放哪了。I’m not sure where the original creator placed the generators.</zh-CN>
+      </description>
+      <tags>
+        <default>BaseBlueprint</default>
+      </tags>
+    </multiLanguage>
+    <structureDefs>
+      <li>
+        <defName>Wall</defName>
+        <kind>Wall</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>Door</defName>
+        <kind>Door</kind>
+        <size>(1,1)</size>
+      </li>
+      <li>
+        <defName>OrnateDoor</defName>
+        <kind>Door</kind>
+        <size>(2,1)</size>
+      </li>
+    </structureDefs>
+    <thingKinds version="1">
+      <Buildings>
+        <li>Armchair</li>
+        <li>Barricade</li>
+        <li>Battery</li>
+        <li>Bed</li>
+        <li>BiosculpterPod</li>
+        <li>Bookcase</li>
+        <li>ChessTable</li>
+        <li>Column</li>
+        <li>CommsConsole</li>
+        <li>Cooler</li>
+        <li>DarklightBrazier</li>
+        <li>DiningChair</li>
+        <li>Door</li>
+        <li>DoubleBed</li>
+        <li>Drape</li>
+        <li>Dresser</li>
+        <li>DrugLab</li>
+        <li>Drum</li>
+        <li>ElectricSmelter</li>
+        <li>ElectricSmithy</li>
+        <li>ElectricTailoringBench</li>
+        <li>EndTable</li>
+        <li>FabricationBench</li>
+        <li>GrandThrone</li>
+        <li>Heater</li>
+        <li>HiddenConduit</li>
+        <li>Hopper</li>
+        <li>HospitalBed</li>
+        <li>HydroponicsBasin</li>
+        <li>Lectern</li>
+        <li>LightBall</li>
+        <li>Loudspeaker</li>
+        <li>MegascreenTelevision</li>
+        <li>NeuralSupercharger</li>
+        <li>NutrientPasteDispenser</li>
+        <li>OrnateDoor</li>
+        <li>Piano</li>
+        <li>PlantPot</li>
+        <li>PokerTable</li>
+        <li>RoyalBed</li>
+        <li>Skullspike</li>
+        <li>SmoothedGranite</li>
+        <li>StandingLamp</li>
+        <li>Stool</li>
+        <li>SunLamp</li>
+        <li>Table2x2c</li>
+        <li>TableButcher</li>
+        <li>TableMachining</li>
+        <li>TableStonecutter</li>
+        <li>ToolCabinet</li>
+        <li>Turret_MiniTurret</li>
+        <li>Turret_Sniper</li>
+        <li>UnstablePowerCell</li>
+        <li>Vent</li>
+        <li>VitalsMonitor</li>
+        <li>Wall</li>
+        <li>WallLamp</li>
+        <li>sbz_Crate</li>
+        <li>sbz_MidCrate</li>
+        <li>sbz_OpenShelf</li>
+        <li>sbz_SmallCrate</li>
+      </Buildings>
+      <ArtificialTerrain>
+        <li>KneelPillow</li>
+      </ArtificialTerrain>
+    </thingKinds>
+    <repairDefs version="1">
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Concrete</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>concrete</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>FineTileMarble</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>BlocksMarble</li>
+          </resources>
+          <colors />
+          <materials>
+            <li>marble</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Granite_Rough</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>granite</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Granite_RoughHewn</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>granite</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>PavedTile</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Sandstone_RoughHewn</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials>
+            <li>sandstone</li>
+            <li>sand</li>
+          </materials>
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>SterileTile</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources>
+            <li>Steel</li>
+            <li>Silver</li>
+          </resources>
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>4</layers>
+          <playerFloor>true</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>TerrainDef</defType>
+        <defName>Vacstone_RoughHewn</defName>
+        <tags>
+          <li>Floor</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <resources />
+          <colors />
+          <materials />
+          <colorDefName></colorDefName>
+          <layers>12</layers>
+          <playerFloor>false</playerFloor>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Armchair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>扶手椅</label>
+          <passability>Standable</passability>
+          <marketValue>215</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Bed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 2)</size>
+          <label>单人床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>56.016003</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>BiosculpterPod</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 2)</size>
+          <label>塑形舱</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>455</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Bookcase</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>书柜</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>25.26</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>DarklightBrazier</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>微光火盆</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>98.6</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>DiningChair</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>餐椅</label>
+          <passability>Standable</passability>
+          <marketValue>74.16</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Door</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>门</label>
+          <passability>Standable</passability>
+          <marketValue>32.142002</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>DoubleBed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 2)</size>
+          <label>双人床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>105.78001</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Dresser</defName>
+        <tags>
+          <li>Bedside</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>矮柜</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>65.04</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>DrugLab</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>药物实验台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>405</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ElectricSmelter</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>熔炼器（电力）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>400</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ElectricSmithy</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>锻造台（电力）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>295</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>ElectricTailoringBench</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>裁缝台（电力）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>255</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>EndTable</defName>
+        <tags>
+          <li>Bedside</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>床头柜</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>38.52</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>FabricationBench</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(5, 2)</size>
+          <label>精密装配台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>1180</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>GrandThrone</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 2)</size>
+          <label>宏伟宝座</label>
+          <passability>Standable</passability>
+          <marketValue>1465</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Hopper</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>进料口</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>29.58</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>HospitalBed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 2)</size>
+          <label>医疗床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>400</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>KneelPillow</defName>
+        <tags>
+          <li>Floor</li>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>跪枕</label>
+          <passability>Standable</passability>
+          <marketValue>46.14</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>OrnateDoor</defName>
+        <tags>
+          <li>Door</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>豪华大门</label>
+          <passability>Standable</passability>
+          <marketValue>630</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>PlantPot</defName>
+        <tags>
+          <li>PlantPot</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>花盆</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>24.63</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>RoyalBed</defName>
+        <tags>
+          <li>Bed</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 2)</size>
+          <label>豪华双人床</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>745</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>StandingLamp</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>落地灯</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>39.08</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Stool</defName>
+        <tags>
+          <li>Seat</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>凳子</label>
+          <passability>Standable</passability>
+          <marketValue>31.134003</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>SunLamp</defName>
+        <tags>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>太阳灯</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>77.188</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Table2x2c</defName>
+        <tags>
+          <li>Table</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 2)</size>
+          <label>桌子（2x2）</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>63.780003</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>TableButcher</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>屠宰台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>119.04</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>TableMachining</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>机械加工台</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>455</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>TableStonecutter</defName>
+        <tags>
+          <li>WorkTable</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(3, 1)</size>
+          <label>切石桌</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>152.04</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Turret_MiniTurret</defName>
+        <tags>
+          <li>Turret</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>小型自动机枪塔</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>290</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Turret_Sniper</defName>
+        <tags>
+          <li>Turret</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 2)</size>
+          <label>铀弹加农炮塔</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>1445</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>Wall</defName>
+        <tags>
+          <li>Wall</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>墙</label>
+          <passability>Impassable</passability>
+          <marketValue>6.3402</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>WallLamp</defName>
+        <tags>
+          <li>Attachment</li>
+          <li>Lamp</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>壁灯</label>
+          <passability>Standable</passability>
+          <marketValue>29.688</marketValue>
+          <madeFromStuff>false</madeFromStuff>
+          <stuffCategories />
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_Crate</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 2)</size>
+          <label>大箱子</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>101.04</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_MidCrate</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(2, 1)</size>
+          <label>中箱子</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>50.52</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_OpenShelf</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources>
+          <li>Shelf</li>
+        </builtinSources>
+        <match>
+          <size>(2, 1)</size>
+          <label>开放式货架</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>50.52</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+      <li>
+        <defType>ThingDef</defType>
+        <defName>sbz_SmallCrate</defName>
+        <tags>
+          <li>Storage</li>
+        </tags>
+        <builtinSources />
+        <match>
+          <size>(1, 1)</size>
+          <label>小箱子</label>
+          <passability>PassThroughOnly</passability>
+          <marketValue>25.26</marketValue>
+          <madeFromStuff>true</madeFromStuff>
+          <stuffCategories>
+            <li>Metallic</li>
+            <li>Woody</li>
+            <li>Stony</li>
+          </stuffCategories>
+        </match>
+      </li>
+    </repairDefs>
+  </extraInfo>
+  <things>
+    <Wall>
+      <rects>
+        <li>(23,1,26,1)</li>
+        <li>(28,1,31,1)</li>
+        <li>(22,2,23,2)</li>
+        <li>(31,2,32,2)</li>
+        <li>(22,3,22,4)</li>
+        <li>(32,3,32,4)</li>
+        <li>(21,4,21,6)</li>
+        <li>(33,4,33,6)</li>
+        <li>(20,6,20,8)</li>
+        <li>(34,6,34,8)</li>
+        <li>(19,8,19,50)</li>
+        <li>(35,8,35,9)</li>
+        <li>(36,9,36,9)</li>
+        <li>(38,9,38,11)</li>
+        <li>(34,11,37,11)</li>
+        <li>(34,12,34,13)</li>
+        <li>(23,13,26,13)</li>
+        <li>(28,13,31,13)</li>
+        <li>(33,13,33,13)</li>
+        <li>(36,13,37,13)</li>
+        <li>(39,13,39,16)</li>
+        <li>(18,15,18,50)</li>
+        <li>(20,15,21,30)</li>
+        <li>(23,15,26,16)</li>
+        <li>(28,15,31,16)</li>
+        <li>(33,15,38,16)</li>
+        <li>(23,17,25,17)</li>
+        <li>(29,17,31,17)</li>
+        <li>(33,17,36,30)</li>
+        <li>(23,18,23,30)</li>
+        <li>(31,18,31,30)</li>
+        <li>(24,19,24,30)</li>
+        <li>(30,19,30,30)</li>
+        <li>(35,31,36,50)</li>
+        <li>(23,32,24,35)</li>
+        <li>(30,32,31,35)</li>
+        <li>(20,34,21,34)</li>
+        <li>(33,34,34,34)</li>
+        <li>(24,36,24,45)</li>
+        <li>(30,36,30,45)</li>
+        <li>(20,38,21,38)</li>
+        <li>(33,38,34,38)</li>
+        <li>(20,42,21,42)</li>
+        <li>(33,42,34,42)</li>
+        <li>(23,43,23,46)</li>
+        <li>(31,43,31,46)</li>
+        <li>(20,46,21,46)</li>
+        <li>(33,46,34,50)</li>
+        <li>(7,50,17,50)</li>
+        <li>(37,50,47,50)</li>
+        <li>(6,51,7,51)</li>
+        <li>(33,51,33,51)</li>
+        <li>(47,51,48,51)</li>
+        <li>(6,52,6,53)</li>
+        <li>(22,52,22,54)</li>
+        <li>(32,52,32,54)</li>
+        <li>(48,52,49,52)</li>
+        <li>(5,53,5,54)</li>
+        <li>(49,53,50,53)</li>
+        <li>(3,54,4,54)</li>
+        <li>(23,54,23,55)</li>
+        <li>(31,54,31,55)</li>
+        <li>(50,54,51,54)</li>
+        <li>(3,55,3,57)</li>
+        <li>(24,55,24,56)</li>
+        <li>(30,55,30,56)</li>
+        <li>(51,55,52,55)</li>
+        <li>(25,56,26,56)</li>
+        <li>(28,56,29,56)</li>
+        <li>(52,56,52,68)</li>
+        <li>(2,57,2,69)</li>
+        <li>(26,68,28,70)</li>
+        <li>(51,68,51,70)</li>
+        <li>(3,69,3,70)</li>
+        <li>(4,70,4,71)</li>
+        <li>(25,70,25,71)</li>
+        <li>(29,70,29,71)</li>
+        <li>(50,70,50,71)</li>
+        <li>(5,71,5,72)</li>
+        <li>(24,71,24,72)</li>
+        <li>(30,71,30,72)</li>
+        <li>(48,71,49,71)</li>
+        <li>(6,72,6,73)</li>
+        <li>(23,72,23,73)</li>
+        <li>(31,72,31,73)</li>
+        <li>(48,72,48,73)</li>
+        <li>(7,73,7,74)</li>
+        <li>(22,73,22,74)</li>
+        <li>(32,73,32,74)</li>
+        <li>(47,73,47,74)</li>
+        <li>(8,74,9,74)</li>
+        <li>(20,74,21,74)</li>
+        <li>(33,74,33,75)</li>
+        <li>(45,74,46,74)</li>
+        <li>(9,75,20,75)</li>
+        <li>(34,75,45,75)</li>
+      </rects>
+      <stuff>BlocksGranite</stuff>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </Wall>
+    <Barricade>
+      <rects>
+        <li>(20,11,21,11)</li>
+        <li>(23,11,31,11)</li>
+        <li>(33,11,33,11)</li>
+        <li>(26,14,28,14)</li>
+        <li>(24,18,25,18)</li>
+        <li>(29,18,30,18)</li>
+        <li>(25,19,25,46)</li>
+        <li>(29,19,29,46)</li>
+        <li>(24,46,24,46)</li>
+        <li>(30,46,30,46)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Barricade>
+    <Turret_MiniTurret>
+      <rects>
+        <li>(20,12,20,12)</li>
+        <li>(26,12,26,12)</li>
+        <li>(29,12,29,12)</li>
+        <li>(33,12,33,12)</li>
+        <li>(38,14,38,14)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Turret_MiniTurret>
+    <Door>
+      <rects>
+        <li>(27,13,27,13)</li>
+        <li>(32,13,32,13)</li>
+        <li>(22,15,22,15)</li>
+        <li>(32,15,32,15)</li>
+        <li>(22,46,22,46)</li>
+        <li>(32,46,32,46)</li>
+        <li>(27,56,27,56)</li>
+        <li>(18,62,18,62)</li>
+        <li>(24,62,24,62)</li>
+        <li>(30,62,30,62)</li>
+        <li>(36,62,36,62)</li>
+        <li>(42,62,42,62)</li>
+        <li>(48,62,48,62)</li>
+        <li>(7,64,7,64)</li>
+        <li>(13,64,13,64)</li>
+        <li>(27,64,27,64)</li>
+        <li>(49,64,49,64)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Door>
+    <Door>
+      <rects>
+        <li>(38,13,38,13)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+      <disabled>true</disabled>
+    </Door>
+    <Door>
+      <rects>
+        <li>(23,14,23,14)</li>
+        <li>(24,31,24,31)</li>
+        <li>(30,31,30,31)</li>
+        <li>(39,55,39,55)</li>
+        <li>(15,57,15,57)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Door>
+    <Door>
+      <rects>
+        <li>(37,14,37,14)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+      <disabled>true</disabled>
+    </Door>
+    <Wall>
+      <rects>
+        <li>(27,18,27,18)</li>
+      </rects>
+      <stuff>Plasteel</stuff>
+      <color>RGBA(0.627, 0.698, 0.710, 1.000)</color>
+    </Wall>
+    <BiosculpterPod>
+      <positions>
+        <li>(20, 0, 32)</li>
+        <li>(20, 0, 36)</li>
+        <li>(20, 0, 40)</li>
+        <li>(20, 0, 44)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </BiosculpterPod>
+    <BiosculpterPod>
+      <positions>
+        <li>(34, 0, 32)</li>
+        <li>(34, 0, 36)</li>
+        <li>(34, 0, 40)</li>
+        <li>(34, 0, 44)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </BiosculpterPod>
+    <TableMachining>
+      <positions>
+        <li>(23, 0, 37)</li>
+        <li>(23, 0, 41)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </TableMachining>
+    <TableButcher>
+      <positions>
+        <li>(31, 0, 37)</li>
+        <li>(31, 0, 41)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </TableButcher>
+    <HiddenConduit>
+      <rects>
+        <li>(23,37,23,57)</li>
+        <li>(31,37,31,57)</li>
+        <li>(9,57,22,57)</li>
+        <li>(24,57,30,57)</li>
+        <li>(32,57,39,57)</li>
+        <li>(44,57,50,57)</li>
+        <li>(50,58,50,64)</li>
+        <li>(4,64,19,64)</li>
+        <li>(10,65,10,68)</li>
+        <li>(19,65,19,72)</li>
+        <li>(30,66,30,66)</li>
+        <li>(47,66,49,66)</li>
+        <li>(20,67,29,67)</li>
+        <li>(47,67,47,68)</li>
+        <li>(11,68,18,68)</li>
+        <li>(30,68,46,68)</li>
+      </rects>
+      <color>RGBA(0.000, 0.000, 0.000, 0.000)</color>
+    </HiddenConduit>
+    <Heater>
+      <rects>
+        <li>(23,39,23,39)</li>
+        <li>(31,39,31,39)</li>
+        <li>(22,55,22,56)</li>
+        <li>(32,55,32,56)</li>
+        <li>(40,61,40,61)</li>
+        <li>(20,66,20,66)</li>
+        <li>(34,72,34,72)</li>
+      </rects>
+    </Heater>
+    <SmoothedGranite>
+      <rects>
+        <li>(20,47,21,50)</li>
+        <li>(21,51,21,51)</li>
+      </rects>
+      <color>RGBA(0.412, 0.373, 0.380, 1.000)</color>
+    </SmoothedGranite>
+    <Wall>
+      <rects>
+        <li>(8,51,20,51)</li>
+        <li>(34,51,46,51)</li>
+        <li>(7,52,8,52)</li>
+        <li>(15,52,15,56)</li>
+        <li>(21,52,21,56)</li>
+        <li>(33,52,33,56)</li>
+        <li>(39,52,39,52)</li>
+        <li>(46,52,47,52)</li>
+        <li>(7,53,7,54)</li>
+        <li>(47,53,48,54)</li>
+        <li>(6,54,6,55)</li>
+        <li>(39,54,39,54)</li>
+        <li>(49,54,49,55)</li>
+        <li>(4,55,5,55)</li>
+        <li>(48,55,48,55)</li>
+        <li>(50,55,50,55)</li>
+        <li>(4,56,4,58)</li>
+        <li>(51,56,51,67)</li>
+        <li>(39,57,39,62)</li>
+        <li>(3,58,3,68)</li>
+        <li>(15,58,26,58)</li>
+        <li>(28,58,38,58)</li>
+        <li>(40,58,50,58)</li>
+        <li>(15,59,15,62)</li>
+        <li>(21,59,21,62)</li>
+        <li>(26,59,26,62)</li>
+        <li>(28,59,28,62)</li>
+        <li>(33,59,33,62)</li>
+        <li>(45,59,45,62)</li>
+        <li>(4,62,8,62)</li>
+        <li>(10,62,14,62)</li>
+        <li>(16,62,17,62)</li>
+        <li>(19,62,19,62)</li>
+        <li>(23,62,23,62)</li>
+        <li>(25,62,25,62)</li>
+        <li>(29,62,29,62)</li>
+        <li>(31,62,31,62)</li>
+        <li>(35,62,35,62)</li>
+        <li>(37,62,38,62)</li>
+        <li>(40,62,41,62)</li>
+        <li>(43,62,43,62)</li>
+        <li>(46,62,47,62)</li>
+        <li>(49,62,49,62)</li>
+        <li>(4,64,6,64)</li>
+        <li>(8,64,8,64)</li>
+        <li>(10,64,12,64)</li>
+        <li>(14,64,15,64)</li>
+        <li>(17,64,26,64)</li>
+        <li>(28,64,38,64)</li>
+        <li>(41,64,48,64)</li>
+        <li>(50,64,50,64)</li>
+        <li>(10,65,10,74)</li>
+        <li>(19,65,19,74)</li>
+        <li>(32,65,32,72)</li>
+        <li>(25,67,29,67)</li>
+        <li>(50,67,50,69)</li>
+        <li>(4,68,4,69)</li>
+        <li>(25,68,25,69)</li>
+        <li>(29,68,29,69)</li>
+        <li>(5,69,5,70)</li>
+        <li>(24,69,24,70)</li>
+        <li>(30,69,30,70)</li>
+        <li>(49,69,49,70)</li>
+        <li>(6,70,6,71)</li>
+        <li>(23,70,23,71)</li>
+        <li>(31,70,31,71)</li>
+        <li>(47,70,48,70)</li>
+        <li>(7,71,7,72)</li>
+        <li>(22,71,22,72)</li>
+        <li>(47,71,47,72)</li>
+        <li>(8,72,8,73)</li>
+        <li>(21,72,21,73)</li>
+        <li>(33,72,33,73)</li>
+        <li>(46,72,46,73)</li>
+        <li>(9,73,9,73)</li>
+        <li>(20,73,20,73)</li>
+        <li>(34,73,34,74)</li>
+        <li>(44,73,45,73)</li>
+        <li>(11,74,18,74)</li>
+        <li>(35,74,44,74)</li>
+      </rects>
+      <stuff>BlocksMarble</stuff>
+      <color>RGBA(0.518, 0.529, 0.518, 1.000)</color>
+    </Wall>
+    <HydroponicsBasin>
+      <positions>
+        <li>(11, 0, 52)</li>
+        <li>(10, 0, 53)</li>
+        <li>(10, 0, 54)</li>
+        <li>(9, 0, 55)</li>
+        <li>(12, 0, 59)</li>
+        <li>(12, 0, 60)</li>
+        <li>(12, 0, 61)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </HydroponicsBasin>
+    <NeuralSupercharger>
+      <positions>
+        <li>(16, 0, 53)</li>
+        <li>(17, 0, 53)</li>
+      </positions>
+    </NeuralSupercharger>
+    <HospitalBed>
+      <positions>
+        <li>(18, 0, 53)</li>
+        <li>(19, 0, 53)</li>
+        <li>(20, 0, 53)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </HospitalBed>
+    <WallLamp>
+      <rects>
+        <li>(18,52,18,52)</li>
+        <li>(35,65,35,65)</li>
+        <li>(45,65,45,65)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </WallLamp>
+    <sbz_OpenShelf>
+      <positions>
+        <li>(23, 0, 53)</li>
+        <li>(31, 0, 53)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </sbz_OpenShelf>
+    <DiningChair>
+      <rects>
+        <li>(35,52,35,53)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </DiningChair>
+    <Table2x2c>
+      <position>(36, 0, 52)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Table2x2c>
+    <DiningChair>
+      <rects>
+        <li>(38,52,38,53)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </DiningChair>
+    <NutrientPasteDispenser>
+      <position>(42, 0, 53)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <color>RGBA(0.910, 1.000, 0.749, 1.000)</color>
+    </NutrientPasteDispenser>
+    <Hopper>
+      <rects>
+        <li>(44,52,44,54)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </Hopper>
+    <HydroponicsBasin>
+      <positions>
+        <li>(12, 0, 54)</li>
+        <li>(13, 0, 54)</li>
+        <li>(14, 0, 54)</li>
+        <li>(5, 0, 57)</li>
+        <li>(14, 0, 59)</li>
+      </positions>
+    </HydroponicsBasin>
+    <ChessTable>
+      <rects>
+        <li>(34,53,34,53)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </ChessTable>
+    <KneelPillow>
+      <rects>
+        <li>(18,54,18,54)</li>
+        <li>(20,54,20,54)</li>
+        <li>(11,55,11,56)</li>
+        <li>(10,56,10,56)</li>
+        <li>(35,65,35,71)</li>
+        <li>(38,65,38,71)</li>
+        <li>(40,65,40,71)</li>
+        <li>(37,66,37,71)</li>
+        <li>(41,66,41,71)</li>
+        <li>(11,68,13,68)</li>
+        <li>(16,68,18,68)</li>
+        <li>(16,71,18,71)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </KneelPillow>
+    <VitalsMonitor>
+      <rects>
+        <li>(19,54,19,54)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+    </VitalsMonitor>
+    <Skullspike>
+      <rects>
+        <li>(24,54,24,54)</li>
+        <li>(30,54,30,54)</li>
+        <li>(43,73,43,73)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </Skullspike>
+    <Turret_Sniper>
+      <positions>
+        <li>(25, 0, 54)</li>
+        <li>(28, 0, 54)</li>
+      </positions>
+      <colorDef>MR_Structure_MechanoidGreen</colorDef>
+      <color>RGBA(0.780, 0.788, 0.710, 1.000)</color>
+    </Turret_Sniper>
+    <CommsConsole>
+      <position>(34, 0, 55)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+    </CommsConsole>
+    <DiningChair>
+      <rects>
+        <li>(36,54,37,54)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </DiningChair>
+    <WallLamp>
+      <rects>
+        <li>(38,54,38,54)</li>
+        <li>(20,60,20,60)</li>
+        <li>(32,60,32,60)</li>
+        <li>(9,68,9,68)</li>
+        <li>(18,68,18,68)</li>
+        <li>(23,69,23,69)</li>
+        <li>(46,70,46,70)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+    </WallLamp>
+    <sbz_MidCrate>
+      <position>(20, 0, 56)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </sbz_MidCrate>
+    <HydroponicsBasin>
+      <positions>
+        <li>(7, 0, 56)</li>
+        <li>(7, 0, 57)</li>
+        <li>(12, 0, 57)</li>
+        <li>(7, 0, 58)</li>
+        <li>(11, 0, 58)</li>
+        <li>(7, 0, 59)</li>
+        <li>(7, 0, 60)</li>
+        <li>(7, 0, 61)</li>
+      </positions>
+      <relativeRotation>Clockwise</relativeRotation>
+    </HydroponicsBasin>
+    <Cooler>
+      <rects>
+        <li>(39,56,39,56)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </Cooler>
+    <sbz_Crate>
+      <positions>
+        <li>(45, 0, 57)</li>
+        <li>(47, 0, 57)</li>
+        <li>(49, 0, 57)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </sbz_Crate>
+    <SunLamp>
+      <rects>
+        <li>(10,57,10,57)</li>
+      </rects>
+    </SunLamp>
+    <sbz_MidCrate>
+      <position>(18, 0, 57)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </sbz_MidCrate>
+    <Battery>
+      <positions>
+        <li>(41, 0, 57)</li>
+        <li>(43, 0, 57)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </Battery>
+    <WallLamp>
+      <rects>
+        <li>(44,57,44,57)</li>
+        <li>(49,57,49,57)</li>
+        <li>(29,66,29,66)</li>
+        <li>(37,73,37,73)</li>
+        <li>(41,73,41,73)</li>
+      </rects>
+    </WallLamp>
+    <sbz_SmallCrate>
+      <rects>
+        <li>(50,57,50,57)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </sbz_SmallCrate>
+    <EndTable>
+      <rects>
+        <li>(4,59,4,59)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </EndTable>
+    <DoubleBed>
+      <positions>
+        <li>(18, 0, 60)</li>
+        <li>(36, 0, 60)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </DoubleBed>
+    <Bed>
+      <positions>
+        <li>(24, 0, 60)</li>
+        <li>(30, 0, 60)</li>
+        <li>(41, 0, 60)</li>
+        <li>(42, 0, 60)</li>
+        <li>(48, 0, 60)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Bed>
+    <Bed>
+      <position>(4, 0, 60)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Bed>
+    <EndTable>
+      <rects>
+        <li>(19,60,19,60)</li>
+        <li>(23,60,23,60)</li>
+        <li>(31,60,31,60)</li>
+        <li>(34,60,34,60)</li>
+        <li>(47,60,47,60)</li>
+        <li>(9,72,9,72)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </EndTable>
+    <WallLamp>
+      <rects>
+        <li>(22,60,22,60)</li>
+        <li>(34,60,34,60)</li>
+        <li>(40,60,40,60)</li>
+        <li>(46,60,46,60)</li>
+        <li>(11,68,11,68)</li>
+        <li>(33,69,33,69)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </WallLamp>
+    <Vent>
+      <rects>
+        <li>(9,62,9,62)</li>
+        <li>(20,62,20,62)</li>
+        <li>(22,62,22,62)</li>
+        <li>(32,62,32,62)</li>
+        <li>(34,62,34,62)</li>
+        <li>(44,62,44,62)</li>
+        <li>(50,62,50,62)</li>
+        <li>(9,64,9,64)</li>
+        <li>(16,64,16,64)</li>
+      </rects>
+    </Vent>
+    <OrnateDoor>
+      <position>(39, 0, 64)</position>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </OrnateDoor>
+    <MegascreenTelevision>
+      <position>(15, 0, 65)</position>
+    </MegascreenTelevision>
+    <ElectricTailoringBench>
+      <position>(21, 0, 65)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </ElectricTailoringBench>
+    <TableStonecutter>
+      <position>(24, 0, 65)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </TableStonecutter>
+    <DrugLab>
+      <position>(30, 0, 65)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </DrugLab>
+    <GrandThrone>
+      <position>(33, 0, 66)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </GrandThrone>
+    <Column>
+      <rects>
+        <li>(36,65,36,65)</li>
+        <li>(42,65,42,65)</li>
+        <li>(36,67,36,67)</li>
+        <li>(42,67,42,67)</li>
+        <li>(36,69,36,69)</li>
+        <li>(42,69,42,69)</li>
+        <li>(36,71,36,71)</li>
+        <li>(42,71,42,71)</li>
+      </rects>
+      <stuff>BlocksMarble</stuff>
+      <color>RGBA(0.518, 0.529, 0.518, 1.000)</color>
+    </Column>
+    <DarklightBrazier>
+      <rects>
+        <li>(37,65,37,65)</li>
+        <li>(41,65,41,65)</li>
+      </rects>
+      <stuff>Steel</stuff>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </DarklightBrazier>
+    <NeuralSupercharger>
+      <positions>
+        <li>(45, 0, 65)</li>
+        <li>(45, 0, 66)</li>
+        <li>(45, 0, 67)</li>
+        <li>(45, 0, 68)</li>
+        <li>(45, 0, 69)</li>
+        <li>(45, 0, 70)</li>
+        <li>(45, 0, 71)</li>
+      </positions>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </NeuralSupercharger>
+    <UnstablePowerCell>
+      <rects>
+        <li>(47,65,47,65)</li>
+        <li>(50,65,50,66)</li>
+        <li>(31,66,31,66)</li>
+        <li>(30,67,30,67)</li>
+        <li>(47,69,48,69)</li>
+        <li>(20,72,20,72)</li>
+      </rects>
+    </UnstablePowerCell>
+    <Armchair>
+      <rects>
+        <li>(21,66,21,66)</li>
+        <li>(24,66,24,66)</li>
+        <li>(30,66,30,66)</li>
+      </rects>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Armchair>
+    <Piano>
+      <position>(48, 0, 67)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <quality>Normal</quality>
+    </Piano>
+    <FabricationBench>
+      <position>(21, 0, 69)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+    </FabricationBench>
+    <ElectricSmelter>
+      <position>(23, 0, 68)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+    </ElectricSmelter>
+    <ToolCabinet>
+      <position>(24, 0, 67)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <color>RGBA(0.376, 0.447, 0.373, 1.000)</color>
+    </ToolCabinet>
+    <ElectricSmithy>
+      <position>(31, 0, 68)</position>
+      <relativeRotation>Clockwise</relativeRotation>
+    </ElectricSmithy>
+    <Armchair>
+      <rects>
+        <li>(22,68,22,68)</li>
+        <li>(30,68,30,68)</li>
+      </rects>
+      <relativeRotation>Clockwise</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Armchair>
+    <Bookcase>
+      <position>(34, 0, 68)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Bookcase>
+    <Drape>
+      <position>(7, 0, 69)</position>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Cloth</stuff>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Drape>
+    <Dresser>
+      <position>(9, 0, 69)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Dresser>
+    <BiosculpterPod>
+      <positions>
+        <li>(17, 0, 70)</li>
+        <li>(17, 0, 73)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+    </BiosculpterPod>
+    <Armchair>
+      <rects>
+        <li>(22,69,22,69)</li>
+      </rects>
+      <relativeRotation>Counterclockwise</relativeRotation>
+      <stuff>Cloth</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Armchair>
+    <Stool>
+      <rects>
+        <li>(33,69,34,69)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Stool>
+    <StandingLamp>
+      <rects>
+        <li>(39,69,39,69)</li>
+      </rects>
+    </StandingLamp>
+    <RoyalBed>
+      <positions>
+        <li>(9, 0, 71)</li>
+        <li>(13, 0, 73)</li>
+      </positions>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </RoyalBed>
+    <Drape>
+      <position>(12, 0, 70)</position>
+      <stuff>Cloth</stuff>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Drape>
+    <PokerTable>
+      <position>(33, 0, 70)</position>
+      <stuff>WoodLog</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </PokerTable>
+    <LightBall>
+      <rects>
+        <li>(39,70,39,70)</li>
+      </rects>
+    </LightBall>
+    <Drum>
+      <rects>
+        <li>(37,72,37,72)</li>
+      </rects>
+      <stuff>Cloth</stuff>
+      <color>RGBA(0.635, 0.616, 0.596, 1.000)</color>
+    </Drum>
+    <GrandThrone>
+      <position>(39, 0, 73)</position>
+      <relativeRotation>Opposite</relativeRotation>
+      <stuff>Steel</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(0.412, 0.412, 0.412, 1.000)</color>
+    </GrandThrone>
+    <Lectern>
+      <rects>
+        <li>(41,72,41,72)</li>
+      </rects>
+      <stuff>WoodLog</stuff>
+      <color>RGBA(0.522, 0.380, 0.263, 1.000)</color>
+    </Lectern>
+    <PlantPot>
+      <rects>
+        <li>(43,72,43,72)</li>
+      </rects>
+      <stuff>Gold</stuff>
+      <quality>Normal</quality>
+      <color>RGBA(1.000, 0.922, 0.478, 1.000)</color>
+    </PlantPot>
+    <Loudspeaker>
+      <rects>
+        <li>(36,73,36,73)</li>
+        <li>(42,73,42,73)</li>
+      </rects>
+    </Loudspeaker>
+  </things>
+  <terrain>
+    <PavedTile>
+      <rects>
+        <li>(22,15,22,57)</li>
+        <li>(32,15,32,57)</li>
+        <li>(20,31,21,33)</li>
+        <li>(23,31,24,31)</li>
+        <li>(30,31,31,31)</li>
+        <li>(20,35,21,37)</li>
+        <li>(33,35,34,37)</li>
+        <li>(23,36,23,42)</li>
+        <li>(31,36,31,42)</li>
+        <li>(20,39,21,41)</li>
+        <li>(33,39,34,41)</li>
+        <li>(20,43,21,45)</li>
+        <li>(33,43,34,45)</li>
+        <li>(23,47,31,57)</li>
+        <li>(15,57,15,57)</li>
+        <li>(21,57,21,57)</li>
+        <li>(33,57,33,57)</li>
+        <li>(27,58,27,66)</li>
+        <li>(18,62,18,63)</li>
+        <li>(24,62,24,63)</li>
+        <li>(36,62,36,63)</li>
+        <li>(42,62,42,63)</li>
+        <li>(48,62,48,63)</li>
+        <li>(4,63,17,63)</li>
+        <li>(19,63,23,63)</li>
+        <li>(25,63,26,63)</li>
+        <li>(28,63,35,63)</li>
+        <li>(37,63,41,63)</li>
+        <li>(43,63,47,63)</li>
+        <li>(49,63,50,63)</li>
+        <li>(7,64,7,64)</li>
+        <li>(13,64,13,64)</li>
+        <li>(20,65,26,66)</li>
+        <li>(28,65,32,66)</li>
+        <li>(20,67,24,68)</li>
+        <li>(29,67,31,68)</li>
+        <li>(20,69,23,69)</li>
+        <li>(30,69,31,69)</li>
+        <li>(20,70,22,70)</li>
+        <li>(20,71,21,71)</li>
+        <li>(20,72,20,72)</li>
+      </rects>
+    </PavedTile>
+    <Concrete>
+      <rects>
+        <li>(27,15,27,46)</li>
+        <li>(26,17,26,46)</li>
+        <li>(28,17,28,46)</li>
+        <li>(24,18,25,18)</li>
+        <li>(29,18,30,18)</li>
+        <li>(25,19,25,46)</li>
+        <li>(29,19,29,46)</li>
+        <li>(24,46,24,46)</li>
+        <li>(30,46,30,46)</li>
+        <li>(40,52,45,57)</li>
+        <li>(39,53,39,53)</li>
+        <li>(46,53,46,57)</li>
+        <li>(47,54,47,57)</li>
+        <li>(39,55,39,56)</li>
+        <li>(48,55,48,57)</li>
+        <li>(49,56,50,57)</li>
+      </rects>
+    </Concrete>
+    <FineTileMarble>
+      <rects>
+        <li>(9,52,14,61)</li>
+        <li>(8,53,8,61)</li>
+        <li>(7,55,7,61)</li>
+        <li>(5,56,6,61)</li>
+        <li>(22,58,25,61)</li>
+        <li>(4,59,4,61)</li>
+        <li>(16,59,20,61)</li>
+        <li>(29,59,32,61)</li>
+        <li>(34,59,38,61)</li>
+        <li>(40,59,44,61)</li>
+        <li>(46,59,50,61)</li>
+        <li>(4,65,9,67)</li>
+        <li>(11,65,18,73)</li>
+        <li>(33,65,50,66)</li>
+        <li>(33,67,49,68)</li>
+        <li>(5,68,9,68)</li>
+        <li>(6,69,9,69)</li>
+        <li>(33,69,48,69)</li>
+        <li>(7,70,9,70)</li>
+        <li>(33,70,46,71)</li>
+        <li>(8,71,9,71)</li>
+        <li>(9,72,9,72)</li>
+        <li>(33,72,45,72)</li>
+        <li>(35,73,43,73)</li>
+      </rects>
+    </FineTileMarble>
+    <SterileTile>
+      <rects>
+        <li>(16,52,20,57)</li>
+        <li>(34,52,38,57)</li>
+      </rects>
+    </SterileTile>
+  </terrain>
+  <terrainLayers>
+    <terrainLayerDetail layer="topGrid">
+      <PavedTile>
+        <rects>
+          <li>(22,15,22,57)</li>
+          <li>(32,15,32,57)</li>
+          <li>(20,31,21,33)</li>
+          <li>(23,31,24,31)</li>
+          <li>(30,31,31,31)</li>
+          <li>(20,35,21,37)</li>
+          <li>(33,35,34,37)</li>
+          <li>(23,36,23,42)</li>
+          <li>(31,36,31,42)</li>
+          <li>(20,39,21,41)</li>
+          <li>(33,39,34,41)</li>
+          <li>(20,43,21,45)</li>
+          <li>(33,43,34,45)</li>
+          <li>(23,47,31,57)</li>
+          <li>(15,57,15,57)</li>
+          <li>(21,57,21,57)</li>
+          <li>(33,57,33,57)</li>
+          <li>(27,58,27,66)</li>
+          <li>(18,62,18,63)</li>
+          <li>(24,62,24,63)</li>
+          <li>(36,62,36,63)</li>
+          <li>(42,62,42,63)</li>
+          <li>(48,62,48,63)</li>
+          <li>(4,63,17,63)</li>
+          <li>(19,63,23,63)</li>
+          <li>(25,63,26,63)</li>
+          <li>(28,63,35,63)</li>
+          <li>(37,63,41,63)</li>
+          <li>(43,63,47,63)</li>
+          <li>(49,63,50,63)</li>
+          <li>(7,64,7,64)</li>
+          <li>(13,64,13,64)</li>
+          <li>(20,65,26,66)</li>
+          <li>(28,65,32,66)</li>
+          <li>(20,67,24,68)</li>
+          <li>(29,67,31,68)</li>
+          <li>(20,69,23,69)</li>
+          <li>(30,69,31,69)</li>
+          <li>(20,70,22,70)</li>
+          <li>(20,71,21,71)</li>
+          <li>(20,72,20,72)</li>
+        </rects>
+      </PavedTile>
+      <Concrete>
+        <rects>
+          <li>(27,15,27,46)</li>
+          <li>(26,17,26,46)</li>
+          <li>(28,17,28,46)</li>
+          <li>(24,18,25,18)</li>
+          <li>(29,18,30,18)</li>
+          <li>(25,19,25,46)</li>
+          <li>(29,19,29,46)</li>
+          <li>(24,46,24,46)</li>
+          <li>(30,46,30,46)</li>
+          <li>(40,52,45,57)</li>
+          <li>(39,53,39,53)</li>
+          <li>(46,53,46,57)</li>
+          <li>(47,54,47,57)</li>
+          <li>(39,55,39,56)</li>
+          <li>(48,55,48,57)</li>
+          <li>(49,56,50,57)</li>
+        </rects>
+      </Concrete>
+      <FineTileMarble>
+        <rects>
+          <li>(9,52,14,61)</li>
+          <li>(8,53,8,61)</li>
+          <li>(7,55,7,61)</li>
+          <li>(5,56,6,61)</li>
+          <li>(22,58,25,61)</li>
+          <li>(4,59,4,61)</li>
+          <li>(16,59,20,61)</li>
+          <li>(29,59,32,61)</li>
+          <li>(34,59,38,61)</li>
+          <li>(40,59,44,61)</li>
+          <li>(46,59,50,61)</li>
+          <li>(4,65,9,67)</li>
+          <li>(11,65,18,73)</li>
+          <li>(33,65,50,66)</li>
+          <li>(33,67,49,68)</li>
+          <li>(5,68,9,68)</li>
+          <li>(6,69,9,69)</li>
+          <li>(33,69,48,69)</li>
+          <li>(7,70,9,70)</li>
+          <li>(33,70,46,71)</li>
+          <li>(8,71,9,71)</li>
+          <li>(9,72,9,72)</li>
+          <li>(33,72,45,72)</li>
+          <li>(35,73,43,73)</li>
+        </rects>
+      </FineTileMarble>
+      <SterileTile>
+        <rects>
+          <li>(16,52,20,57)</li>
+          <li>(34,52,38,57)</li>
+        </rects>
+      </SterileTile>
+    </terrainLayerDetail>
+    <terrainLayerDetail layer="underGrid">
+      <Granite_RoughHewn>
+        <rects>
+          <li>(22,15,22,33)</li>
+          <li>(27,15,27,40)</li>
+          <li>(32,15,32,57)</li>
+          <li>(26,17,26,39)</li>
+          <li>(28,17,28,56)</li>
+          <li>(24,18,25,18)</li>
+          <li>(29,18,30,18)</li>
+          <li>(25,19,25,39)</li>
+          <li>(29,19,29,56)</li>
+          <li>(20,31,21,33)</li>
+          <li>(23,31,24,31)</li>
+          <li>(30,31,31,31)</li>
+          <li>(20,35,20,37)</li>
+          <li>(33,35,34,37)</li>
+          <li>(31,36,31,42)</li>
+          <li>(22,38,23,42)</li>
+          <li>(20,39,21,41)</li>
+          <li>(33,39,34,41)</li>
+          <li>(25,41,25,56)</li>
+          <li>(20,43,22,45)</li>
+          <li>(26,43,27,56)</li>
+          <li>(33,43,34,45)</li>
+          <li>(22,46,22,57)</li>
+          <li>(24,46,24,56)</li>
+          <li>(30,46,30,57)</li>
+          <li>(23,47,23,56)</li>
+          <li>(31,47,31,57)</li>
+          <li>(9,52,14,61)</li>
+          <li>(16,52,20,57)</li>
+          <li>(34,52,38,57)</li>
+          <li>(40,52,45,57)</li>
+          <li>(8,53,8,61)</li>
+          <li>(39,53,39,53)</li>
+          <li>(46,53,46,57)</li>
+          <li>(47,54,47,57)</li>
+          <li>(7,55,7,61)</li>
+          <li>(39,55,39,56)</li>
+          <li>(48,55,48,57)</li>
+          <li>(5,56,6,61)</li>
+          <li>(49,56,50,57)</li>
+          <li>(15,57,15,57)</li>
+          <li>(21,57,21,57)</li>
+          <li>(33,57,33,57)</li>
+          <li>(4,59,4,61)</li>
+          <li>(16,59,20,59)</li>
+          <li>(32,59,32,59)</li>
+          <li>(34,59,38,61)</li>
+          <li>(40,59,44,61)</li>
+          <li>(46,59,50,61)</li>
+          <li>(16,60,18,61)</li>
+          <li>(18,62,18,63)</li>
+          <li>(36,62,36,63)</li>
+          <li>(42,62,42,63)</li>
+          <li>(48,62,48,63)</li>
+          <li>(4,63,17,63)</li>
+          <li>(34,63,35,63)</li>
+          <li>(37,63,41,63)</li>
+          <li>(43,63,47,63)</li>
+          <li>(49,63,50,63)</li>
+          <li>(7,64,7,70)</li>
+          <li>(13,64,13,73)</li>
+          <li>(4,65,6,67)</li>
+          <li>(8,65,9,71)</li>
+          <li>(11,65,12,73)</li>
+          <li>(14,65,18,73)</li>
+          <li>(20,65,20,70)</li>
+          <li>(32,65,50,66)</li>
+          <li>(33,67,49,68)</li>
+          <li>(5,68,6,68)</li>
+          <li>(21,68,21,69)</li>
+          <li>(31,68,31,69)</li>
+          <li>(6,69,6,69)</li>
+          <li>(30,69,30,69)</li>
+          <li>(33,69,45,69)</li>
+          <li>(33,70,43,70)</li>
+          <li>(33,71,40,71)</li>
+          <li>(9,72,9,72)</li>
+          <li>(37,72,39,72)</li>
+          <li>(37,73,38,73)</li>
+        </rects>
+      </Granite_RoughHewn>
+      <Granite_Rough>
+        <rects>
+          <li>(22,34,22,37)</li>
+          <li>(21,35,21,37)</li>
+          <li>(23,36,23,37)</li>
+          <li>(25,40,26,40)</li>
+          <li>(26,41,27,42)</li>
+          <li>(23,57,27,57)</li>
+          <li>(22,58,25,59)</li>
+          <li>(27,58,27,59)</li>
+          <li>(19,60,20,61)</li>
+          <li>(22,60,23,61)</li>
+          <li>(19,63,23,63)</li>
+          <li>(21,65,25,66)</li>
+          <li>(26,66,27,66)</li>
+          <li>(21,67,24,67)</li>
+          <li>(22,68,24,68)</li>
+          <li>(22,69,23,69)</li>
+          <li>(21,70,22,70)</li>
+          <li>(20,71,21,71)</li>
+          <li>(20,72,20,72)</li>
+          <li>(33,72,36,72)</li>
+          <li>(35,73,36,73)</li>
+        </rects>
+      </Granite_Rough>
+      <Vacstone_RoughHewn>
+        <rects>
+          <li>(28,57,29,57)</li>
+          <li>(29,59,31,61)</li>
+          <li>(24,60,25,61)</li>
+          <li>(27,60,27,65)</li>
+          <li>(32,60,32,61)</li>
+          <li>(24,62,24,63)</li>
+          <li>(25,63,26,63)</li>
+          <li>(28,63,33,63)</li>
+          <li>(26,65,26,65)</li>
+          <li>(28,65,31,66)</li>
+          <li>(29,67,31,67)</li>
+          <li>(29,68,30,68)</li>
+        </rects>
+      </Vacstone_RoughHewn>
+      <Sandstone_RoughHewn>
+        <rects>
+          <li>(46,69,48,69)</li>
+          <li>(44,70,46,71)</li>
+          <li>(41,71,43,73)</li>
+          <li>(40,72,40,73)</li>
+          <li>(44,72,45,72)</li>
+          <li>(39,73,39,73)</li>
+        </rects>
+      </Sandstone_RoughHewn>
+    </terrainLayerDetail>
+  </terrainLayers>
+  <roofs>
+    <RoofConstructed>
+      <rects>
+        <li>(20,6,34,18)</li>
+        <li>(19,8,19,74)</li>
+        <li>(35,8,35,74)</li>
+        <li>(36,9,38,15)</li>
+        <li>(39,13,39,15)</li>
+        <li>(18,15,18,74)</li>
+        <li>(36,16,36,74)</li>
+        <li>(21,19,34,47)</li>
+        <li>(20,28,20,47)</li>
+        <li>(21,48,33,67)</li>
+        <li>(20,49,20,74)</li>
+        <li>(8,51,17,73)</li>
+        <li>(34,51,34,74)</li>
+        <li>(37,51,46,73)</li>
+        <li>(7,52,7,72)</li>
+        <li>(47,52,49,70)</li>
+        <li>(6,54,6,71)</li>
+        <li>(4,55,5,69)</li>
+        <li>(50,55,51,67)</li>
+        <li>(3,57,3,68)</li>
+        <li>(21,68,25,69)</li>
+        <li>(29,68,33,69)</li>
+        <li>(50,68,50,69)</li>
+        <li>(5,70,5,70)</li>
+        <li>(21,70,24,70)</li>
+        <li>(30,70,33,70)</li>
+        <li>(21,71,23,71)</li>
+        <li>(32,71,33,72)</li>
+        <li>(47,71,47,72)</li>
+        <li>(21,72,22,72)</li>
+        <li>(21,73,21,73)</li>
+        <li>(33,73,33,73)</li>
+        <li>(10,74,17,74)</li>
+        <li>(37,74,44,74)</li>
+      </rects>
+    </RoofConstructed>
+    <PlayerRoofZone>
+      <rects>
+        <li>(20,6,34,67)</li>
+        <li>(19,8,19,74)</li>
+        <li>(35,8,35,74)</li>
+        <li>(36,9,38,15)</li>
+        <li>(39,13,39,15)</li>
+        <li>(18,15,18,74)</li>
+        <li>(36,16,36,74)</li>
+        <li>(8,51,17,73)</li>
+        <li>(37,51,46,73)</li>
+        <li>(7,52,7,72)</li>
+        <li>(47,52,49,70)</li>
+        <li>(6,54,6,71)</li>
+        <li>(4,55,5,69)</li>
+        <li>(50,55,51,67)</li>
+        <li>(3,57,3,68)</li>
+        <li>(20,68,25,69)</li>
+        <li>(29,68,34,69)</li>
+        <li>(50,68,50,69)</li>
+        <li>(5,70,5,70)</li>
+        <li>(20,70,24,70)</li>
+        <li>(30,70,34,70)</li>
+        <li>(20,71,23,71)</li>
+        <li>(31,71,34,71)</li>
+        <li>(47,71,47,72)</li>
+        <li>(20,72,22,72)</li>
+        <li>(32,72,34,72)</li>
+        <li>(20,73,21,73)</li>
+        <li>(33,73,34,73)</li>
+        <li>(10,74,17,74)</li>
+        <li>(20,74,20,74)</li>
+        <li>(34,74,34,74)</li>
+        <li>(37,74,44,74)</li>
+      </rects>
+    </PlayerRoofZone>
+  </roofs>
+</PrefabDef>
