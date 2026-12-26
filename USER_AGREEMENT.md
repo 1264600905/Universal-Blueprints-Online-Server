@@ -1,7 +1,7 @@
 ### User Agreement for Remote Blueprint Service
 
-**Version:** 1.3
-**Last Updated:** January 31, 2026
+**Version:** 1.4
+**Last Updated:** December 27, 2026
 
 #### 0. Priority & Compliance
 **IMPORTANT NOTICE:** This service operates based on the game *RimWorld*. **The End User License Agreement (EULA) and related content policies of Ludeon Studios hold the highest priority.**
@@ -12,13 +12,49 @@
 Welcome to the "Remote Blueprint Sharing" feature provided by this mod. This service aims to provide players with a platform to store, share, and download game layouts online.
 **By enabling the remote features of this mod (including uploading, downloading, voting), you acknowledge that you fully understand and agree to all terms of this Agreement.** If you do not agree to any of the following terms, please do not use the remote features. This will not affect your ability to use the local offline features of the mod.
 
-#### 2. Authentication & Privacy Security
-To identify your uploads and prevent malicious voting manipulation, this service requires basic authentication:
-*   **Encrypted Credentials:** The system generates a unique **Obfuscated Credential** based on your **Steam ID** using an **Encryption Algorithm (AES)**.
-*   **Decryption Notice:** The primary purpose of this process is to prevent ordinary users from directly viewing your Steam ID. However, in cases of technical necessity (e.g., data migration) or serious violations (e.g., illegal content), **the administrator reserves the right to decrypt the credential back to the original Steam ID** for investigation purposes.
-*   **Acknowledgment:** While we encrypt your credentials, please be aware that a Steam ID is inherently public information.
-*   **Usage Limits:** This key is used solely to verify the uploader's identity, record voting data (likes/dislikes), and manage the blueprints you upload.
-*   **Privacy Commitment:** We will not publicly associate your IP address with your game identity. IP addresses are recorded and used solely for maintaining server security (e.g., defending against DDoS attacks or banning abusive users).
+**Local and online features**
+
+You can create, save, edit, and use local blueprints offline. These local features do not automatically upload your blueprints to the remote library. When you use an online feature, the mod exchanges the data needed for that feature with the server.
+
+#### 2. User Identification, Data Use & Privacy
+
+**2.1 User identification**
+
+The service generates an identifier from your Steam ID to distinguish users, associate uploads with their authors, and record online activity. The current version normally uses AES encryption to limit direct exposure of your original Steam ID.
+
+When you refresh the online library, upload or download blueprints, or interact with content online, the mod may send this identifier to the server to retrieve information relevant to you or record your actions.
+
+**2.2 Data we collect and why**
+
+Depending on the features you use, the service may collect and store the following information.
+
+*   **Identity information.** We use the identifier derived from your Steam ID and the author name you enter to distinguish users, identify which blueprints belong to you, and manage online content.
+*   **Blueprint information.** We use the files, preview images, names, descriptions, categories, tags, and mod dependencies you submit to store, display, search, and share blueprints.
+*   **Interaction records.** We record which online blueprints you like, dislike, or add to your local library to show your interactions, measure popularity, and reduce duplicate counts.
+*   **Player progression.** We use your level, experience points, and related statistics to provide the library's leveling system and related features.
+*   **Community moderation.** We use the reporter's identifier, the reported blueprint, the reason for the report, violation records, ban status, and penalty points to review reports, enforce community standards, and protect the service.
+
+**2.3 What other users can see and receive**
+
+Other users can see the content, name, author credit, preview images, description, and public statistics of blueprints you publish. The library displays the author name you enter when creating the blueprint. You may choose your own nickname.
+
+To identify which blueprints belong to you and support features such as “My Uploads,” the service may send an identifier derived from the uploader's Steam ID to other users' clients as part of the online library index and statistics. The standard blueprint view does not automatically display your Steam ID.
+
+Please keep personal information you want to remain private out of public author names, blueprint names, descriptions, and images.
+
+**2.4 Third-party services and access logs**
+
+The service uses third-party providers, including Supabase and GitHub, for data storage, file hosting, network access, and content delivery.
+
+The mod developer does not maintain a dedicated database to track players' IP addresses over time. When you access online features, servers and third-party providers may automatically log IP addresses, access times, request details, and errors to operate the service, troubleshoot problems, maintain security, and detect unusual activity.
+
+Log retention periods depend on the server configuration and the data retention policies of the providers involved.
+
+**2.5 Principles of data use**
+
+We use the data we collect primarily to provide online features, maintain the service, improve the user experience, and protect the community. We do not sell your personal data or use it for commercial advertising or marketing unrelated to this service.
+
+We take reasonable technical and organizational measures to protect this data, but no online service can guarantee absolute security.
 
 #### 3. Content Licensing & CC BY-NC-SA 4.0
 This service advocates free sharing with respect for the author. Regarding the blueprint content you upload:
@@ -45,11 +81,29 @@ To maintain a healthy community environment, the server will **reject your reque
 *   **Corrupt Save Disclaimer:** This service assumes no responsibility for fixing **"red text" errors, game crashes, or save file corruption** caused by missing prerequisite mods, game version mismatches, or blueprint data conflicts. **It is recommended to backup your save file before downloading complex blueprints.**
 You assume all risks associated with data loss, abnormal game operation, or hardware damage resulting from the use of this service.
 
-#### 6. Service Changes & Termination
-This service is developed and maintained by the mod author individually and operates on a **non-profit and donation-supported** basis:
-*   **Termination:** Due to financial pressure, force majeure, or changes in development plans, the author reserves the right to **suspend maintenance or permanently close the server** without prior notice.
-*   **Data Security:** The author does not guarantee the permanent preservation of cloud data. Players are advised to keep local backups of important blueprints.
-*   **Right to Deletion:** Users have the right to contact the administrator via the Discord discussion group or QQ to request the deletion of all their uploaded data.
+#### 6. Service Changes, Termination & Data Deletion
+
+The mod author develops and maintains this service individually on a non-profit basis with support from voluntary donations.
+
+*   **Service changes and termination.** The author reserves the right to suspend maintenance or permanently close the server due to financial pressure, events beyond the author's control, technical limitations, or changes in development plans.
+*   **Backups.** The author cannot guarantee permanent storage of cloud data. Please keep local backups of important blueprints.
+*   **Right to deletion.** You may request deletion of all personal data the service holds about you at any time, including your uploaded blueprints, interaction records, level, experience points, and other personal records.
+
+**How to request deletion**
+
+You can contact the mod author through any of the following channels.
+
+*   Leave a comment on the mod's Steam Workshop page.
+*   Contact the author through the mod's Discord community.
+*   Contact the author using the QQ contact details provided by the mod.
+
+In a public comment, simply say that you would like to request deletion of your personal data. Please do not post sensitive personal information or account credentials. To prevent someone else from requesting deletion in your name, the mod author may ask you privately for the information needed to verify your identity.
+
+Once your identity is confirmed, the mod author will handle your request manually within a reasonable time.
+
+Deleted blueprints and related data may be impossible to recover. The service may be unable to remove copies that other players have already downloaded, saved, or lawfully shared.
+
+Records that must be retained for service security, moderation, or legal obligations, as well as third-party technical logs and backups, may not be deleted immediately. The applicable retention rules govern how long these records are kept.
 
 #### 7. Legal Governing & Dispute Resolution
 *   **Applicable Law:** The validity, interpretation, and dispute resolution of this Agreement shall be governed by the laws and regulations of **the location of the server and the mod author**, to the extent permitted by law.
