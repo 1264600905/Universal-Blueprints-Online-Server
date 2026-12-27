@@ -151,6 +151,18 @@ def scan_filesystem_fallback():
 
     return blueprints
 
+def index_unchanged(candidate):
+    # 保留原文件及生成时间。版本、来源、统计、顺序和所有公开字段均参与比较。
+    try:
+        with open(OUTPUT_FILE, encoding="utf-8") as source:
+            previous = json.load(source)
+    except (FileNotFoundError, ValueError):
+        return False
+    if not isinstance(previous, dict) or not previous.pop("generated_at", None):
+        return False
+    return previous == candidate
+
+
 def main():
     print("🚀 Starting index generation...")
     final_list = []
@@ -218,12 +230,16 @@ def main():
     # 生成文件
     output_data = {
         "version": "1.2",
-        "generated_at": datetime.datetime.utcnow().isoformat() + "Z",
         "mode": source_mode, # 标记数据来源，方便客户端判断
         "count": len(final_list),
         "blueprints": final_list
     }
 
+    if index_unchanged(output_data):
+        print(f"Index unchanged. Kept {len(final_list)} records and original generated_at.")
+        return
+
+    output_data["generated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat().replace("+00:00", "Z")
     with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
         json.dump(output_data, f, ensure_ascii=False, separators=(',', ':'))
 

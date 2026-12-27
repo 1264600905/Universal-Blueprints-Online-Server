@@ -2,10 +2,16 @@ name: Update Blueprint Index
 
 on:
   push:
+    branches: [main]
     paths:
       - 'blueprints/**/*.xml'
       - 'scripts/generate_index.py'
   workflow_dispatch:
+
+# 每次按全量在架清单重建，等待中的旧事件可由新事件覆盖。
+concurrency:
+  group: blueprint-index-update
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -16,6 +22,8 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+      with:
+        ref: main
 
     - name: Set up Python
       uses: actions/setup-python@v6
@@ -27,22 +35,34 @@ jobs:
         python -m pip install --upgrade pip
         pip install requests
 
-    - name: Generate Index and Sync
+    - name: Generate and publish index.json
       env:
         SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
         SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-      run: python scripts/generate_index.py
-
-    - name: Commit and Push index.json
+      shell: bash
       run: |
-        git config --global user.name 'github-actions[bot]'
-        git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-        git add index.json
-        # Check if there are changes to commit
-        if git diff --staged --quiet; then
-          echo "No changes in index.json"
-        else
-          git commit -m "按数据库在架清单更新公开蓝图索引 [skip ci]"
-          git pull --rebase origin main # 先拉取远程的最新更改并rebase
-          git push
-        fi
+        set -euo pipefail
+        git config user.name 'github-actions[bot]'
+        git config user.email 'github-actions[bot]@users.noreply.github.com'
+        for attempt in 1 2 3; do
+          # 排队或安装依赖期间可能有新上传。推送被拒时也从最新 main 重新生成。
+          git fetch --no-tags --depth=1 origin main
+          git checkout --detach FETCH_HEAD
+          if python scripts/generate_index.py; then
+            git add -- index.json
+            if git diff --cached --quiet -- index.json; then
+              echo "No changes in index.json"
+              exit 0
+            fi
+            git commit -m "按数据库在架清单更新公开蓝图索引 [skip ci]"
+            if git push origin HEAD:refs/heads/main; then
+              exit 0
+            fi
+          fi
+          if [ "$attempt" -lt 3 ]; then
+            echo "::warning::Index generation or push failed. Refreshing main and retrying."
+            sleep "$((attempt * 5))"
+          fi
+        done
+        echo "::error::Index publication failed after three attempts."
+        exit 1
