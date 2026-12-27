@@ -18,9 +18,9 @@ jobs:
     - uses: actions/checkout@v4
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v6
       with:
-        python-version: '3.9'
+        python-version: '3.12'
 
     - name: Install dependencies
       run: |
@@ -42,7 +42,7 @@ jobs:
         if git diff --staged --quiet; then
           echo "No changes in index.json"
         else
-          git commit -m "Auto-update index.json [skip ci]"
+          git commit -m "按数据库在架清单更新公开蓝图索引 [skip ci]"
           git pull --rebase origin main # 先拉取远程的最新更改并rebase
           git push
         fi

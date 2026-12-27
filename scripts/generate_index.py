@@ -9,7 +9,7 @@ import datetime
 BLUEPRINTS_DIR = "blueprints"
 OUTPUT_FILE = "index.json"
 SUPABASE_URL = os.environ.get("SUPABASE_URL")
-SUPABASE_KEY = os.environ.get("SUPABASE_SERVICE_KEY") 
+SUPABASE_KEY = os.environ.get("SUPABASE_SERVICE_KEY")
 
 def parse_size(size_str):
     """解析 '(13,13)' 格式的字符串"""
@@ -28,13 +28,13 @@ def parse_full_xml_metadata(file_path):
     try:
         if not os.path.exists(file_path):
             return None
-            
+
         tree = ET.parse(file_path)
         root = tree.getroot()
         extra_info = root.find("extraInfo")
         if extra_info is None:
             return None
-            
+
         # 辅助函数：安全获取文本
         def get_text(node, tag, default=""):
             child = node.find(tag)
@@ -48,13 +48,11 @@ def parse_full_xml_metadata(file_path):
 
         name = get_text(extra_info, "name", "Unnamed")
         author = get_text(extra_info, "author", "Unknown")
-        # 注意：XML里通常没有 author_steam_id 或者只有未加密的，这里做个兼容
-        # 如果是 fallback 模式，sid 可能拿不到或者是空的
-        
+
         category = get_text(extra_info, "category", "Custom")
         version = get_text(extra_info, "version", "1.0")
         tags = get_text(extra_info, "tags", "")
-        
+
         # 提取 Size
         size_node = root.find("size")
         width, height = (0, 0)
@@ -69,7 +67,7 @@ def parse_full_xml_metadata(file_path):
                 pkg_id = mod.find("packageId")
                 if pkg_id is not None and pkg_id.text:
                     mods.append(pkg_id.text)
-        
+
         return {
             "id": bp_id,
             "n": name,
@@ -94,6 +92,7 @@ def fetch_from_database():
         raise Exception("Missing Credentials")
 
     headers = {
+        "Prefer": "count=exact",
         "apikey": SUPABASE_KEY,
         "Authorization": f"Bearer {SUPABASE_KEY}",
         "Content-Type": "application/json"
@@ -101,38 +100,43 @@ def fetch_from_database():
 
     print("🔌 Attempting to connect to Database...")
     # 只获取活跃的蓝图（包含精选和奖章状态）。Supabase REST 默认单次最多返回 1000 行，所以这里分页拉取。
-    base_url = f"{SUPABASE_URL}/rest/v1/blueprints?select=id,name,author,author_steam_id,category,tags,width,height,version,github_path,stat_likes,stat_dislikes,stat_added_to_library,created_at,updated_at,featured_blueprints(*),architectural_medals(*)&is_active=eq.true&order=created_at.desc"
-    
+    base_url = f"{SUPABASE_URL}/rest/v1/blueprints?select=id,name,author,category,tags,width,height,version,github_path,stat_likes,stat_dislikes,stat_added_to_library,created_at,updated_at,featured_blueprints(*),architectural_medals(*)&is_active=eq.true&order=created_at.desc,id.asc"
+
     page_size = 1000
     offset = 0
     all_records = []
+    total = None
+    ids = set()
 
     while True:
         url = f"{base_url}&limit={page_size}&offset={offset}"
         response = requests.get(url, headers=headers, timeout=10) # 设置超时防止卡死
-        if response.status_code != 200:
-            raise Exception(f"DB Error {response.status_code}: {response.text}")
-
+        response.raise_for_status()
         batch = response.json()
+        bounds, size = response.headers["Content-Range"].split("/")
+        if total is None:
+            total = int(size)
+        if total != int(size) or not batch or bounds != f"{offset}-{offset+len(batch)-1}":
+            raise ValueError("Incomplete blueprint list")
         all_records.extend(batch)
-        print(f"   Fetched {len(batch)} records, total {len(all_records)}")
-
-        if len(batch) < page_size:
+        ids.update(row["id"] for row in batch)
+        offset += len(batch)
+        if offset != len(ids) or offset > total:
+            raise ValueError("Inconsistent blueprint list")
+        if offset == total:
             break
 
-        offset += page_size
-        
     return all_records
 
 def scan_filesystem_fallback():
     """[防御策略] 文件系统扫描模式"""
     print("⚠️  Starting Filesystem Scan (Fallback Mode)...")
-    
+
     search_path = os.path.join(BLUEPRINTS_DIR, "**/*.xml")
     files = glob.glob(search_path, recursive=True)
     # 排除 .cleanup
     files = [f for f in files if '.cleanup' not in f]
-    
+
     blueprints = []
     for f in files:
         data = parse_full_xml_metadata(f)
@@ -144,14 +148,14 @@ def scan_filesystem_fallback():
             data["dt"] = now_iso
             data["ut"] = now_iso
             blueprints.append(data)
-            
+
     return blueprints
 
 def main():
     print("🚀 Starting index generation...")
     final_list = []
     source_mode = "unknown"
-    
+
     try:
         # --- PLAN A: 数据库模式 ---
         db_records = fetch_from_database()
@@ -161,8 +165,7 @@ def main():
         for record in db_records:
             file_path = record.get("github_path", "")
             if not os.path.exists(file_path):
-                # 数据库有记录但文件没了，跳过
-                continue
+                raise ValueError("Missing XML in checkout")
 
             # 仅解析 Mods (因为 DB 里没有)
             # 复用 parse_full_xml_metadata 获取 mods，虽然有点浪费但代码复用性高
@@ -184,7 +187,6 @@ def main():
                 "id": record["id"],
                 "n": record["name"],
                 "a": record["author"],
-                "sid": record.get("author_steam_id"),
                 "c": record["category"],
                 "v": record["version"],
                 "t": record["tags"],
@@ -203,10 +205,13 @@ def main():
             final_list.append(entry)
 
     except Exception as e:
-        # --- PLAN B: 容灾兜底模式 ---
+        # 在线生成不能在数据库故障时把已下架的 XML 重新放回公开索引。
+        if os.environ.get("GITHUB_ACTIONS") or SUPABASE_URL or SUPABASE_KEY:
+            raise
+        # 仅离线无凭据的本地扫描允许 XML 回退。
         print(f"❌ Database connection failed: {e}")
         print("🛡️  Activating Defense Strategy: Fallback to Filesystem Scan")
-        
+
         final_list = scan_filesystem_fallback()
         source_mode = "filesystem_fallback"
 
