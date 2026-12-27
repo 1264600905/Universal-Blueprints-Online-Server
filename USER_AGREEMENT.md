@@ -38,7 +38,7 @@ Depending on the features you use, the service may collect and store the followi
 
 Other users can see the content, name, author credit, preview images, description, and public statistics of blueprints you publish. The library displays the author name you enter when creating the blueprint. You may choose your own nickname.
 
-To identify which blueprints belong to you and support features such as “My Uploads,” the service may send an identifier derived from the uploader's Steam ID to other users' clients as part of the online library index and statistics. The standard blueprint view does not automatically display your Steam ID.
+The current public blueprint index and public statistics no longer include identifiers derived from uploaders’ Steam IDs. For features such as “My Uploads,” the mod sends the current player’s identifier to the server and receives a list of active blueprint IDs associated with that identifier. This lookup does not verify that the requester owns the Steam account. Older indexes, repository history, and third-party caches may still contain identifiers distributed previously.
 
 Please keep personal information you want to remain private out of public author names, blueprint names, descriptions, and images.
 
