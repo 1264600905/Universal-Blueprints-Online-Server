@@ -1,5 +1,7 @@
 import os
 import json
+import re
+from pathlib import Path
 import xml.etree.ElementTree as ET
 import requests
 import glob
@@ -151,6 +153,23 @@ def scan_filesystem_fallback():
 
     return blueprints
 
+def agreement_version():
+    def read_version(filename, marker):
+        text = Path(filename).read_text(encoding="utf-8-sig")
+        matches = [line[len(marker):].strip() for line in text.splitlines() if line.startswith(marker)]
+        if len(matches) != 1 or not re.fullmatch(r"[0-9]+(?:\.[0-9]+){1,3}", matches[0]):
+            raise ValueError(f"Missing or invalid agreement version in {filename}")
+        parts = tuple(map(int, matches[0].split(".")))
+        if not any(parts) or max(parts) > 2147483647:
+            raise ValueError(f"Invalid agreement version in {filename}")
+        return matches[0]
+
+    version = read_version("USER_AGREEMENT_CN.md", "**版本：**")
+    if version != read_version("USER_AGREEMENT.md", "**Version:**"):
+        raise ValueError("Chinese and English agreement versions must match")
+    return version
+
+
 def index_unchanged(candidate):
     # 保留原文件及生成时间。版本、来源、统计、顺序和所有公开字段均参与比较。
     try:
@@ -158,12 +177,18 @@ def index_unchanged(candidate):
             previous = json.load(source)
     except (FileNotFoundError, ValueError):
         return False
-    if not isinstance(previous, dict) or not previous.pop("generated_at", None):
+    if not isinstance(previous, dict):
+        return False
+    old = previous.get("agreementVersion")
+    if old and tuple(map(int, old.split("."))) > tuple(map(int, candidate["agreementVersion"].split("."))):
+        raise ValueError("Agreement version cannot decrease")
+    if not previous.pop("generated_at", None):
         return False
     return previous == candidate
 
 
 def main():
+    version = agreement_version()
     print("🚀 Starting index generation...")
     final_list = []
     source_mode = "unknown"
@@ -230,6 +255,7 @@ def main():
     # 生成文件
     output_data = {
         "version": "1.2",
+        "agreementVersion": version,
         "mode": source_mode, # 标记数据来源，方便客户端判断
         "count": len(final_list),
         "blueprints": final_list

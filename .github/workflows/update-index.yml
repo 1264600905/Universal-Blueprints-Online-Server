@@ -6,6 +6,8 @@ on:
     paths:
       - 'blueprints/**/*.xml'
       - 'scripts/generate_index.py'
+      - 'USER_AGREEMENT_CN.md'
+      - 'USER_AGREEMENT.md'
   workflow_dispatch:
 
 # 每次按全量在架清单重建，等待中的旧事件可由新事件覆盖。
